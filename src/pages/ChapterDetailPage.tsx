@@ -150,7 +150,7 @@ export const ChapterDetailPage: React.FC = () => {
             }`}
           >
             <FileText className="h-4 w-4 shrink-0" />
-            <span>الملخصات</span>
+            <span>الملخصات والكتاب</span>
           </button>
 
           <button
@@ -358,7 +358,7 @@ export const ChapterDetailPage: React.FC = () => {
             className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
           >
             <ArrowRight className="h-4 w-4" />
-            السابق: الملخصات
+            السابق: الملخصات والكتاب
           </button>
         ) : prevChapter ? (
           <Link
@@ -384,7 +384,7 @@ export const ChapterDetailPage: React.FC = () => {
             onClick={() => switchTab('summary')}
             className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-extrabold text-white hover:bg-indigo-700"
           >
-            التالي: ملخص الفصل
+            التالي: الملخصات والكتاب
             <ArrowLeft className="h-4 w-4" />
           </button>
         ) : activeTab === 'summary' ? (
