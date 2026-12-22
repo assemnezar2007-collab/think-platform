@@ -42,7 +42,14 @@ export interface PdfResource {
   originalPath: string;
   description?: string;
   chapterId?: number;
-  kind: 'chapter-summary' | 'chapter-part' | 'past-exam' | 'previous-data' | 'comprehensive-bank' | 'textbook';
+  kind:
+    | 'chapter-summary'
+    | 'chapter-part'
+    | 'chapter-book'
+    | 'past-exam'
+    | 'previous-data'
+    | 'comprehensive-bank'
+    | 'textbook';
 }
 
 export interface VideoResource {
@@ -66,6 +73,7 @@ export interface ChapterInfo {
   videos: VideoResource[];
   summaryPdf: PdfResource;
   partPdfs: PdfResource[];
+  bookPdf: PdfResource;
   sourceTotalQuestions: number;
   primaryQuestions: UnifiedQuestion[];
   extraQuestions: UnifiedQuestion[];

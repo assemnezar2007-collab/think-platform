@@ -169,5 +169,45 @@
     "pages": 208,
     "sizeBytes": 2418523,
     "originalPath": "كتاب دكتور وائل/كتاب التفكير الإبداعي والعلمي.pdf"
+  },
+  "ch1-book": {
+    "id": "ch1-book",
+    "title": "الكتاب الجامعي – الفصل الأول: التفكير ومهاراته",
+    "url": "./pdfs/ch1-book.pdf",
+    "downloadName": "كتاب د. وائل - الفصل الأول التفكير ومهاراته.pdf",
+    "pages": 37,
+    "sizeBytes": 505808,
+    "originalPath": "كتاب دكتور وائل/كتاب التفكير الإبداعي والعلمي.pdf",
+    "isSplitFromTextbook": true
+  },
+  "ch2-book": {
+    "id": "ch2-book",
+    "title": "الكتاب الجامعي – الفصل الثاني: مهارات التفكير",
+    "url": "./pdfs/ch2-book.pdf",
+    "downloadName": "كتاب د. وائل - الفصل الثاني مهارات التفكير.pdf",
+    "pages": 42,
+    "sizeBytes": 479815,
+    "originalPath": "كتاب دكتور وائل/كتاب التفكير الإبداعي والعلمي.pdf",
+    "isSplitFromTextbook": true
+  },
+  "ch3-book": {
+    "id": "ch3-book",
+    "title": "الكتاب الجامعي – الفصل الثالث: فن التفكير الإبداعي",
+    "url": "./pdfs/ch3-book.pdf",
+    "downloadName": "كتاب د. وائل - الفصل الثالث فن التفكير الإبداعي.pdf",
+    "pages": 68,
+    "sizeBytes": 876375,
+    "originalPath": "كتاب دكتور وائل/كتاب التفكير الإبداعي والعلمي.pdf",
+    "isSplitFromTextbook": true
+  },
+  "ch4-book": {
+    "id": "ch4-book",
+    "title": "الكتاب الجامعي – الفصل الرابع: حل المشكلات واتخاذ القرارات",
+    "url": "./pdfs/ch4-book.pdf",
+    "downloadName": "كتاب د. وائل - الفصل الرابع حل المشكلات واتخاذ القرارات.pdf",
+    "pages": 57,
+    "sizeBytes": 541876,
+    "originalPath": "كتاب دكتور وائل/كتاب التفكير الإبداعي والعلمي.pdf",
+    "isSplitFromTextbook": true
   }
 }

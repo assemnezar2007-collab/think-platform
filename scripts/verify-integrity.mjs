@@ -83,13 +83,15 @@ for (const q of allQs) {
   }
 }
 
-// 5. Verify all 18 PDFs exist in both original location AND dist/pdfs/ with identical byte size
+// 5. Verify all 23 PDFs exist in both source/public location AND dist/pdfs/ with identical byte size
 const pdfEntries = Object.values(pdfManifest);
-if (pdfEntries.length !== 19) errors.push(`Expected 19 PDFs, got ${pdfEntries.length}`);
+if (pdfEntries.length !== 23) errors.push(`Expected 23 PDFs, got ${pdfEntries.length}`);
 for (const p of pdfEntries) {
-  const origFull = path.join(ROOT, p.originalPath);
+  const origFull = p.isSplitFromTextbook
+    ? path.join(ROOT, 'public', p.url.replace(/^\.\//, ''))
+    : path.join(ROOT, p.originalPath);
   const distFull = path.join(ROOT, 'dist', p.url.replace(/^\.\//, ''));
-  if (!fs.existsSync(origFull)) errors.push(`Original PDF missing: ${p.originalPath}`);
+  if (!fs.existsSync(origFull)) errors.push(`Source/Public PDF missing: ${origFull}`);
   if (!fs.existsSync(distFull)) errors.push(`Built dist PDF missing: ${distFull}`);
   else {
     const origSize = fs.statSync(origFull).size;

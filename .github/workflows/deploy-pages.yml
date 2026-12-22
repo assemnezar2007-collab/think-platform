@@ -35,10 +35,6 @@ jobs:
         run: npm run typecheck
 
       - name: Build production bundle
-        env:
-          # Automatically matches your GitHub repository name (e.g. /think-platform/)
-          # If using a root user page (<username>.github.io), change this to "/"
-          VITE_BASE_PATH: /${{ github.event.repository.name }}/
         run: npm run build
 
       - name: Configure GitHub Pages

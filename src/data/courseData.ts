@@ -188,6 +188,10 @@ export const CHAPTERS: ChapterInfo[] = [
         description: 'ملخص شرح الجزء الثاني من الفصل الأول (5 صفحات).',
       }),
     ],
+    bookPdf: makePdf('ch1-book', 'chapter-book', {
+      chapterId: 1,
+      description: 'الجزء الخاص بالفصل الأول من كتاب د. وائل (ص 4 – 40 بالكتاب).',
+    }),
     sourceTotalQuestions: chaptersJson['1'].totalInSource,
     primaryQuestions: chaptersJson['1'].primaryQuestions,
     extraQuestions: chaptersJson['1'].extraQuestions,
@@ -216,6 +220,10 @@ export const CHAPTERS: ChapterInfo[] = [
         description: 'ملخص شرح الجزء الثاني من الفصل الثاني (7 صفحات).',
       }),
     ],
+    bookPdf: makePdf('ch2-book', 'chapter-book', {
+      chapterId: 2,
+      description: 'الجزء الخاص بالفصل الثاني من كتاب د. وائل (ص 40 – 81 بالكتاب).',
+    }),
     sourceTotalQuestions: chaptersJson['2'].totalInSource,
     primaryQuestions: chaptersJson['2'].primaryQuestions,
     extraQuestions: chaptersJson['2'].extraQuestions,
@@ -250,6 +258,10 @@ export const CHAPTERS: ChapterInfo[] = [
         description: 'ملخص شرح الجزء الثاني من الفصل الثالث (10 صفحات).',
       }),
     ],
+    bookPdf: makePdf('ch3-book', 'chapter-book', {
+      chapterId: 3,
+      description: 'الجزء الخاص بالفصل الثالث من كتاب د. وائل (ص 82 – 149 بالكتاب).',
+    }),
     sourceTotalQuestions: chaptersJson['3'].totalInSource,
     primaryQuestions: chaptersJson['3'].primaryQuestions,
     extraQuestions: chaptersJson['3'].extraQuestions,
@@ -278,6 +290,10 @@ export const CHAPTERS: ChapterInfo[] = [
         description: 'ملخص شرح الجزء الثاني من الفصل الرابع (6 صفحات).',
       }),
     ],
+    bookPdf: makePdf('ch4-book', 'chapter-book', {
+      chapterId: 4,
+      description: 'الجزء الخاص بالفصل الرابع من كتاب د. وائل (ص 150 – 206 بالكتاب).',
+    }),
     sourceTotalQuestions: chaptersJson['4'].totalInSource,
     primaryQuestions: chaptersJson['4'].primaryQuestions,
     extraQuestions: chaptersJson['4'].extraQuestions,
@@ -380,7 +396,7 @@ export const QUESTION_BY_ID: Record<string, UnifiedQuestion> = Object.fromEntrie
 );
 
 export const ALL_PDFS: PdfResource[] = [
-  ...CHAPTERS.flatMap((c) => [c.summaryPdf, ...c.partPdfs]),
+  ...CHAPTERS.flatMap((c) => [c.summaryPdf, ...c.partPdfs, c.bookPdf]),
   ...PAST_EXAMS.map((e) => e.pdf),
   ...PREVIOUS_DATA_SETS.map((d) => d.pdf),
   COMPREHENSIVE_BANK_PDF,

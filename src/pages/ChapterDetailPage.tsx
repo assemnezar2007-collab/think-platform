@@ -3,6 +3,7 @@ import { Link, useParams, useSearchParams } from 'react-router-dom';
 import {
   ArrowLeft,
   ArrowRight,
+  BookOpen,
   CheckCircle2,
   Download,
   Eye,
@@ -266,6 +267,47 @@ export const ChapterDetailPage: React.FC = () => {
                 </div>
               </div>
             ))}
+          </div>
+
+          {/* Chapter Section from Dr. Wael's Official Textbook */}
+          <div className="rounded-2xl border border-teal-200/80 bg-white p-5 shadow-2xs dark:border-teal-900/50 dark:bg-slate-900">
+            <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+              <div className="flex items-center gap-3.5">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-600 dark:bg-teal-950/60 dark:text-teal-400">
+                  <BookOpen className="h-6 w-6" />
+                </div>
+                <div>
+                  <span className="rounded-full bg-teal-50 px-2 py-0.5 text-[11px] font-bold text-teal-700 dark:bg-teal-950/60 dark:text-teal-300">
+                    من كتاب د. وائل
+                  </span>
+                  <h3 className="mt-1 text-base font-extrabold text-slate-900 dark:text-white">
+                    {chapter.bookPdf.title}
+                  </h3>
+                  <p className="mt-0.5 text-xs font-semibold text-slate-500">
+                    {chapter.bookPdf.pages} صفحة • {formatBytes(chapter.bookPdf.sizeBytes)}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => openPdf(chapter.bookPdf)}
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-teal-600 px-4 py-2.5 text-xs font-extrabold text-white hover:bg-teal-700"
+                >
+                  <Eye className="h-4 w-4" />
+                  فتح جزء الكتاب
+                </button>
+                <a
+                  href={chapter.bookPdf.url}
+                  download={chapter.bookPdf.downloadName}
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                >
+                  <Download className="h-4 w-4" />
+                  تحميل PDF
+                </a>
+              </div>
+            </div>
           </div>
         </section>
       )}

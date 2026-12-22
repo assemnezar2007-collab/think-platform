@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import vm from 'vm';
 import { fileURLToPath } from 'url';
+import { PDFDocument } from 'pdf-lib';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -343,6 +344,72 @@ for (const p of PDF_MAP) {
     pages: p.pages,
     sizeBytes: stat.size,
     originalPath: p.src.replace(/\\/g, '/'),
+  };
+}
+
+// 6. Split official textbook PDF losslessly into 4 chapter book PDFs (without touching original book!)
+const TEXTBOOK_SRC = 'كتاب دكتور وائل\\كتاب التفكير الإبداعي والعلمي.pdf';
+const textbookBytes = fs.readFileSync(path.join(ROOT, TEXTBOOK_SRC));
+const sourceBookPdf = await PDFDocument.load(textbookBytes);
+
+const BOOK_CHAPTER_SPLITS = [
+  {
+    id: 'ch1-book',
+    out: 'ch1-book.pdf',
+    title: 'الكتاب الجامعي – الفصل الأول: التفكير ومهاراته',
+    downloadName: 'كتاب د. وائل - الفصل الأول التفكير ومهاراته.pdf',
+    startPage: 5,
+    endPage: 41,
+  },
+  {
+    id: 'ch2-book',
+    out: 'ch2-book.pdf',
+    title: 'الكتاب الجامعي – الفصل الثاني: مهارات التفكير',
+    downloadName: 'كتاب د. وائل - الفصل الثاني مهارات التفكير.pdf',
+    startPage: 41,
+    endPage: 82,
+  },
+  {
+    id: 'ch3-book',
+    out: 'ch3-book.pdf',
+    title: 'الكتاب الجامعي – الفصل الثالث: فن التفكير الإبداعي',
+    downloadName: 'كتاب د. وائل - الفصل الثالث فن التفكير الإبداعي.pdf',
+    startPage: 83,
+    endPage: 150,
+  },
+  {
+    id: 'ch4-book',
+    out: 'ch4-book.pdf',
+    title: 'الكتاب الجامعي – الفصل الرابع: حل المشكلات واتخاذ القرارات',
+    downloadName: 'كتاب د. وائل - الفصل الرابع حل المشكلات واتخاذ القرارات.pdf',
+    startPage: 151,
+    endPage: 207,
+  },
+];
+
+for (const split of BOOK_CHAPTER_SPLITS) {
+  const newPdf = await PDFDocument.create();
+  const pageIndices = [];
+  for (let p = split.startPage; p <= split.endPage; p++) {
+    pageIndices.push(p - 1); // 0-indexed
+  }
+  const copied = await newPdf.copyPages(sourceBookPdf, pageIndices);
+  for (const page of copied) {
+    newPdf.addPage(page);
+  }
+  const outBytes = await newPdf.save();
+  const destFull = path.join(PUBLIC_PDF_DIR, split.out);
+  fs.writeFileSync(destFull, outBytes);
+
+  pdfManifest[split.id] = {
+    id: split.id,
+    title: split.title,
+    url: `./pdfs/${split.out}`,
+    downloadName: split.downloadName,
+    pages: pageIndices.length,
+    sizeBytes: outBytes.length,
+    originalPath: TEXTBOOK_SRC.replace(/\\/g, '/'),
+    isSplitFromTextbook: true,
   };
 }
 
