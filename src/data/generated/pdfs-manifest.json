@@ -1,0 +1,173 @@
+{
+  "ch1-summary": {
+    "id": "ch1-summary",
+    "title": "ملخص شرح الفصل الأول: التفكير ومهاراته",
+    "url": "./pdfs/ch1-summary.pdf",
+    "downloadName": "ملخص شرح الفصل الأول التفكير ومهاراته.pdf",
+    "pages": 28,
+    "sizeBytes": 1184277,
+    "originalPath": "chapter 1/ملخص شرح الفصل الأول التفكير ومهاراته.pdf"
+  },
+  "ch1-part1": {
+    "id": "ch1-part1",
+    "title": "ملخص الجزء الأول — الفصل الأول",
+    "url": "./pdfs/ch1-part1.pdf",
+    "downloadName": "الجزء الأول.pdf",
+    "pages": 5,
+    "sizeBytes": 360768,
+    "originalPath": "chapter 1/الجزء الأول.pdf"
+  },
+  "ch1-part2": {
+    "id": "ch1-part2",
+    "title": "ملخص الجزء الثاني — الفصل الأول",
+    "url": "./pdfs/ch1-part2.pdf",
+    "downloadName": "الجزء الثاني.pdf",
+    "pages": 5,
+    "sizeBytes": 386482,
+    "originalPath": "chapter 1/الجزء الثاني.pdf"
+  },
+  "ch2-summary": {
+    "id": "ch2-summary",
+    "title": "ملخص شرح الفصل الثاني: مهارات التفكير",
+    "url": "./pdfs/ch2-summary.pdf",
+    "downloadName": "ملخص شرح الفصل الثاني كاملًا.html.pdf",
+    "pages": 31,
+    "sizeBytes": 1041818,
+    "originalPath": "chapter 2/ملخص شرح الفصل الثاني كاملًا.html.pdf"
+  },
+  "ch2-part1": {
+    "id": "ch2-part1",
+    "title": "ملخص الجزء الأول — الفصل الثاني",
+    "url": "./pdfs/ch2-part1.pdf",
+    "downloadName": "الجزء الاول.pdf",
+    "pages": 6,
+    "sizeBytes": 302905,
+    "originalPath": "chapter 2/الجزء الاول.pdf"
+  },
+  "ch2-part2": {
+    "id": "ch2-part2",
+    "title": "ملخص الجزء الثاني — الفصل الثاني",
+    "url": "./pdfs/ch2-part2.pdf",
+    "downloadName": "الجزء الثاني.pdf",
+    "pages": 7,
+    "sizeBytes": 317390,
+    "originalPath": "chapter 2/الجزء الثاني.pdf"
+  },
+  "ch3-summary": {
+    "id": "ch3-summary",
+    "title": "ملخص شرح الفصل الثالث: فن التفكير الإبداعي",
+    "url": "./pdfs/ch3-summary.pdf",
+    "downloadName": "ملخص شرح الفصل الثالث مع الأسئلة.pdf",
+    "pages": 35,
+    "sizeBytes": 1202173,
+    "originalPath": "chapter 3/ملخص شرح الفصل الثالث مع الأسئلة.pdf"
+  },
+  "ch3-part1": {
+    "id": "ch3-part1",
+    "title": "ملخص الجزء الأول — الفصل الثالث",
+    "url": "./pdfs/ch3-part1.pdf",
+    "downloadName": "الجزء الأول.pdf",
+    "pages": 9,
+    "sizeBytes": 502907,
+    "originalPath": "chapter 3/الجزء الأول.pdf"
+  },
+  "ch3-part2": {
+    "id": "ch3-part2",
+    "title": "ملخص الجزء الثاني — الفصل الثالث",
+    "url": "./pdfs/ch3-part2.pdf",
+    "downloadName": "الجزء الثاني.pdf",
+    "pages": 10,
+    "sizeBytes": 540890,
+    "originalPath": "chapter 3/الجزء الثاني.pdf"
+  },
+  "ch4-summary": {
+    "id": "ch4-summary",
+    "title": "ملخص شرح الفصل الرابع: حل المشكلات واتخاذ القرارات",
+    "url": "./pdfs/ch4-summary.pdf",
+    "downloadName": "الفصل_الرابع_حل_المشكلات.pdf",
+    "pages": 33,
+    "sizeBytes": 1077031,
+    "originalPath": "chapter 4/الفصل_الرابع_حل_المشكلات.pdf"
+  },
+  "ch4-part1": {
+    "id": "ch4-part1",
+    "title": "ملخص الجزء الأول — الفصل الرابع",
+    "url": "./pdfs/ch4-part1.pdf",
+    "downloadName": "الجزء الأول.pdf",
+    "pages": 8,
+    "sizeBytes": 341100,
+    "originalPath": "chapter 4/الجزء الأول.pdf"
+  },
+  "ch4-part2": {
+    "id": "ch4-part2",
+    "title": "ملخص الجزء الثاني — الفصل الرابع",
+    "url": "./pdfs/ch4-part2.pdf",
+    "downloadName": "الجزء الثاني.pdf",
+    "pages": 6,
+    "sizeBytes": 294575,
+    "originalPath": "chapter 4/الجزء الثاني.pdf"
+  },
+  "exam-midterm-2026-pdf": {
+    "id": "exam-midterm-2026-pdf",
+    "title": "ورقة امتحان الميد تيرم 2025/2026 (PDF)",
+    "url": "./pdfs/exam-midterm-2026.pdf",
+    "downloadName": "امتحان الميد تيرم 2026.pdf",
+    "pages": 2,
+    "sizeBytes": 282058,
+    "originalPath": "امتحانات عام 2026 مادة التفكير/امتحان الميد تيرم 2026.pdf"
+  },
+  "exam-final-2026-pdf": {
+    "id": "exam-final-2026-pdf",
+    "title": "ورقة امتحان الفاينل 2025/2026 (PDF)",
+    "url": "./pdfs/exam-final-2026.pdf",
+    "downloadName": "امتحان الفاينل 2026.pdf",
+    "pages": 4,
+    "sizeBytes": 232279,
+    "originalPath": "امتحانات عام 2026 مادة التفكير/امتحان الفاينل 2026 .pdf"
+  },
+  "data-1-pdf": {
+    "id": "data-1-pdf",
+    "title": "ملف أسئلة الدفعات السابقة (داتا 1)",
+    "url": "./pdfs/data-1.pdf",
+    "downloadName": "أسئلة الدفعات السابقة (داتا).pdf",
+    "pages": 13,
+    "sizeBytes": 69895,
+    "originalPath": "أسئلة الدفعات السابقة (الداتا)/أسئلة الدفعات السابقة (داتا).pdf"
+  },
+  "data-2-pdf": {
+    "id": "data-2-pdf",
+    "title": "ملف أسئلة الدفعات السابقة (داتا 2)",
+    "url": "./pdfs/data-2.pdf",
+    "downloadName": "أسئلة الدفعات السابقة (داتا) 2.pdf",
+    "pages": 6,
+    "sizeBytes": 134988,
+    "originalPath": "أسئلة الدفعات السابقة (الداتا)/أسئلة الدفعات السابقة (داتا) 2.pdf"
+  },
+  "data-3-pdf": {
+    "id": "data-3-pdf",
+    "title": "ملف أسئلة الدفعات السابقة (داتا 3)",
+    "url": "./pdfs/data-3.pdf",
+    "downloadName": "أسئلة دفعات سابقة داتا 3.pdf",
+    "pages": 14,
+    "sizeBytes": 4058747,
+    "originalPath": "أسئلة الدفعات السابقة (الداتا)/أسئلة دفعات سابقة داتا 3 .pdf"
+  },
+  "comprehensive-bank-pdf": {
+    "id": "comprehensive-bank-pdf",
+    "title": "بنك الأسئلة الشامل (PDF)",
+    "url": "./pdfs/comprehensive-bank.pdf",
+    "downloadName": "بنك الأسئلة.pdf",
+    "pages": 39,
+    "sizeBytes": 1318790,
+    "originalPath": "بنك أسئلة شامل 400 سؤال/بنك الأسئلة.pdf"
+  },
+  "textbook-pdf": {
+    "id": "textbook-pdf",
+    "title": "كتاب التفكير الإبداعي والعلمي – د. وائل عبد القادر",
+    "url": "./pdfs/textbook.pdf",
+    "downloadName": "كتاب التفكير الإبداعي والعلمي.pdf",
+    "pages": 208,
+    "sizeBytes": 2418523,
+    "originalPath": "كتاب دكتور وائل/كتاب التفكير الإبداعي والعلمي.pdf"
+  }
+}

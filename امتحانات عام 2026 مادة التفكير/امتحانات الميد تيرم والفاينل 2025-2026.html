@@ -1,0 +1,1941 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>امتحانات الميد تيرم والفاينل 2025/2026 — التفكير الإبداعي (HU332)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --surface-soft: #f8f9fd;
+      --text: #1b2234;
+      --text-muted: #5a657d;
+      --border: #dfe6f2;
+      --primary: #3730a3;
+      --primary-hover: #312e81;
+      --primary-soft: #eef2ff;
+      --midterm: #0f766e;
+      --midterm-soft: #e6f7f5;
+      --final: #9f1239;
+      --final-soft: #ffe4e6;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --success-border: #22c55e;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --danger-border: #ef4444;
+      --warning: #b45309;
+      --warning-bg: #fef3c7;
+      --shadow: 0 4px 20px rgba(27, 34, 52, 0.06);
+      --radius: 16px;
+    }
+
+    body.dark {
+      --bg: #0c1120;
+      --surface: #151c2f;
+      --surface-soft: #1d2640;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #2a3656;
+      --primary: #818cf8;
+      --primary-hover: #a5b4fc;
+      --primary-soft: rgba(129, 140, 248, 0.16);
+      --midterm: #2dd4bf;
+      --midterm-soft: rgba(45, 212, 191, 0.14);
+      --final: #fb7185;
+      --final-soft: rgba(251, 113, 133, 0.15);
+      --success: #4ade80;
+      --success-bg: rgba(34, 197, 94, 0.16);
+      --success-border: #22c55e;
+      --danger: #f87171;
+      --danger-bg: rgba(239, 68, 68, 0.16);
+      --danger-border: #ef4444;
+      --warning: #fbbf24;
+      --warning-bg: rgba(251, 191, 36, 0.14);
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+      transition: background 0.25s ease, color 0.25s ease;
+      padding-bottom: 60px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1e1b4b 0%, #3730a3 50%, #9f1239 100%);
+      color: #fff;
+      padding: 28px 20px 34px;
+      box-shadow: 0 8px 30px rgba(55, 48, 163, 0.25);
+    }
+
+    .hero-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hero-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.3rem, 2.4vw, 1.8rem);
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .hero p {
+      opacity: 0.93;
+      font-size: 0.93rem;
+      margin-top: 2px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.88rem;
+      border: 1px solid transparent;
+      border-radius: 11px;
+      padding: 8px 14px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+    body.dark .btn-primary {
+      color: #0b1120;
+    }
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-danger-soft {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border-color: transparent;
+    }
+    .btn-danger-soft:hover {
+      border-color: var(--danger-border);
+    }
+
+    .btn-success {
+      background: #16a34a;
+      color: #fff;
+    }
+    .btn-success:hover {
+      filter: brightness(0.92);
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: -18px auto 0;
+      padding: 0 16px;
+    }
+
+    /* Exam Switcher Cards */
+    .exam-switcher {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .exam-tab-card {
+      font-family: inherit;
+      text-align: right;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .exam-tab-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+    }
+
+    .exam-tab-card.active-midterm {
+      border-color: var(--midterm);
+      background: var(--midterm-soft);
+    }
+
+    .exam-tab-card.active-final {
+      border-color: var(--final);
+      background: var(--final-soft);
+    }
+
+    .exam-tab-card.active-both {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .exam-card-title {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .exam-card-sub {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .stats-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      position: sticky;
+      top: 10px;
+      z-index: 30;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .stat-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 10px;
+      text-align: center;
+    }
+
+    .stat-label {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .stat-value {
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin-top: 1px;
+    }
+
+    .stat-value.ok { color: var(--success); }
+    .stat-value.bad { color: var(--danger); }
+    .stat-value.accent { color: var(--primary); }
+    .stat-value.grade { color: var(--final); }
+
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .progress-track {
+      flex: 1;
+      height: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      display: flex;
+    }
+
+    .progress-correct {
+      background: #22c55e;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-wrong {
+      background: #ef4444;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-pending {
+      background: var(--primary);
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-text {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .controls-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .tabs-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tab-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: var(--surface-soft);
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .tab-btn {
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 7px 13px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(55, 48, 163, 0.25);
+    }
+    body.dark .tab-btn.active {
+      color: #0b1120;
+    }
+
+    .mode-switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .filters-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .input {
+      font-family: inherit;
+      font-size: 0.9rem;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 9px 13px;
+      outline: none;
+      width: 100%;
+      transition: border-color 0.2s ease;
+    }
+
+    .input:focus {
+      border-color: var(--primary);
+    }
+
+    .status-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .pills-left, .pills-right {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .pill {
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .pill.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .exam-banner {
+      background: var(--warning-bg);
+      color: var(--warning);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    /* Section Dividers */
+    .exam-divider {
+      padding: 14px 18px;
+      border-radius: 14px;
+      font-weight: 800;
+      font-size: 1.08rem;
+      color: #fff;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .exam-divider.midterm {
+      background: linear-gradient(135deg, #0f766e, #0d9488);
+    }
+
+    .exam-divider.final {
+      background: linear-gradient(135deg, #881337, #be123c);
+    }
+
+    .exam-divider span.sub {
+      font-size: 0.84rem;
+      font-weight: 600;
+      opacity: 0.92;
+    }
+
+    .part-divider {
+      padding: 9px 14px;
+      border-radius: 11px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--primary);
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .questions-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      transition: border-color 0.2s ease;
+    }
+
+    .q-card.is-correct {
+      border-right: 5px solid var(--success-border);
+    }
+
+    .q-card.is-wrong {
+      border-right: 5px solid var(--danger-border);
+    }
+
+    .q-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .q-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 28px;
+      padding: 0 9px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .q-num.midterm { background: var(--midterm); }
+    .q-num.final { background: var(--final); }
+    body.dark .q-num.midterm, body.dark .q-num.final { color: #0b1120; }
+
+    .badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .badge.exam-midterm {
+      background: var(--midterm-soft);
+      color: var(--midterm);
+      border-color: transparent;
+    }
+
+    .badge.exam-final {
+      background: var(--final-soft);
+      color: var(--final);
+      border-color: transparent;
+    }
+
+    .badge.type-badge {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: transparent;
+    }
+
+    .q-text {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .q-actions-mini {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      transition: all 0.18s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .icon-btn.bookmarked {
+      background: var(--warning-bg);
+      color: #d97706;
+      border-color: #f59e0b;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .options-grid.tf-grid {
+      grid-template-columns: repeat(2, minmax(120px, 220px));
+    }
+
+    .opt-btn {
+      font-family: inherit;
+      text-align: right;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: all 0.18s ease;
+      line-height: 1.55;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      transform: translateY(-1px);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .opt-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .opt-btn.selected-exam {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .opt-btn.correct {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .opt-btn.correct .opt-letter {
+      background: var(--success-border);
+      color: #fff;
+      border-color: var(--success-border);
+    }
+
+    .opt-btn.wrong {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+      color: var(--danger);
+      font-weight: 700;
+    }
+
+    .opt-btn.wrong .opt-letter {
+      background: var(--danger-border);
+      color: #fff;
+      border-color: var(--danger-border);
+    }
+
+    .opt-status {
+      font-size: 1.05rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .explanation {
+      margin-top: 14px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      line-height: 1.75;
+      animation: fadeIn 0.22s ease;
+    }
+
+    .explanation.ok {
+      background: var(--success-bg);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: var(--text);
+    }
+
+    .explanation.bad {
+      background: var(--danger-bg);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: var(--text);
+    }
+
+    .exp-title {
+      font-weight: 800;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .explanation.ok .exp-title { color: var(--success); }
+    .explanation.bad .exp-title { color: var(--danger); }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .nav-bar {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 46px 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .empty-state h3 {
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .keyboard-hint {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 820px) {
+      .exam-switcher {
+        grid-template-columns: 1fr;
+      }
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+      .options-grid.tf-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .stats-card {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-title-wrap">
+        <div class="hero-icon">🎓</div>
+        <div>
+          <h1>امتحانات الميد تيرم والفاينل 2025/2026 — التفكير الإبداعي (HU332)</h1>
+          <p>جامعة دمياط الأهلية — كلية الحاسبات والمعلومات والذكاء الاصطناعي · أ.د. وائل عبد القادر عوض</p>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-glass" id="themeToggle" title="تبديل الوضع الليلي والنهاري">🌙 الوضع الليلي</button>
+        <button class="btn btn-glass" id="shuffleBtn" title="خلط ترتيب الأسئلة">🔀 ترتيب عشوائي</button>
+        <button class="btn btn-glass" id="resetBtn" title="مسح جميع الإجابات والبدء من جديد">🔄 بدء من جديد</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Exam Selector Cards (Divided clearly between Mid Term & Final) -->
+    <section class="exam-switcher" id="examSwitcher">
+      <button class="exam-tab-card active-midterm" data-exam="midterm">
+        <div class="exam-card-title">
+          <span>📋 امتحان الميد تيرم (Mid Term)</span>
+          <span class="badge exam-midterm">20 سؤال</span>
+        </div>
+        <div class="exam-card-sub">٥ صح أو خطأ (5 درجات) + ١٥ اختيار من متعدد (10 درجات) — الإجمالي 15 درجة</div>
+      </button>
+
+      <button class="exam-tab-card" data-exam="final">
+        <div class="exam-card-title">
+          <span>🎓 امتحان الفاينل (نهاية الفصل)</span>
+          <span class="badge exam-final">45 سؤال</span>
+        </div>
+        <div class="exam-card-sub">١٥ صح أو خطأ (15 درجة) + ٣٠ اختيار من متعدد (45 درجة) — الإجمالي 60 درجة</div>
+      </button>
+
+      <button class="exam-tab-card" data-exam="both">
+        <div class="exam-card-title">
+          <span>📚 الامتحانين معاً (مقسمين)</span>
+          <span class="badge type-badge">65 سؤال</span>
+        </div>
+        <div class="exam-card-sub">عرض الميد تيرم أولاً ثم الفاينل بفواصل واضحة — الإجمالي 75 درجة</div>
+      </button>
+    </section>
+
+    <!-- Live Stats Dashboard -->
+    <section class="stats-card">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">تم الحل</div>
+          <div class="stat-value accent" id="statAnswered">0 / 20</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات صحيحة ✔</div>
+          <div class="stat-value ok" id="statCorrect">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات خاطئة ✘</div>
+          <div class="stat-value bad" id="statWrong">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">الدرجة التقديرية</div>
+          <div class="stat-value grade" id="statGrade">0 / 15</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">نسبة الدقة</div>
+          <div class="stat-value" id="statAccuracy">0%</div>
+        </div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-track">
+          <div class="progress-correct" id="barCorrect" style="width:0%"></div>
+          <div class="progress-wrong" id="barWrong" style="width:0%"></div>
+          <div class="progress-pending" id="barPending" style="width:0%"></div>
+        </div>
+        <div class="progress-text" id="progressLabel">الإنجاز: 0%</div>
+      </div>
+    </section>
+
+    <!-- Controls Panel -->
+    <section class="controls-card">
+      <div class="tabs-row">
+        <div class="tab-group" id="typeTabs">
+          <button class="tab-btn active" data-type="all">كل الأسئلة</button>
+          <button class="tab-btn" data-type="tf">السؤال الأول: صح أو خطأ</button>
+          <button class="tab-btn" data-type="mcq">السؤال الثاني: اختيار من متعدد</button>
+        </div>
+
+        <div class="mode-switch">
+          <div class="tab-group" id="quizModeTabs">
+            <button class="tab-btn active" data-mode="instant">⚡ تصحيح فوري</button>
+            <button class="tab-btn" data-mode="exam">📝 محاكاة الامتحان</button>
+          </div>
+          <div class="tab-group" id="viewModeTabs">
+            <button class="tab-btn active" data-view="list">📋 ورقة كاملة</button>
+            <button class="tab-btn" data-view="single">🎯 سؤال بسؤال</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filters-row">
+        <input type="text" id="searchInput" class="input" placeholder="🔍 ابحث في أسئلة الامتحان (مثال: Scamper، القبعة الزرقاء، التنافر، الحضانة، الصورة الحالية)..." />
+      </div>
+
+      <div class="status-pills">
+        <div class="pills-left" id="statusPills">
+          <button class="pill active" data-status="all">الكل</button>
+          <button class="pill" data-status="unanswered">لم يُحل بعد</button>
+          <button class="pill" data-status="correct">الصحيحة ✔</button>
+          <button class="pill" data-status="wrong">الخاطئة ✘</button>
+          <button class="pill" data-status="bookmarked">المحفوظة ⭐ (<span id="bookmarkCount">0</span>)</button>
+        </div>
+        <div class="pills-right">
+          <button class="btn btn-danger-soft" id="retryWrongBtn" style="display:none;">🔁 إعادة حل الأخطاء فقط</button>
+        </div>
+      </div>
+
+      <div class="exam-banner" id="examBanner" style="display:none;">
+        <span id="examBannerText">📝 وضع محاكاة الامتحان: اختر إجاباتك أولاً دون ظهور النتيجة، ثم اضغط على زر تسليم وتصحيح الامتحان.</span>
+        <button class="btn btn-success" id="submitExamBtn">✅ تسليم وتصحيح الامتحان</button>
+      </div>
+    </section>
+
+    <!-- Questions Area -->
+    <section id="questionsContainer" class="questions-list"></section>
+
+    <!-- Single-Mode Navigation -->
+    <section id="navBar" class="nav-bar" style="display:none;"></section>
+    <div id="keyboardHint" class="keyboard-hint" style="display:none;">
+      اختصارات لوحة المفاتيح في وضع السؤال الواحد: الأسهم يمين/يسار للتنقل بين الأسئلة، والأرقام 1-4 لاختيار الإجابة.
+    </div>
+  </main>
+
+  <script>
+    const QUESTIONS = [
+      // =========================================================================
+      // القسم الأول: امتحان الميد تيرم (Mid Term Exam 2025-2026) — 20 سؤال / 15 درجة
+      // =========================================================================
+
+      // --- السؤال الأول (الميد تيرم): صح أو خطأ (5 أسئلة × 1 درجة = 5 درجات) ---
+      {
+        id: "mid-tf-1", exam: "midterm", type: "tf", num: 1, points: 1,
+        q: "التفكير المجرد يعتمد على المستوى التصوري للأشياء.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ لأن التفكير المجرد أرقى من المستوى التصوري، ويعتمد على المعاني والألفاظ والأرقام والرموز بدلاً من الصور الذهنية للأشياء."
+      },
+      {
+        id: "mid-tf-2", exam: "midterm", type: "tf", num: 2, points: 1,
+        q: "الإبداع عملية غير قابلة للتدريب وفق خطوات ومراحل منتظمة.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ الإبداع عملية عقلية إنتاجية قابلة للتنمية والتدريب، وتمر بمراحل منتظمة هي: التحضير، فالحضانة، فالإشراق، فالتحقيق."
+      },
+      {
+        id: "mid-tf-3", exam: "midterm", type: "tf", num: 3, points: 1,
+        q: "إن تهويل الموقف والمبالغة في نواتجه من معوقات التفكير.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تضخيم الموقف والتهويل من أوائل معوقات التفكير السليم لأنه يسبب انفعالاً وخوفاً يمنع الفهم السليم."
+      },
+      {
+        id: "mid-tf-4", exam: "midterm", type: "tf", num: 4, points: 1,
+        q: "التفكير الخرافي هو تفكير يتمسك صاحبه بالأفكار المتطرفة وبالميل إلى القبول المطلق أو الرفض المطلق.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ هذا تعريف «التفكير التسلطي» (مغلق ومتطرف: قبول أو رفض مطلق). أما التفكير الخرافي فيربط الأحداث العشوائية بروابط وهمية وأسباب فوق طبيعية."
+      },
+      {
+        id: "mid-tf-5", exam: "midterm", type: "tf", num: 5, points: 1,
+        q: "أحد مهارات التفكير هي مهارة التنظيم.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ مهارة التنظيم (وتشمل المقارنة والتصنيف والترتيب) هي المهارة الرابعة من مهارات التفكير الأساسية الثماني."
+      },
+
+      // --- السؤال الثاني (الميد تيرم): اختيار من متعدد (15 سؤالاً — 10 درجات) ---
+      {
+        id: "mid-mcq-1", exam: "midterm", type: "mcq", num: 1, points: 10 / 15,
+        q: "هو ذلك التفكير الذي يتبعه الشخص اعتماداً على الأفكار الجاهزة.",
+        options: ["التفكير المنطقي", "التفكير النمطي", "التفكير الابداعي", "كل ما سبق"],
+        answer: 1,
+        explanation: "التفكير النمطي يعتمد على أفكار جاهزة مصدرها العادات والتقاليد والموروثات دون فحص أسبابها أو تجديدها."
+      },
+      {
+        id: "mid-mcq-2", exam: "midterm", type: "mcq", num: 2, points: 10 / 15,
+        q: "مجموعة من مهارات التفكير لحل المشكلات.",
+        options: ["الذكاء", "المعرفة", "التفكير الإبداعي", "كل ما سبق"],
+        answer: 0,
+        explanation: "يُعرّف الذكاء في المقرر (وفق جاردنر والاتجاهات الحديثة) بأنه مجموعة من مهارات التفكير والقدرات التي تيسّر حل المشكلات."
+      },
+      {
+        id: "mid-mcq-3", exam: "midterm", type: "mcq", num: 3, points: 10 / 15,
+        q: "تعتبر من معوقات التفكير السليم، ومن أمثلتها الاستنباط والاستقراء والتمثيل.",
+        options: ["خداع الحواس", "المغالطات", "القياس الخاطئ", "كل ما سبق"],
+        answer: 1,
+        explanation: "المغالطات من معوقات التفكير السليم الـ ١٧، ومن أمثلتها في الكتاب: مغالطات الاستنباط، والاستقراء (سيارة يابانية معطلة ← كلها معطلة)، والتمثيل (الملدوغ يخاف من الحبل)."
+      },
+      {
+        id: "mid-mcq-4", exam: "midterm", type: "mcq", num: 4, points: 10 / 15,
+        q: "يعتبره البعض تفكيراً شاملاً معقولاً يعتمد على ما يعتقد به الفرد، أو يقوم بأدائه، ويعتبره البعض استدلالاً منطقياً.",
+        options: ["التفكير المنطقي", "التفكير النمطي", "التفكير الناقد", "التفكير الابداعي"],
+        answer: 2,
+        explanation: "هذا من التعريفات المعتمدة لـ«التفكير الناقد» الذي يقوم على الملاحظة الدقيقة والتحليل والتقويم المنطقي الموضوعي لاتخاذ قرار مدروس."
+      },
+      {
+        id: "mid-mcq-5", exam: "midterm", type: "mcq", num: 5, points: 10 / 15,
+        q: "يتصف بتنوع الاجابات المنتجة ويعتبره البعض القدرة على حل المشكلات في أي موقف يتعرض له الفرد.",
+        options: ["التفكير المنطقي", "التفكير النمطي", "التفكير الناقد", "التفكير الابداعي"],
+        answer: 3,
+        explanation: "التفكير الإبداعي تفكير فريد تتنوع إجاباته المنتجة، ويتصف بالجدة والأصالة والطلاقة والمرونة والقدرة على حل المشكلات."
+      },
+      {
+        id: "mid-mcq-6", exam: "midterm", type: "mcq", num: 6, points: 10 / 15,
+        q: "هي معرفة الشخص بأخطائه أو نقصه في التدريب باستمرار ومعرفة نتائج أداءه يحد من أخطائه ويشجعه على القيام بالأداء المطلوب.",
+        options: ["التغذية الراجعة", "توجيه الشخص", "الطريقة الجزئية المعكوسة", "كل ما سبق"],
+        answer: 0,
+        explanation: "التغذية الراجعة الإيجابية تعني معرفة المتدرب بأخطائه ونتائج أدائه باستمرار، مما يقلل الأخطاء ويشجع على تحسين الأداء."
+      },
+      {
+        id: "mid-mcq-7", exam: "midterm", type: "mcq", num: 7, points: 10 / 15,
+        q: "يمثل استجابة لمثيرات لها علاقة بالمهارة.",
+        options: ["البعد النفسي", "البعد المعرفي", "البعد التنسيقي", "البعد المعياري"],
+        answer: 2,
+        explanation: "البعد التنسيقي (التآزر) يشمل التآزر الحركي والاستجابة لمثيرات لها علاقة بالمهارة (مثل وضع الإصبع تحت الكلمة المنطوقة)."
+      },
+      {
+        id: "mid-mcq-8", exam: "midterm", type: "mcq", num: 8, points: 10 / 15,
+        q: "يستخدم للحكم على الأداء الماهر وتحديد المستويات المقبولة.",
+        options: ["البعد الإدراكي", "البعد المعرفي", "البعد المعياري", "كل ما سبق"],
+        answer: 2,
+        explanation: "البعد المعياري (التقييمي) وظيفته الحكم على الأداء وتحديد مستويات الإتقان المقبولة (مميز، متوسط، متدنٍ) ويتعلق بالمدرب والمتدرب."
+      },
+      {
+        id: "mid-mcq-9", exam: "midterm", type: "mcq", num: 9, points: 10 / 15,
+        q: "تهدف إلى استخدام المعلومات السابقة لإضافة معلومات جديدة.",
+        options: ["مهارة الاستنباط", "مهارة التحليل", "مهارة التذكر", "مهارة جمع المعلومات"],
+        answer: 0,
+        explanation: "مهارة الاستنباط تستخدم المعلومات السابقة لإضافة معلومات جديدة، وتشمل: الاستدلال، والتنبؤ، والتفصيل، والتمثيل."
+      },
+      {
+        id: "mid-mcq-10", exam: "midterm", type: "mcq", num: 10, points: 10 / 15,
+        q: "في تقاطع طرق قابلت مجموعة من الناس يحملقون جميعاً في السماء. من دون تفكير ستنظر أنت أيضاً إلى الأعلى. لماذا؟",
+        options: ["الثقة الزائدة", "مغالطة التكلفة الزائدة", "العقل الجمعي", "كل ما سبق"],
+        answer: 2,
+        explanation: "العقل الجمعي يجعلنا نفعل ما يفعله الآخرون دون تفكير، ومن أشهر أمثلته النظر للسماء مع المحملقين والتصفيق الجماعي."
+      },
+      {
+        id: "mid-mcq-11", exam: "midterm", type: "mcq", num: 11, points: 10 / 15,
+        q: "عملية دمج فكرتين أو أكثر (مستقلة عن بعضها البعض) في فكرة جديدة لم تكن موجودة من قبل.",
+        options: ["الثقة الزائدة", "التفكير الابداعي", "التفكير المنطقي", "التفكير الناقد"],
+        answer: 1,
+        explanation: "من أبرز تعريفات ومكونات التفكير الإبداعي/الابتكاري أنه دمج فكرتين مستقلتين أو أكثر لإنتاج فكرة جديدة لم تكن موجودة من قبل."
+      },
+      {
+        id: "mid-mcq-12", exam: "midterm", type: "mcq", num: 12, points: 10 / 15,
+        q: "حالة من القلق والخوف اللاشعوري والتردد بالقيام بالعمل والبحث عن الحلول.",
+        options: ["مرحلة الاعداد", "مرحلة الحضانة", "مرحلة الاشراق", "مرحلة التحقيق"],
+        answer: 1,
+        explanation: "هذا هو تفسير العالم جيلفورد لـ«مرحلة الحضانة» (المرحلة الثانية واللاشعورية من مراحل التفكير الإبداعي)."
+      },
+      {
+        id: "mid-mcq-13", exam: "midterm", type: "mcq", num: 13, points: 10 / 15,
+        q: "تقاس هذه القدرة بحساب عدد الأفكار التي يقدمها الفرد عن موضوع معين في وحدة زمنية ثابتة مقارنة مع أداء الآخرين.",
+        options: ["الثقة الزائدة", "المرونة", "الطلاقة", "الأصالة"],
+        answer: 2,
+        explanation: "الطلاقة (Fluency) هي إنتاج أكبر عدد من الأفكار الإبداعية حول موضوع في وحدة زمنية ثابتة مقارنة بالأقران."
+      },
+      {
+        id: "mid-mcq-14", exam: "midterm", type: "mcq", num: 14, points: 10 / 15,
+        q: "هي الصورة التي يرى بها الآخرون شخص ما.",
+        options: ["الصورة الحالية", "الصورة المثلى", "الصورة المرآة", "كل ما سبق"],
+        answer: 0,
+        explanation: "«الصورة الحالية» هي الصورة التي يرى بها الآخرون الشخص أو المؤسسة، بينما «الصورة المرآة» هي الصورة التي يرى بها الشخص نفسه."
+      },
+      {
+        id: "mid-mcq-15", exam: "midterm", type: "mcq", num: 15, points: 10 / 15,
+        q: "من أحد خطوات تعلم المهارة الذهنية:",
+        options: ["التغذية الراجعة", "ممارسة المهارة", "تعلم الإطار النظري", "جميع ما سبق"],
+        answer: 3,
+        explanation: "تشمل خطوات تعلم المهارة الذهنية الـ ١٣: الإطار النظري، وممارسة المهارة خطوة خطوة وتحت إشراف المدرب، والتغذية الراجعة الذاتية والإيجابية."
+      },
+
+      // =========================================================================
+      // القسم الثاني: امتحان الفاينل (نهاية الفصل الأول 2025/2026) — 45 سؤال / 60 درجة
+      // =========================================================================
+
+      // --- السؤال الأول (الفاينل): صح أو خطأ (15 سؤالاً × 1 درجة = 15 درجة) ---
+      {
+        id: "fin-tf-1", exam: "final", type: "tf", num: 1, points: 1,
+        q: "التفكير المجرد يعتمد على المستوى التصوري للأشياء.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ التفكير المجرد أرقى من المستوى التصوري، ويعتمد على المعاني والألفاظ والأرقام ويتقدم بتقدم اللغة."
+      },
+      {
+        id: "fin-tf-2", exam: "final", type: "tf", num: 2, points: 1,
+        q: "الإبداع صفة غير قابلة للتدريب وفق خطوات ومراحل منتظمة.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ الإبداع قابل للتدريب والتنمية عبر خطوات ومراحل منتظمة (التحضير، الحضانة، الإشراق، التحقيق) وأدوات عملية."
+      },
+      {
+        id: "fin-tf-3", exam: "final", type: "tf", num: 3, points: 1,
+        q: "إن تهويل الموقف والمبالغة في مواجهته من معوقات التفكير.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تضخيم الموقف والتهويل يولّد انفعالاً وخوفاً يمنع الفهم السليم، وهو من معوقات التفكير."
+      },
+      {
+        id: "fin-tf-4", exam: "final", type: "tf", num: 4, points: 1,
+        q: "التفكير الخرافي هو تفكير يتمسك صاحبه بالأفكار المتطرفة ويميل إلى القبول المطلق أو الرفض المطلق.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ هذا تعريف «التفكير التسلطي» (مغلق ومتطرف: قبول أو رفض مطلق)، وليس التفكير الخرافي الذي يفسر الأحداث بروابط وهمية وأسباب فوق طبيعية."
+      },
+      {
+        id: "fin-tf-5", exam: "final", type: "tf", num: 5, points: 1,
+        q: "أحد مهارات التفكير هي مهارة التنظيم.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التنظيم (المقارنة والتصنيف والترتيب) إحدى مهارات التفكير الأساسية الثماني."
+      },
+      {
+        id: "fin-tf-6", exam: "final", type: "tf", num: 6, points: 1,
+        q: "وهم جسد السباح هي أفكار يجب تجنبها للوصول إلى تفكير واضح.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ «وهم جسد السباح» (الخلط بين معيار الاختيار ونتيجة النشاط) هو أول الأخطاء العشرة في «فن التفكير الواضح» التي يجب تجنبها."
+      },
+      {
+        id: "fin-tf-7", exam: "final", type: "tf", num: 7, points: 1,
+        q: "من أحد أساليب الاقناع هي الالحاح.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ أساليب الإقناع الأربعة هي: المقارنة، والإلحاح (التكرار الراهن وللتذكير)، والمميزات التنافسية، والعرض المتكامل."
+      },
+      {
+        id: "fin-tf-8", exam: "final", type: "tf", num: 8, points: 1,
+        q: "مرحلة الحضانة ليست من ضمن مراحل التفكير الابداعي.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ مرحلة الحضانة (Incubation) هي المرحلة الثانية والأساسية من مراحل التفكير الإبداعي الأربع."
+      },
+      {
+        id: "fin-tf-9", exam: "final", type: "tf", num: 9, points: 1,
+        q: "تجنب مناقشة أفكارك في مراحلها الأولى مع الأشخاص الذين يكثرون من النقد.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ وردت هذه النصيحة نصياً ضمن أساليب تنمية التفكير الابتكاري حتى لا يُجهض النقد المبكر الفكرة الوليدة."
+      },
+      {
+        id: "fin-tf-10", exam: "final", type: "tf", num: 10, points: 1,
+        q: "المرونة يقصد بها القدرة على توليد أفكار متنوعة وجديدة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المرونة (Flexibility) هي القدرة على توليد أفكار متنوعة وغير تقليدية وتغيير مسار التفكير بتغير الموقف."
+      },
+      {
+        id: "fin-tf-11", exam: "final", type: "tf", num: 11, points: 1,
+        q: "الشباب هم فقط أصحاب الأفكار الإبداعية.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ هذه من خرافات الإبداع الشائعة، فالإبداع لا يرتبط بعمر معين ويمكن لأي شخص في أي مرحلة عمرية أن يبدع."
+      },
+      {
+        id: "fin-tf-12", exam: "final", type: "tf", num: 12, points: 1,
+        q: "تحتاج أن تعاني وتتعب وتجتهد كثيراً حتى تكون مبدعاً.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ هذه من أشهر خرافات الإبداع («خرافة المعاناة والألم»)؛ فالإبداع يتطلب تدريباً وممارسة وبيئة آمنة وذهناً مسترخياً، ولا يشترط المعاناة النفسية أو العذاب."
+      },
+      {
+        id: "fin-tf-13", exam: "final", type: "tf", num: 13, points: 1,
+        q: "طريقة Scamper تعبر عن أي شئ جديد ما هو الا نتيجة فكرة قديمة مطورة قد تم معالجتها.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تقوم استراتيجية SCAMPER (الاستبدال، الدمج، التكييف، التعديل، الاستخدامات الأخرى، الحذف، العكس) على تطوير ومعالجة الأفكار القائمة لإنتاج أفكار جديدة."
+      },
+      {
+        id: "fin-tf-14", exam: "final", type: "tf", num: 14, points: 1,
+        q: "استخدام الأسئلة الفعالة ليست من أدوات التفكير الابداعي.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ طرح الأسئلة الفعالة (مثل «ماذا لو؟» و«لماذا؟») يُعد من أهم أدوات وأساليب توليد الأفكار الإبداعية."
+      },
+      {
+        id: "fin-tf-15", exam: "final", type: "tf", num: 15, points: 1,
+        q: "حرية الفكر هي عملية اخضاع كل القيم الثقافية والنظم لجدل الاثبات والنفي.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ حرية الفكر تعني التحرر من التقليد الأعمى وإخضاع الأفكار والقيم الثقافية والنظم للفحص النقدي وجدل الإثبات والنفي."
+      },
+
+      // --- السؤال الثاني (الفاينل): اختيار من متعدد (30 سؤالاً × 1.5 درجة = 45 درجة) ---
+      {
+        id: "fin-mcq-1", exam: "final", type: "mcq", num: 1, points: 1.5,
+        q: "هو ذلك التفكير الذي يتبعه الشخص اعتماداً على الأفكار الجاهزة.",
+        options: ["التفكير المنطقي", "التفكير النمطي", "التفكير الابداعي", "كل ما سبق"],
+        answer: 1,
+        explanation: "التفكير النمطي يعتمد على أفكار جاهزة مستمدة من العادات والتقاليد والموروثات دون فحص أو تطوير."
+      },
+      {
+        id: "fin-mcq-2", exam: "final", type: "mcq", num: 2, points: 1.5,
+        q: "مجموعة من مهارات التفكير لحل المشكلات.",
+        options: ["الذكاء", "المعرفة", "التفكير الإبداعي", "كل ما سبق"],
+        answer: 0,
+        explanation: "يُعرّف الذكاء في المقرر (وفق جاردنر) بأنه مجموعة من مهارات التفكير التي تمكّن الفرد من حل المشكلات."
+      },
+      {
+        id: "fin-mcq-3", exam: "final", type: "mcq", num: 3, points: 1.5,
+        q: "تعتبر من معوقات التفكير السليم، ومن أمثلتها الاستنباط والاستقراء والتمثيل.",
+        options: ["خداع الحواس", "المغالطات", "القياس الخاطئ", "كل ما سبق"],
+        answer: 1,
+        explanation: "المغالطات من معوقات التفكير السليم، ومن أمثلتها في المنهج: مغالطات الاستنباط، والاستقراء، والتمثيل."
+      },
+      {
+        id: "fin-mcq-4", exam: "final", type: "mcq", num: 4, points: 1.5,
+        q: "يعتبره البعض تفكيراً شاملاً معقولاً يعتمد على ما يعتقد به الفرد، أو يقوم بأدائه، ويعتبره البعض استدلالاً منطقياً.",
+        options: ["التفكير المنطقي", "التفكير النمطي", "التفكير الناقد", "التفكير الابداعي"],
+        answer: 2,
+        explanation: "هذا التعريف يخص «التفكير الناقد» باعتباره تفكيراً شاملاً معقولاً وعملية تقويمية موضوعية."
+      },
+      {
+        id: "fin-mcq-5", exam: "final", type: "mcq", num: 5, points: 1.5,
+        q: "يتصف بتنوع الاجابات المنتجة ويعتبره البعض القدرة على حل المشكلات في أي موقف يتعرض له الفرد.",
+        options: ["التفكير المنطقي", "التفكير النمطي", "التفكير الناقد", "التفكير الابداعي"],
+        answer: 3,
+        explanation: "التفكير الإبداعي يتصف بتنوع الإجابات المنتجة والطلاقة والمرونة والأصالة والقدرة على حل المشكلات بطرق مبتكرة."
+      },
+      {
+        id: "fin-mcq-6", exam: "final", type: "mcq", num: 6, points: 1.5,
+        q: "هي معرفة الشخص بأخطائه أو نقصه في التدريب باستمرار ومعرفة نتائج أداءه يحد من أخطائه ويشجعه على القيام بالأداء المطلوب.",
+        options: ["التغذية الراجعة", "توجيه الشخص", "الطريقة الجزئية المعكوسة", "كل ما سبق"],
+        answer: 0,
+        explanation: "التغذية الراجعة تعني معرفة المتدرب بأخطائه ونتائج أدائه باستمرار، مما يقلل الأخطاء ويعزز الأداء المطلوب."
+      },
+      {
+        id: "fin-mcq-7", exam: "final", type: "mcq", num: 7, points: 1.5,
+        q: "يمثل استجابة لمثيرات لها علاقة بالمهارة.",
+        options: ["البعد النفسي", "البعد المعرفي", "البعد التنسيقي", "البعد المعياري"],
+        answer: 2,
+        explanation: "البعد التنسيقي (التآزر) يشمل التآزر الحركي والاستجابة للمثيرات المرتبطة بالمهارة."
+      },
+      {
+        id: "fin-mcq-8", exam: "final", type: "mcq", num: 8, points: 1.5,
+        q: "يستخدم للحكم على الأداء الماهر وتحديد المستويات المقبولة.",
+        options: ["البعد الإدراكي", "البعد المعرفي", "البعد المعياري", "كل ما سبق"],
+        answer: 2,
+        explanation: "البعد المعياري (التقييمي) يُستخدم للحكم على الأداء وتحديد مستويات الإتقان المقبولة."
+      },
+      {
+        id: "fin-mcq-9", exam: "final", type: "mcq", num: 9, points: 1.5,
+        q: "تهدف إلى استخدام المعلومات السابقة لإضافة معلومات جديدة.",
+        options: ["مهارة الاستنباط", "مهارة التحليل", "مهارة التذكر", "مهارة جمع المعلومات"],
+        answer: 0,
+        explanation: "مهارة الاستنباط توظّف المعلومات السابقة لإضافة معلومات جديدة عبر الاستدلال والتنبؤ والتفصيل والتمثيل."
+      },
+      {
+        id: "fin-mcq-10", exam: "final", type: "mcq", num: 10, points: 1.5,
+        q: "في تقاطع طرق قابلت مجموعة من الناس يحملقون جميعاً في السماء. من دون تفكير ستنظر أنت أيضاً إلى الأعلى. لماذا؟",
+        options: ["الثقة الزائدة", "مغالطة التكلفة الزائدة", "العقل الجمعي", "كل ما سبق"],
+        answer: 2,
+        explanation: "هذا مثال كلاسيكي على «العقل الجمعي» في كتاب فن التفكير الواضح؛ حيث يقلّد الإنسان سلوك الجماعة تلقائياً دون تفكير."
+      },
+      {
+        id: "fin-mcq-11", exam: "final", type: "mcq", num: 11, points: 1.5,
+        q: "عملية دمج فكرتين أو أكثر (مستقلة عن بعضها البعض) في فكرة جديدة لم تكن موجودة من قبل.",
+        options: ["الثقة الزائدة", "التفكير الابداعي", "التفكير المنطقي", "التفكير الناقد"],
+        answer: 1,
+        explanation: "دمج فكرتين مستقلتين أو أكثر لإنتاج فكرة جديدة تماماً من التعريفات الأساسية للتفكير الإبداعي/الابتكاري."
+      },
+      {
+        id: "fin-mcq-12", exam: "final", type: "mcq", num: 12, points: 1.5,
+        q: "حالة من القلق والخوف اللاشعوري والتردد بالقيام بالعمل والبحث عن الحلول.",
+        options: ["مرحلة الاعداد", "مرحلة الحضانة", "مرحلة الاشراق", "مرحلة التحقيق"],
+        answer: 1,
+        explanation: "عرّف جيلفورد «مرحلة الحضانة» بهذه الكلمات، وهي المرحلة الثانية واللاشعورية في العملية الإبداعية."
+      },
+      {
+        id: "fin-mcq-13", exam: "final", type: "mcq", num: 13, points: 1.5,
+        q: "تقاس هذه القدرة بحساب عدد الأفكار التي يقدمها الفرد عن موضوع معين في وحدة زمنية ثابتة مقارنة مع أداء الآخرين.",
+        options: ["الثقة الزائدة", "المرونة", "الطلاقة", "الأصالة"],
+        answer: 2,
+        explanation: "الطلاقة (Fluency) تقيس غزارة وعدد الأفكار الإبداعية في زمن محدد مقارنة بالأقران."
+      },
+      {
+        id: "fin-mcq-14", exam: "final", type: "mcq", num: 14, points: 1.5,
+        q: "هي الصورة التي يرى بها الآخرون شخص ما.",
+        options: ["الصورة الحالية", "الصورة المثلى", "الصورة المرآة", "كل ما سبق"],
+        answer: 0,
+        explanation: "«الصورة الحالية» هي الصورة التي يرى بها الآخرون الشخص، بينما «الصورة المرآة» هي الصورة التي يرى بها الشخص نفسه."
+      },
+      {
+        id: "fin-mcq-15", exam: "final", type: "mcq", num: 15, points: 1.5,
+        q: "من أحد خطوات تعلم المهارة الذهنية:",
+        options: ["التغذية الراجعة", "ممارسة المهارة", "تعلم الإطار النظري", "جميع ما سبق"],
+        answer: 3,
+        explanation: "جميعها من الخطوات الـ ١٣ لتعلم المهارة الذهنية: الإطار النظري، والممارسة المتأنية، والتغذية الراجعة."
+      },
+      {
+        id: "fin-mcq-16", exam: "final", type: "mcq", num: 16, points: 1.5,
+        q: "يتصف التفكير بالخصائص التالية:",
+        options: ["سلوك غير مرئي أو ملموس", "يشتمل على مجموعة من العمليات المعرفية", "سلسلة من النشاطات الذهنية", "كل ما سبق"],
+        answer: 3,
+        explanation: "جميع الخيارات الثلاثة من خصائص التفكير السبع المذكورة في الفصل الأول."
+      },
+      {
+        id: "fin-mcq-17", exam: "final", type: "mcq", num: 17, points: 1.5,
+        q: "من مكونات التفكير:",
+        options: ["الاعتقادات", "الأفكار", "الفعل والنتيجة", "كل ما سبق"],
+        answer: 3,
+        explanation: "تتكامل مكونات التفكير الأربعة معاً: الاعتقادات ← الأفكار ← الفعل ← النتيجة."
+      },
+      {
+        id: "fin-mcq-18", exam: "final", type: "mcq", num: 18, points: 1.5,
+        q: "من مستويات التفكير المستوى التصوري وهو شائع لدى:",
+        options: ["الشباب", "الشيوخ", "الأطفال", "كل ما سبق"],
+        answer: 2,
+        explanation: "المستوى التصويري/التصوري أكثر شيوعاً عند الأطفال (الألعاب الإيهامية وأحلام اليقظة)، وإن كان الراشدون قد يستخدمونه أحياناً."
+      },
+      {
+        id: "fin-mcq-19", exam: "final", type: "mcq", num: 19, points: 1.5,
+        q: "من بواعث التفكير وأسبابه:",
+        options: ["الدهشة والاستغراب", "الفضول", "وجود مشكلة", "كل ما سبق"],
+        answer: 3,
+        explanation: "الدهشة والاستغراب، والفضول، ووجود مشكلة كلها من بواعث التفكير السبعة."
+      },
+      {
+        id: "fin-mcq-20", exam: "final", type: "mcq", num: 20, points: 1.5,
+        q: "تشير إلى نشاط معقد (Complex act) معين يتطلب فترة من التدريب المقصود والممارسة المنظمة والخبرة المضبوطة.",
+        options: ["المهارة", "التدريب", "الذكاء", "كل ما سبق"],
+        answer: 0,
+        explanation: "هذا هو التعريف النصي الأول لـ«المهارة» في بداية الفصل الثاني."
+      },
+      {
+        id: "fin-mcq-21", exam: "final", type: "mcq", num: 21, points: 1.5,
+        q: "خصائص المهارة:",
+        options: ["التآزر الحركي", "أنماط الاستجابة", "الذكاء", "أ، ب"],
+        answer: 3,
+        explanation: "خصائص المهارة الثلاث الأساسية هي: سلسلة استجابات S.R، التآزر الحسي الحركي، وأنماط الاستجابة (إذن الإجابة أ، ب)."
+      },
+      {
+        id: "fin-mcq-22", exam: "final", type: "mcq", num: 22, points: 1.5,
+        q: "تشمل المهارة على عدة أبعاد، هي:",
+        options: ["النفسي", "الإدراكي", "التنسيقي", "كل ما سبق"],
+        answer: 3,
+        explanation: "أبعاد المهارة الخمسة تشمل: الإدراكي، والمعرفي، والنفسي، والتنسيقي، والمعياري."
+      },
+      {
+        id: "fin-mcq-23", exam: "final", type: "mcq", num: 23, points: 1.5,
+        q: "كانت حملة الدعاية قائمة فعلاً منذ أربعة أشهر، وكانت بعيدة كل البعد عن الميزانية المرصودة للنجاح، وقد كان من رأيي أن توقف الحملة فوراً؛ إلا أن مدير الحملة اعترض دافعاً بالحجة التالية: (لقد استثمرنا بالفعل أموالاً كثيرة في هذه الحملة) - المعنى:",
+        options: ["مغالطة العقل الجمعي", "مغالطة الثقة الزائدة", "مغالطة التكلفة الغارقة", "مغالطة الانحياز المعرفي"],
+        answer: 2,
+        explanation: "الاستمرار في مشروع أو حملة دعاية فاشلة لمجرد أننا أنفقنا فيها أموالاً بالفعل هو المثال النصي لـ«مغالطة التكلفة الغارقة»."
+      },
+      {
+        id: "fin-mcq-24", exam: "final", type: "mcq", num: 24, points: 1.5,
+        q: "أعرف شخصاً يعيش في قلب حي لا يوصد بابه أبداً، ولا مرة، حتى حين يكون مسافراً في إجازة، ولم يحدث قط أن اقتحم منزله.",
+        options: ["مغالطة العقل الجمعي", "مغالطة الثقة الزائدة", "مغالطة التكلفة الغارقة", "مغالطة الانحياز المعرفي"],
+        answer: 3,
+        explanation: "هذا المثال من كتاب «فن التفكير الواضح» لرولف دوبلي على «الانحياز المعرفي / الإتاحة»؛ حيث نعتمد على قصة شخصية يسهل تذكرها بدلاً من الإحصاءات الحقيقية."
+      },
+      {
+        id: "fin-mcq-25", exam: "final", type: "mcq", num: 25, points: 1.5,
+        q: "قمت بشراء سيارة جديدة، لكن سرعان ما ندمت على الاختيار؛ فصوت الموتور عالي والمقاعد غير مريحة. ما العمل؟ أنت لن تستطيع أن تعيد السيارة، ولهذا تقنع نفسك بأن الموتور العالي والمقاعد غير المريحة أفضل حتى تحميك من النعاس على عجلة القيادة، وأنك قمت بشراء سيارة آمنة على نحو خاص، ثم تعود راضياً عن اختيارك من جديد.",
+        options: ["مغالطة العقل الجمعي", "مغالطة الثقة الزائدة", "مغالطة التكلفة الغارقة", "مغالطة التنافر المعرفي"],
+        answer: 3,
+        explanation: "إعادة تأويل الموقف بكذبات صغيرة لتبرير قرار خاطئ وتقليل التناقض الداخلي (مثل قصة السيارة المزعجة والثعلب والعنب) هو «التنافر المعرفي»."
+      },
+      {
+        id: "fin-mcq-26", exam: "final", type: "mcq", num: 26, points: 1.5,
+        q: "من أدوات التفكير:",
+        options: ["الاسترجاع", "اللغة", "التجريد", "كل ما سبق"],
+        answer: 3,
+        explanation: "أدوات التفكير الأربع في الفصل الأول هي: الاسترجاع، والأفكار العامة والمعاني الكلية، والتجريد، واللغة."
+      },
+      {
+        id: "fin-mcq-27", exam: "final", type: "mcq", num: 27, points: 1.5,
+        q: "يمكنك التأثير في الآخرين من خلال:",
+        options: ["الذكاء", "التحكم بلغة الجسد", "التجريد", "كل ما سبق"],
+        answer: 1,
+        explanation: "النصيحة الأولى من النصائح الثماني للتأثير بالآخرين والإقناع هي «التحكم بلغة الجسد» (الاسترخاء، الصوت المسموع دون صراخ، والابتسامة)."
+      },
+      {
+        id: "fin-mcq-28", exam: "final", type: "mcq", num: 28, points: 1.5,
+        q: "محركات التفكير الابداعي هي:",
+        options: ["المشاكل", "اسعاد الآخرين", "تحقيق الذات", "كل ما سبق"],
+        answer: 3,
+        explanation: "تتعدد محركات ودوافع التفكير الإبداعي لتشمل مواجهة المشكلات، والرغبة في إسعاد الآخرين ونفعهم، والسعي نحو تحقيق الذات."
+      },
+      {
+        id: "fin-mcq-29", exam: "final", type: "mcq", num: 29, points: 1.5,
+        q: "في برنامج القبعات، ترمز القبعة الزرقاء إلى:",
+        options: ["التفكير الحيادي", "التفكير العاطفي", "التفكير الشامل", "التفكير المتفائل"],
+        answer: 2,
+        explanation: "في قبعات التفكير الست لإدوارد دي بونو: البيضاء (الحيادي)، الحمراء (العاطفي)، الصفراء (المتفائل)، والزرقاء ترمز لـ«التفكير الشامل» وإدارة وتنظيم التفكير."
+      },
+      {
+        id: "fin-mcq-30", exam: "final", type: "mcq", num: 30, points: 1.5,
+        q: "من معوقات التفكير الابداعي:",
+        options: ["المعوقات الداخلية", "المعوقات المتوسطة", "المعوقات الخارجية", "أ، ج"],
+        answer: 3,
+        explanation: "تنقسم معوقات التفكير الإبداعي في الفصل الثالث إلى نوعين رئيسيين هما: المعوقات الداخلية والمعوقات الخارجية (إذن الإجابة أ، ج)."
+      }
+    ];
+
+    const STORAGE_KEY = "midterm_final_2025_2026_quiz_v1";
+    const MCQ_LETTERS = ["أ", "ب", "ج", "د"];
+    const TF_OPTIONS = ["أ. ✔ (صح)", "ب. ✘ (خطأ)"];
+
+    let state = {
+      exam: "midterm",     // "midterm" | "final" | "both"
+      answers: {},
+      bookmarks: {},
+      quizMode: "instant", // "instant" | "exam"
+      examSubmitted: false,
+      viewMode: "list",    // "list" | "single"
+      typeFilter: "all",   // "all" | "tf" | "mcq"
+      statusFilter: "all",
+      search: "",
+      shuffled: false,
+      order: QUESTIONS.map(q => q.id),
+      singleIndex: 0,
+      dark: false
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const saved = JSON.parse(raw);
+        if (saved.answers) state.answers = saved.answers;
+        if (saved.bookmarks) state.bookmarks = saved.bookmarks;
+        if (typeof saved.dark === "boolean") state.dark = saved.dark;
+      } catch (e) {
+        console.warn("Could not load saved state", e);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          answers: state.answers,
+          bookmarks: state.bookmarks,
+          dark: state.dark
+        }));
+      } catch (e) {
+        console.warn("Could not save state", e);
+      }
+    }
+
+    function normalizeArabic(str) {
+      return (str || "")
+        .replace(/[أإآ]/g, "ا")
+        .replace(/ة/g, "ه")
+        .replace(/ى/g, "ي")
+        .replace(/[\u064B-\u065F]/g, "")
+        .toLowerCase()
+        .trim();
+    }
+
+    const questionMap = Object.fromEntries(QUESTIONS.map(q => [q.id, q]));
+
+    function isGraded(qId) {
+      if (state.answers[qId] === undefined) return false;
+      if (state.quizMode === "instant") return true;
+      return state.examSubmitted;
+    }
+
+    function getExamQuestions() {
+      return state.order
+        .map(id => questionMap[id])
+        .filter(q => state.exam === "both" || q.exam === state.exam);
+    }
+
+    function getFilteredQuestions() {
+      const searchNorm = normalizeArabic(state.search);
+      return getExamQuestions().filter(q => {
+        if (state.typeFilter !== "all" && q.type !== state.typeFilter) return false;
+
+        const ans = state.answers[q.id];
+        const graded = isGraded(q.id);
+        if (state.statusFilter === "unanswered" && ans !== undefined) return false;
+        if (state.statusFilter === "correct" && (!graded || ans !== q.answer)) return false;
+        if (state.statusFilter === "wrong" && (!graded || ans === q.answer)) return false;
+        if (state.statusFilter === "bookmarked" && !state.bookmarks[q.id]) return false;
+
+        if (searchNorm) {
+          const haystack = normalizeArabic(
+            q.q + " " + (q.options ? q.options.join(" ") : "") + " " + q.explanation
+          );
+          if (!haystack.includes(searchNorm)) return false;
+        }
+        return true;
+      });
+    }
+
+    function formatGrade(num) {
+      return Number.isInteger(num) ? String(num) : num.toFixed(1).replace(/\.0$/, "");
+    }
+
+    function updateStats() {
+      const examQs = getExamQuestions();
+      const total = examQs.length;
+      const totalPoints = Math.round(examQs.reduce((acc, q) => acc + q.points, 0));
+
+      let answered = 0;
+      let correct = 0;
+      let wrong = 0;
+      let pending = 0;
+      let earnedPoints = 0;
+
+      for (const q of examQs) {
+        const ans = state.answers[q.id];
+        if (ans !== undefined) {
+          answered++;
+          if (isGraded(q.id)) {
+            if (ans === q.answer) {
+              correct++;
+              earnedPoints += q.points;
+            } else {
+              wrong++;
+            }
+          } else {
+            pending++;
+          }
+        }
+      }
+
+      const gradedCount = correct + wrong;
+      const acc = gradedCount > 0 ? Math.round((correct / gradedCount) * 100) : 0;
+      const pctDone = total > 0 ? Math.round((answered / total) * 100) : 0;
+
+      document.getElementById("statAnswered").textContent = `${answered} / ${total}`;
+      document.getElementById("statCorrect").textContent = correct;
+      document.getElementById("statWrong").textContent = wrong;
+      document.getElementById("statGrade").textContent = `${formatGrade(earnedPoints)} / ${totalPoints}`;
+      document.getElementById("statAccuracy").textContent = `${acc}%`;
+      document.getElementById("progressLabel").textContent = `الإنجاز: ${pctDone}%`;
+
+      document.getElementById("barCorrect").style.width = total ? `${(correct / total) * 100}%` : "0%";
+      document.getElementById("barWrong").style.width = total ? `${(wrong / total) * 100}%` : "0%";
+      document.getElementById("barPending").style.width = total ? `${(pending / total) * 100}%` : "0%";
+
+      const bmCount = examQs.filter(q => state.bookmarks[q.id]).length;
+      document.getElementById("bookmarkCount").textContent = bmCount;
+
+      // Update type tab labels for current exam
+      const tfCount = examQs.filter(q => q.type === "tf").length;
+      const mcqCount = examQs.filter(q => q.type === "mcq").length;
+      document.querySelector('#typeTabs [data-type="all"]').textContent = `كل الأسئلة (${total})`;
+      document.querySelector('#typeTabs [data-type="tf"]').textContent = `السؤال الأول: صح أو خطأ (${tfCount})`;
+      document.querySelector('#typeTabs [data-type="mcq"]').textContent = `السؤال الثاني: اختيار من متعدد (${mcqCount})`;
+
+      document.getElementById("retryWrongBtn").style.display = wrong > 0 ? "inline-flex" : "none";
+
+      const examBanner = document.getElementById("examBanner");
+      const examBannerText = document.getElementById("examBannerText");
+      const submitExamBtn = document.getElementById("submitExamBtn");
+      if (state.quizMode === "exam") {
+        examBanner.style.display = "flex";
+        if (state.examSubmitted) {
+          examBannerText.textContent = `🎓 تم تصحيح الامتحان! درجتك: ${formatGrade(earnedPoints)} من ${totalPoints} (${correct} صح، ${wrong} غلط — الدقة ${acc}%).`;
+          submitExamBtn.textContent = "📝 متابعة الحل وإخفاء النتائج";
+        } else {
+          examBannerText.textContent = `📝 وضع محاكاة الامتحان نشط: حللت ${answered} من ${total} سؤال. اضغط للتسليم ومعرفة درجتك.`;
+          submitExamBtn.textContent = "✅ تسليم وتصحيح الامتحان";
+        }
+      } else {
+        examBanner.style.display = "none";
+      }
+    }
+
+    function renderQuestionCard(q) {
+      const ans = state.answers[q.id];
+      const graded = isGraded(q.id);
+      const isCorrect = graded && ans === q.answer;
+      const isWrong = graded && ans !== q.answer;
+      const isBookmarked = !!state.bookmarks[q.id];
+
+      const card = document.createElement("article");
+      card.className = "q-card" + (isCorrect ? " is-correct" : isWrong ? " is-wrong" : "");
+      card.dataset.qid = q.id;
+
+      const examLabel = q.exam === "midterm" ? "الميد تيرم" : "الفاينل";
+      const typeLabel = q.type === "mcq" ? "اختيار من متعدد" : "صح أو خطأ";
+      const options = q.type === "mcq" ? q.options : TF_OPTIONS;
+
+      let optionsHtml = "";
+      options.forEach((optText, idx) => {
+        let cls = "opt-btn";
+        let statusIcon = "";
+
+        if (graded) {
+          if (idx === q.answer) {
+            cls += " correct";
+            statusIcon = "✔";
+          } else if (idx === ans) {
+            cls += " wrong";
+            statusIcon = "✘";
+          }
+        } else if (ans === idx) {
+          cls += " selected-exam";
+          statusIcon = "●";
+        }
+
+        const letterHtml = q.type === "mcq"
+          ? `<span class="opt-letter">${MCQ_LETTERS[idx]}</span>`
+          : "";
+
+        optionsHtml += `
+          <button class="${cls}" data-qid="${q.id}" data-opt="${idx}" ${graded ? "disabled" : ""}>
+            <span class="opt-left">
+              ${letterHtml}
+              <span>${optText}</span>
+            </span>
+            <span class="opt-status">${statusIcon}</span>
+          </button>
+        `;
+      });
+
+      let expHtml = "";
+      if (graded) {
+        const correctText = q.type === "mcq"
+          ? `${MCQ_LETTERS[q.answer]}. ${q.options[q.answer]}`
+          : TF_OPTIONS[q.answer];
+        expHtml = `
+          <div class="explanation ${isCorrect ? "ok" : "bad"}">
+            <div class="exp-title">
+              ${isCorrect ? "✔ إجابة صحيحة! أحسنت" : `✘ إجابة خاطئة — الإجابة الصحيحة هي: ${correctText}`}
+            </div>
+            <div><strong>التوضيح:</strong> ${q.explanation}</div>
+          </div>
+        `;
+      }
+
+      card.innerHTML = `
+        <div class="q-header">
+          <div style="flex:1;">
+            <div class="q-meta">
+              <span class="q-num ${q.exam}">#${q.num}</span>
+              <span class="badge exam-${q.exam}">${examLabel}</span>
+              <span class="badge type-badge">${typeLabel}</span>
+            </div>
+            <div class="q-text">${q.q}</div>
+          </div>
+          <div class="q-actions-mini">
+            ${ans !== undefined ? `<button class="icon-btn reset-one-btn" data-qid="${q.id}" title="إعادة حل هذا السؤال">↺</button>` : ""}
+            <button class="icon-btn bookmark-btn ${isBookmarked ? "bookmarked" : ""}" data-qid="${q.id}" title="${isBookmarked ? "إزالة من المحفوظة" : "حفظ السؤال للمراجعة"}">
+              ${isBookmarked ? "★" : "☆"}
+            </button>
+          </div>
+        </div>
+        <div class="options-grid ${q.type === "tf" ? "tf-grid" : ""}">
+          ${optionsHtml}
+        </div>
+        ${expHtml}
+      `;
+
+      return card;
+    }
+
+    function render() {
+      updateStats();
+      const filtered = getFilteredQuestions();
+      const container = document.getElementById("questionsContainer");
+      const navBar = document.getElementById("navBar");
+      const keyboardHint = document.getElementById("keyboardHint");
+      container.innerHTML = "";
+
+      if (filtered.length === 0) {
+        navBar.style.display = "none";
+        keyboardHint.style.display = "none";
+        container.innerHTML = `
+          <div class="empty-state">
+            <h3>لا توجد أسئلة مطابقة للفلتر الحالي</h3>
+            <p>جرّب تغيير البحث أو اختيار «الكل» من الفلاتر أعلاه.</p>
+          </div>
+        `;
+        return;
+      }
+
+      if (state.viewMode === "single") {
+        if (state.singleIndex >= filtered.length) state.singleIndex = filtered.length - 1;
+        if (state.singleIndex < 0) state.singleIndex = 0;
+
+        const q = filtered[state.singleIndex];
+        container.appendChild(renderQuestionCard(q));
+
+        navBar.style.display = "flex";
+        keyboardHint.style.display = "block";
+        navBar.innerHTML = `
+          <button class="btn btn-outline" id="prevSingleBtn" ${state.singleIndex === 0 ? "disabled" : ""}>→ السؤال السابق</button>
+          <span style="font-weight:800; color:var(--text-muted);">السؤال ${state.singleIndex + 1} من ${filtered.length}</span>
+          <button class="btn btn-primary" id="nextSingleBtn" ${state.singleIndex >= filtered.length - 1 ? "disabled" : ""}>السؤال التالي ←</button>
+        `;
+
+        document.getElementById("prevSingleBtn").onclick = () => {
+          if (state.singleIndex > 0) { state.singleIndex--; render(); }
+        };
+        document.getElementById("nextSingleBtn").onclick = () => {
+          if (state.singleIndex < filtered.length - 1) { state.singleIndex++; render(); }
+        };
+      } else {
+        navBar.style.display = "none";
+        keyboardHint.style.display = "none";
+
+        const frag = document.createDocumentFragment();
+        let lastExam = null;
+        let lastPartKey = null;
+
+        filtered.forEach(q => {
+          // Show clean exam & part dividers when not shuffled
+          if (!state.shuffled) {
+            if (q.exam !== lastExam) {
+              const exDiv = document.createElement("div");
+              exDiv.className = `exam-divider ${q.exam}`;
+              if (q.exam === "midterm") {
+                exDiv.innerHTML = `<span>📋 امتحان الميد تيرم (Mid Term Exam 2025–2026)</span><span class="sub">التاريخ: 26/11/2025 · الزمن: نصف ساعة · 15 درجة</span>`;
+              } else {
+                exDiv.innerHTML = `<span>🎓 امتحان الفاينل (نهاية الفصل الدراسي الأول 2025/2026)</span><span class="sub">15 صح أو خطأ + 30 اختيار من متعدد · 60 درجة</span>`;
+              }
+              frag.appendChild(exDiv);
+              lastExam = q.exam;
+            }
+
+            const partKey = `${q.exam}-${q.type}`;
+            if (partKey !== lastPartKey) {
+              const pDiv = document.createElement("div");
+              pDiv.className = "part-divider";
+              if (q.type === "tf") {
+                const pts = q.exam === "midterm" ? "5 درجات" : "15 درجة";
+                pDiv.innerHTML = `<span>السؤال الأول: ضع علامة (✔) أمام العبارة الصحيحة وعلامة (✘) أمام العبارة الخطأ</span><span class="badge">${pts}</span>`;
+              } else {
+                const pts = q.exam === "midterm" ? "10 درجات" : "45 درجة";
+                pDiv.innerHTML = `<span>السؤال الثاني: اختر المصطلح الدال على العبارات التالية</span><span class="badge">${pts}</span>`;
+              }
+              frag.appendChild(pDiv);
+              lastPartKey = partKey;
+            }
+          }
+
+          frag.appendChild(renderQuestionCard(q));
+        });
+
+        container.appendChild(frag);
+      }
+    }
+
+    function applyTheme() {
+      document.body.classList.toggle("dark", state.dark);
+      document.getElementById("themeToggle").textContent = state.dark ? "☀️ الوضع النهاري" : "🌙 الوضع الليلي";
+    }
+
+    function updateExamSwitcherUI() {
+      document.querySelectorAll("#examSwitcher .exam-tab-card").forEach(btn => {
+        btn.classList.remove("active-midterm", "active-final", "active-both");
+        if (btn.dataset.exam === state.exam) {
+          btn.classList.add(`active-${state.exam}`);
+        }
+      });
+    }
+
+    // Event Listeners
+    document.getElementById("examSwitcher").addEventListener("click", (e) => {
+      const card = e.target.closest(".exam-tab-card");
+      if (!card) return;
+      state.exam = card.dataset.exam;
+      state.singleIndex = 0;
+      if (state.quizMode === "exam") state.examSubmitted = false;
+      updateExamSwitcherUI();
+      render();
+    });
+
+    document.getElementById("questionsContainer").addEventListener("click", (e) => {
+      const optBtn = e.target.closest(".opt-btn");
+      if (optBtn && !optBtn.disabled) {
+        const qid = optBtn.dataset.qid;
+        const optIdx = Number(optBtn.dataset.opt);
+        state.answers[qid] = optIdx;
+        saveState();
+        render();
+        return;
+      }
+
+      const bmBtn = e.target.closest(".bookmark-btn");
+      if (bmBtn) {
+        const qid = bmBtn.dataset.qid;
+        state.bookmarks[qid] = !state.bookmarks[qid];
+        if (!state.bookmarks[qid]) delete state.bookmarks[qid];
+        saveState();
+        render();
+        return;
+      }
+
+      const resetOne = e.target.closest(".reset-one-btn");
+      if (resetOne) {
+        const qid = resetOne.dataset.qid;
+        delete state.answers[qid];
+        saveState();
+        render();
+      }
+    });
+
+    document.getElementById("typeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#typeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.typeFilter = btn.dataset.type;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("quizModeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#quizModeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.quizMode = btn.dataset.mode;
+      if (state.quizMode === "exam") {
+        state.examSubmitted = false;
+      }
+      render();
+    });
+
+    document.getElementById("viewModeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#viewModeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.viewMode = btn.dataset.view;
+      render();
+    });
+
+    document.getElementById("statusPills").addEventListener("click", (e) => {
+      const pill = e.target.closest(".pill");
+      if (!pill) return;
+      document.querySelectorAll("#statusPills .pill").forEach(p => p.classList.remove("active"));
+      pill.classList.add("active");
+      state.statusFilter = pill.dataset.status;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("submitExamBtn").addEventListener("click", () => {
+      state.examSubmitted = !state.examSubmitted;
+      render();
+    });
+
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      state.dark = !state.dark;
+      applyTheme();
+      saveState();
+    });
+
+    document.getElementById("shuffleBtn").addEventListener("click", () => {
+      for (let i = state.order.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [state.order[i], state.order[j]] = [state.order[j], state.order[i]];
+      }
+      state.shuffled = true;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("retryWrongBtn").addEventListener("click", () => {
+      const wrongIds = getExamQuestions()
+        .filter(q => isGraded(q.id) && state.answers[q.id] !== q.answer)
+        .map(q => q.id);
+      if (wrongIds.length === 0) return;
+
+      wrongIds.forEach(id => delete state.answers[id]);
+      saveState();
+
+      state.statusFilter = "unanswered";
+      document.querySelectorAll("#statusPills .pill").forEach(p => {
+        p.classList.toggle("active", p.dataset.status === "unanswered");
+      });
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      if (!confirm("هل تريد مسح جميع إجاباتك وإعادة ترتيب الامتحانين من البداية؟")) return;
+      state.answers = {};
+      state.examSubmitted = false;
+      state.shuffled = false;
+      state.order = QUESTIONS.map(q => q.id);
+      state.singleIndex = 0;
+      saveState();
+      render();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (state.viewMode !== "single") return;
+      if (document.activeElement && ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+
+      const filtered = getFilteredQuestions();
+      if (!filtered.length) return;
+      const q = filtered[state.singleIndex];
+
+      if (e.key === "ArrowLeft") {
+        if (state.singleIndex < filtered.length - 1) { state.singleIndex++; render(); }
+      } else if (e.key === "ArrowRight") {
+        if (state.singleIndex > 0) { state.singleIndex--; render(); }
+      } else if (!isGraded(q.id)) {
+        const maxOpts = q.type === "mcq" ? 4 : 2;
+        const num = Number(e.key);
+        if (num >= 1 && num <= maxOpts) {
+          state.answers[q.id] = num - 1;
+          saveState();
+          render();
+        }
+      }
+    });
+
+    loadState();
+    applyTheme();
+    updateExamSwitcherUI();
+    render();
+  </script>
+</body>
+</html>

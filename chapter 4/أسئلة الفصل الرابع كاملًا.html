@@ -1,0 +1,2686 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بنك أسئلة الفصل الرابع: حل المشكلات واتخاذ القرارات — ٢٠٠ سؤال تفاعلي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-soft: #f7f9fc;
+      --text: #1b2234;
+      --text-muted: #5a657d;
+      --border: #dfe5f0;
+      --primary: #0f766e;
+      --primary-hover: #115e59;
+      --primary-soft: #e6f6f4;
+      --accent: #ea580c;
+      --teal: #2563eb;
+      --teal-soft: #e8f0fe;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --success-border: #22c55e;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --danger-border: #ef4444;
+      --warning: #b45309;
+      --warning-bg: #fef3c7;
+      --shadow: 0 4px 20px rgba(27, 34, 52, 0.06);
+      --radius: 16px;
+    }
+
+    body.dark {
+      --bg: #0d1320;
+      --surface: #161f30;
+      --surface-soft: #1e2940;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #2b3854;
+      --primary: #2dd4bf;
+      --primary-hover: #5eead4;
+      --primary-soft: rgba(45, 212, 191, 0.15);
+      --teal: #60a5fa;
+      --teal-soft: rgba(96, 165, 250, 0.16);
+      --success: #4ade80;
+      --success-bg: rgba(34, 197, 94, 0.16);
+      --success-border: #22c55e;
+      --danger: #f87171;
+      --danger-bg: rgba(239, 68, 68, 0.16);
+      --danger-border: #ef4444;
+      --warning: #fbbf24;
+      --warning-bg: rgba(251, 191, 36, 0.14);
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+      transition: background 0.25s ease, color 0.25s ease;
+      padding-bottom: 60px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1e1b4b 0%, #0f766e 52%, #ea580c 100%);
+      color: #fff;
+      padding: 28px 20px 34px;
+      box-shadow: 0 8px 30px rgba(15, 118, 110, 0.24);
+    }
+
+    .hero-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hero-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .hero p {
+      opacity: 0.93;
+      font-size: 0.95rem;
+      margin-top: 2px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.88rem;
+      border: 1px solid transparent;
+      border-radius: 11px;
+      padding: 8px 14px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+    body.dark .btn-primary {
+      color: #0b1320;
+    }
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-danger-soft {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border-color: transparent;
+    }
+    .btn-danger-soft:hover {
+      border-color: var(--danger-border);
+    }
+
+    .btn-success {
+      background: #16a34a;
+      color: #fff;
+    }
+    .btn-success:hover {
+      filter: brightness(0.92);
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: -18px auto 0;
+      padding: 0 16px;
+    }
+
+    .stats-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      position: sticky;
+      top: 10px;
+      z-index: 30;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .stat-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 12px;
+      text-align: center;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .stat-value {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-top: 1px;
+    }
+
+    .stat-value.ok { color: var(--success); }
+    .stat-value.bad { color: var(--danger); }
+    .stat-value.accent { color: var(--primary); }
+
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .progress-track {
+      flex: 1;
+      height: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      display: flex;
+    }
+
+    .progress-correct {
+      background: #22c55e;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-wrong {
+      background: #ef4444;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-pending {
+      background: var(--primary);
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-text {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .controls-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .tabs-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tab-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: var(--surface-soft);
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .tab-btn {
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 7px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(15, 118, 110, 0.25);
+    }
+    body.dark .tab-btn.active {
+      color: #0b1320;
+    }
+
+    .mode-switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .filters-row {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr auto;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .input, .select {
+      font-family: inherit;
+      font-size: 0.9rem;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 9px 13px;
+      outline: none;
+      width: 100%;
+      transition: border-color 0.2s ease;
+    }
+
+    .input:focus, .select:focus {
+      border-color: var(--primary);
+    }
+
+    .status-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .pills-left, .pills-right {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .pill {
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .pill.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .exam-banner {
+      background: var(--warning-bg);
+      color: var(--warning);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .questions-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .q-card.is-correct {
+      border-right: 5px solid var(--success-border);
+    }
+
+    .q-card.is-wrong {
+      border-right: 5px solid var(--danger-border);
+    }
+
+    .q-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .q-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 28px;
+      padding: 0 9px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .q-num.mcq { background: var(--primary); }
+    body.dark .q-num.mcq { color: #0b1320; }
+    .q-num.tf { background: var(--teal); }
+    body.dark .q-num.tf { color: #0b1320; }
+
+    .badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .badge.type-mcq {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: transparent;
+    }
+
+    .badge.type-tf {
+      background: var(--teal-soft);
+      color: var(--teal);
+      border-color: transparent;
+    }
+
+    .q-text {
+      font-size: 1.07rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .q-actions-mini {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      transition: all 0.18s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .icon-btn.bookmarked {
+      background: var(--warning-bg);
+      color: #d97706;
+      border-color: #f59e0b;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .options-grid.tf-grid {
+      grid-template-columns: repeat(2, minmax(120px, 220px));
+    }
+
+    .opt-btn {
+      font-family: inherit;
+      text-align: right;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: all 0.18s ease;
+      line-height: 1.55;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      transform: translateY(-1px);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .opt-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .opt-btn.selected-exam {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .opt-btn.correct {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .opt-btn.correct .opt-letter {
+      background: var(--success-border);
+      color: #fff;
+      border-color: var(--success-border);
+    }
+
+    .opt-btn.wrong {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+      color: var(--danger);
+      font-weight: 700;
+    }
+
+    .opt-btn.wrong .opt-letter {
+      background: var(--danger-border);
+      color: #fff;
+      border-color: var(--danger-border);
+    }
+
+    .opt-status {
+      font-size: 1.05rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .explanation {
+      margin-top: 14px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      line-height: 1.75;
+      animation: fadeIn 0.22s ease;
+    }
+
+    .explanation.ok {
+      background: var(--success-bg);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: var(--text);
+    }
+
+    .explanation.bad {
+      background: var(--danger-bg);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: var(--text);
+    }
+
+    .exp-title {
+      font-weight: 800;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .explanation.ok .exp-title { color: var(--success); }
+    .explanation.bad .exp-title { color: var(--danger); }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .nav-bar {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .nav-pages {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .page-btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.85rem;
+      min-width: 36px;
+      height: 36px;
+      padding: 0 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .page-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    body.dark .page-btn.active {
+      color: #0b1320;
+    }
+
+    .page-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 46px 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .empty-state h3 {
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .keyboard-hint {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .filters-row {
+        grid-template-columns: 1fr;
+      }
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+      .options-grid.tf-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .stats-card {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-title-wrap">
+        <div class="hero-icon">🧩</div>
+        <div>
+          <h1>بنك أسئلة الفصل الرابع: حل المشكلات واتخاذ القرارات</h1>
+          <p>٢٠٠ سؤال تفاعلي (١٠٠ اختيار من متعدد + ١٠٠ صح وغلط) مع التصحيح الفوري وتصويب الخطأ والتوضيح</p>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-glass" id="themeToggle" title="تبديل الوضع الليلي والنهاري">🌙 الوضع الليلي</button>
+        <button class="btn btn-glass" id="shuffleBtn" title="خلط ترتيب الأسئلة">🔀 ترتيب عشوائي</button>
+        <button class="btn btn-glass" id="resetBtn" title="مسح جميع الإجابات والبدء من جديد">🔄 بدء من جديد</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Live Stats Dashboard -->
+    <section class="stats-card">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">تم الحل</div>
+          <div class="stat-value accent" id="statAnswered">0 / 200</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات صحيحة ✔</div>
+          <div class="stat-value ok" id="statCorrect">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات خاطئة ✘</div>
+          <div class="stat-value bad" id="statWrong">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">نسبة الدقة</div>
+          <div class="stat-value" id="statAccuracy">0%</div>
+        </div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-track">
+          <div class="progress-correct" id="barCorrect" style="width:0%"></div>
+          <div class="progress-wrong" id="barWrong" style="width:0%"></div>
+          <div class="progress-pending" id="barPending" style="width:0%"></div>
+        </div>
+        <div class="progress-text" id="progressLabel">الإنجاز: 0%</div>
+      </div>
+    </section>
+
+    <!-- Controls Panel -->
+    <section class="controls-card">
+      <div class="tabs-row">
+        <div class="tab-group" id="typeTabs">
+          <button class="tab-btn active" data-type="all">الكل (200)</button>
+          <button class="tab-btn" data-type="mcq">اختيار من متعدد (100)</button>
+          <button class="tab-btn" data-type="tf">صح وغلط (100)</button>
+        </div>
+
+        <div class="mode-switch">
+          <div class="tab-group" id="quizModeTabs">
+            <button class="tab-btn active" data-mode="instant">⚡ تصحيح فوري</button>
+            <button class="tab-btn" data-mode="exam">📝 وضع الاختبار</button>
+          </div>
+          <div class="tab-group" id="viewModeTabs">
+            <button class="tab-btn active" data-view="list">📋 قائمة</button>
+            <button class="tab-btn" data-view="single">🎯 سؤال بسؤال</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filters-row">
+        <input type="text" id="searchInput" class="input" placeholder="🔍 ابحث في الأسئلة أو التوضيحات (مثال: ستيرنبرج، هايس، كانبان، ميسون، القمر)..." />
+        <select id="topicFilter" class="select">
+          <option value="all">📚 كل موضوعات الفصل الرابع</option>
+          <option value="حل المشكلات">١. حل المشكلات واستراتيجياتها</option>
+          <option value="اتخاذ القرار">٢. اتخاذ القرار ومراحله</option>
+          <option value="إدارة الأزمات">٣. إدارة الأزمات وأساليب حلها</option>
+          <option value="ماذا لو؟">٤. ماذا لو؟ (تمارين الخيال والإبداع)</option>
+        </select>
+        <select id="perPageSelect" class="select" style="width:auto; min-width: 140px;">
+          <option value="10">10 أسئلة / صفحة</option>
+          <option value="20" selected>20 سؤالاً / صفحة</option>
+          <option value="50">50 سؤالاً / صفحة</option>
+          <option value="200">عرض الكل</option>
+        </select>
+      </div>
+
+      <div class="status-pills">
+        <div class="pills-left" id="statusPills">
+          <button class="pill active" data-status="all">الكل</button>
+          <button class="pill" data-status="unanswered">لم يُحل بعد</button>
+          <button class="pill" data-status="correct">الصحيحة ✔</button>
+          <button class="pill" data-status="wrong">الخاطئة ✘</button>
+          <button class="pill" data-status="bookmarked">المحفوظة ⭐ (<span id="bookmarkCount">0</span>)</button>
+        </div>
+        <div class="pills-right">
+          <button class="btn btn-danger-soft" id="retryWrongBtn" style="display:none;">🔁 إعادة حل الأخطاء فقط</button>
+        </div>
+      </div>
+
+      <div class="exam-banner" id="examBanner" style="display:none;">
+        <span id="examBannerText">📝 أنت الآن في وضع الاختبار: اختر إجاباتك أولاً دون ظهور النتيجة، ثم اضغط على زر التصحيح.</span>
+        <button class="btn btn-success" id="submitExamBtn">✅ إنهاء وتصحيح الاختبار</button>
+      </div>
+    </section>
+
+    <!-- Questions Area -->
+    <section id="questionsContainer" class="questions-list"></section>
+
+    <!-- Pagination / Single Navigation -->
+    <section id="navBar" class="nav-bar" style="display:none;"></section>
+    <div id="keyboardHint" class="keyboard-hint" style="display:none;">
+      اختصارات لوحة المفاتيح في وضع السؤال الواحد: الأسهم يمين/يسار للتنقل بين الأسئلة، والأرقام 1-4 لاختيار الإجابة.
+    </div>
+  </main>
+
+  <script>
+    const QUESTIONS = [
+      // ==================== ١٠٠ سؤال اختيار من متعدد ====================
+      {
+        id: "mcq-1", num: 1, type: "mcq", topic: "حل المشكلات",
+        q: "مفهوم حل المشكلات يشير إلى:",
+        options: ["تجاهل المواقف الصعبة", "استراتيجيات فكرية لمواجهة مشكلة", "اتباع حل جاهز دائماً", "حفظ المعلومات فقط"],
+        answer: 1,
+        explanation: "حل المشكلات هو استراتيجيات فكرية (سلوكيات وعمليات) يستخدمها الفرد إذا واجه مشكلة تعيق إشباع حاجاته أو متطلباته المعرفية."
+      },
+      {
+        id: "mcq-2", num: 2, type: "mcq", topic: "حل المشكلات",
+        q: "يستخدم الفرد في حل المشكلة:",
+        options: ["الحظ وحده", "معارفه وخبراته السابقة ومهاراته", "رأي غيره دون تفكير", "غرائزه فقط"],
+        answer: 1,
+        explanation: "حل المشكلات عملية ذهنية يوظف فيها الفرد معارفه وخبراته السابقة ومهاراته لمواجهة موقف غير مألوف واستعادة الاتزان."
+      },
+      {
+        id: "mcq-3", num: 3, type: "mcq", topic: "حل المشكلات",
+        q: "أي مما يلي من سمات المشكلة؟",
+        options: ["خالية من الانفعال", "لها حل جاهز معروف", "لا تعيق أي هدف", "غير مألوفة للفرد"],
+        answer: 3,
+        explanation: "تؤكد التعريفات أن المشكلة موقف غير مألوف للفرد من قبل، وليس له حل جاهز، ويتضمن بُعداً انفعالياً."
+      },
+      {
+        id: "mcq-4", num: 4, type: "mcq", topic: "حل المشكلات",
+        q: "البعد الذي تتضمنه كل مشكلة كالثقة والرضا:",
+        options: ["الانفعالي", "التاريخي", "المالي", "الجغرافي"],
+        answer: 0,
+        explanation: "لكل مشكلة بُعد انفعالي يتمثل في مشاعر الثقة، والحاجة للحل، والرضا أو عدمه."
+      },
+      {
+        id: "mcq-5", num: 5, type: "mcq", topic: "حل المشكلات",
+        q: "أول خطوة في الخطوات العامة لحل المشكلة:",
+        options: ["تقويم النتائج", "تنفيذ الخطة", "الإلمام بعناصرها وتحديد الهدف", "تعميم النتائج"],
+        answer: 2,
+        explanation: "الخطوة الأولى من الخطوات الثماني العامة لحل المشكلات هي الإلمام بعناصر المشكلة والمعلومات المتوفرة وغير المتوفرة وتحديد الهدف."
+      },
+      {
+        id: "mcq-6", num: 6, type: "mcq", topic: "حل المشكلات",
+        q: "آخر خطوة في الخطوات العامة:",
+        options: ["توليد الأفكار", "تقويم النتائج في ضوء الأهداف", "تحديد الوضع الراهن", "جمع المعلومات"],
+        answer: 1,
+        explanation: "تختتم الخطوات العامة الثماني لحل المشكلة بخطوة «تقويم النتائج في ضوء الأهداف»."
+      },
+      {
+        id: "mcq-7", num: 7, type: "mcq", topic: "حل المشكلات",
+        q: "معززات المشكلة هي:",
+        options: ["المكافآت على حلها", "الأسباب التي تشجع على وجودها", "وسائل تقويمها", "أهداف الحل"],
+        answer: 1,
+        explanation: "معززات المشكلة هي الأسباب والعوامل التي تدعم استمرارها وتشجع على وجودها."
+      },
+      {
+        id: "mcq-8", num: 8, type: "mcq", topic: "حل المشكلات",
+        q: "أول خطوة عند ستيرنبرج:",
+        options: ["متابعة التنفيذ", "الشعور بوجود مشكلة", "تقويم الحلول", "تنفيذ الخطة"],
+        answer: 1,
+        explanation: "تبدأ استراتيجية ستيرنبرج (ذات الخطوات العشر) بـ«الشعور بوجود مشكلة» ثم تعريفها إجرائياً."
+      },
+      {
+        id: "mcq-9", num: 9, type: "mcq", topic: "حل المشكلات",
+        q: "Relapses تعني:",
+        options: ["الفرضيات", "البدائل", "النكسات", "المعطيات"],
+        answer: 2,
+        explanation: "آخر خطوة عند ستيرنبرج هي تقويم الحلول والاستعداد للنكسات (Relapses) أي عودة المشكلة مرة أخرى."
+      },
+      {
+        id: "mcq-10", num: 10, type: "mcq", topic: "حل المشكلات",
+        q: "Key problems هي:",
+        options: ["المشاكل الرياضية", "المشاكل الهامة التي تؤرق الفرد", "المشاكل المستحيلة", "مشاكل لا حل لها"],
+        answer: 1,
+        explanation: "يرى ستيرنبرج البدء بالمشكلة الآنية والهامة (Key problems) التي تؤرق الفرد ولا تكلف جهداً كبيراً في حلها."
+      },
+      {
+        id: "mcq-11", num: 11, type: "mcq", topic: "حل المشكلات",
+        q: "تمثيل المشكلة بالرسوم والأرقام عند هايس يتبع:",
+        options: ["تعميم النتائج", "الاستنتاج", "توضيح المشكلة", "مراقبة التنفيذ"],
+        answer: 2,
+        explanation: "مرحلة «توضيح المشكلة» عند هايس تشمل تعريف المصطلحات وتحديد العناصر (الأهداف، العمليات، المعطيات، المجاهيل) وتمثيلها بالرسوم أو الأرقام."
+      },
+      {
+        id: "mcq-12", num: 12, type: "mcq", topic: "حل المشكلات",
+        q: "تعميم النتائج عند هايس يتبع:",
+        options: ["الاستنتاج", "اختيار الخطة", "توضيح المشكلة", "تحليل المشكلة"],
+        answer: 0,
+        explanation: "مرحلة «الاستنتاج» هي الخطوة الأخيرة عند هايس، وتشمل صياغة النتائج وتعميمها وتقديم الأدلة والتحقق من فاعلية الحلول."
+      },
+      {
+        id: "mcq-13", num: 13, type: "mcq", topic: "حل المشكلات",
+        q: "من خصائص الخبير في حل المشكلات:",
+        options: ["الملل السريع", "تجنب التخمين", "إهمال التفاصيل", "التسرع"],
+        answer: 1,
+        explanation: "يتميز الخبير في حل المشكلات بالدقة، وتجنب التخمين (Guessing) والاعتماد على التأمل، والحيوية وعدم الملل، والبدء من النقطة الأكثر وضوحاً."
+      },
+      {
+        id: "mcq-14", num: 14, type: "mcq", topic: "حل المشكلات",
+        q: "يبدأ الخبير الحل من:",
+        options: ["النقطة الأكثر غموضاً", "النقطة الأكثر وضوحاً", "أي نقطة عشوائياً", "النتيجة النهائية"],
+        answer: 1,
+        explanation: "من خصائص الخبير قدرته على تحليل المشكلة والأفكار المعقدة والبدء دائماً من النقطة الأكثر وضوحاً."
+      },
+      {
+        id: "mcq-15", num: 15, type: "mcq", topic: "حل المشكلات",
+        q: "الحالة الراهنة عند البدء بحل المشكلة تسمى:",
+        options: ["المعطيات", "الحلول البديلة", "العقبات", "الأهداف"],
+        answer: 0,
+        explanation: "عناصر المشكلة الأربعة هي: المعطيات (الحالة الراهنة قبل الحل Base line)، الأهداف المنشودة، السلوك المدخلي للحل، والعقبات."
+      },
+      {
+        id: "mcq-16", num: 16, type: "mcq", topic: "حل المشكلات",
+        q: "ما يقف بين الحالة الراهنة والأهداف:",
+        options: ["التغذية الراجعة", "العقبات Obstacles", "السيناريو", "المعطيات"],
+        answer: 1,
+        explanation: "العقبات (Obstacles) هي كل ما يحول بين الحالة الراهنة والأهداف المنشودة، مثل عدم الرغبة أو التعاون أو التهرب أو العجز في قدرة."
+      },
+      {
+        id: "mcq-17", num: 17, type: "mcq", topic: "حل المشكلات",
+        q: "أي مما يلي من مصادر الخطأ؟",
+        options: ["المثابرة", "فحص الاستنتاجات", "التسرع في الأداء", "الانتقال من السهل للصعب"],
+        answer: 2,
+        explanation: "من مصادر الخطأ الـ ١٦ في حل المشكلات: التسرع في الأداء، والقفز للإجابات، واللجوء للتخمين، وعدم فحص الاستنتاجات، وعدم المثابرة."
+      },
+      {
+        id: "mcq-18", num: 18, type: "mcq", topic: "حل المشكلات",
+        q: "حل المشكلة بشكل ميكانيكي غير متأنٍ يعد:",
+        options: ["مصدراً للخطأ", "استراتيجية هايس", "مرحلة تقويم", "شرطاً للنجاح"],
+        answer: 0,
+        explanation: "الحل الميكانيكي غير المتأني من مصادر الخطأ الـ ١٦ في حل المشكلات."
+      },
+      {
+        id: "mcq-19", num: 19, type: "mcq", topic: "حل المشكلات",
+        q: "في مثال المرشد الأكاديمي كانت المشكلة:",
+        options: ["قلة الطلاب الذين يستشيرونه", "كثرة المراجعين", "غياب المعلمين", "تأخر الامتحانات"],
+        answer: 0,
+        explanation: "المثال التطبيقي الأول في الكتاب تناول مشكلة «قلة مراجعي المرشد الأكاديمي» وتدني عدد الطلاب الذين يستشيرونه."
+      },
+      {
+        id: "mcq-20", num: 20, type: "mcq", topic: "حل المشكلات",
+        q: "في المثال الثاني تدني التحصيل كان في مادة:",
+        options: ["الرياضيات", "العلوم", "اللغة العربية", "اللغة الإنجليزية"],
+        answer: 3,
+        explanation: "المثال التطبيقي الثاني تناول مشكلة تدني تحصيل طلاب الصف التاسع (هـ) في مادة اللغة الإنجليزية."
+      },
+      {
+        id: "mcq-21", num: 21, type: "mcq", topic: "حل المشكلات",
+        q: "طلاب المثال الثاني في الصف:",
+        options: ["السادس", "الثالث", "العاشر", "التاسع"],
+        answer: 3,
+        explanation: "كان المثال التطبيقي الثاني بعنوان: «تدني تحصيل الإنجليزية (للصف التاسع هـ)»."
+      },
+      {
+        id: "mcq-22", num: 22, type: "mcq", topic: "حل المشكلات",
+        q: "المبادئ المساعدة على الحل سماها أوزوبل:",
+        options: ["التأهب", "المحاكاة", "منظمات التحسن", "حلقات الجودة"],
+        answer: 2,
+        explanation: "في شرط استدعاء المفاهيم والمبادئ واكتشاف العلاقات بينها للوصول لمبدأ أعلى، سماها العالم أوزوبل «منظمات التحسن»."
+      },
+      {
+        id: "mcq-23", num: 23, type: "mcq", topic: "حل المشكلات",
+        q: "أكفأ مجموعة في دراسة ماير:",
+        options: ["مجموعة العرض فقط", "كلها متساوية", "الضابطة", "الأخيرة ذات التوجيهات الأكثر"],
+        answer: 3,
+        explanation: "قارن ماير بين 5 شروط تجريبية للتوجيه اللفظي، فكانت المجموعة الأخيرة (الأكثر توجيهاً وتعليمات وتلميحات) هي الأكفأ."
+      },
+      {
+        id: "mcq-24", num: 24, type: "mcq", topic: "حل المشكلات",
+        q: "التأهب لحل المشكلة يعتبر نوعاً من:",
+        options: ["القرارات", "البدائل", "العادات", "الأزمات"],
+        answer: 2,
+        explanation: "بحسب لوتسنز، التأهب لحل المشكلات يُعد نوعاً من العادات، وقد يكون مفيداً في مسائل لكنه قد يعطل حل مسائل من نوع آخر."
+      },
+      {
+        id: "mcq-25", num: 25, type: "mcq", topic: "حل المشكلات",
+        q: "التمارين التي تقوي التأهب أكثر:",
+        options: ["المتنوعة", "الموزعة", "المركزة", "النادرة"],
+        answer: 2,
+        explanation: "زيادة الممارسة تقوي التأهب، والتمارين المركزة تقوّي التأهب أكثر من التمارين الموزعة."
+      },
+      {
+        id: "mcq-26", num: 26, type: "mcq", topic: "حل المشكلات",
+        q: "التصلب عند التلاميذ يرتبط حسب الكتاب بـ:",
+        options: ["التدريب الروتيني", "الحوار", "الحلول البديلة", "تنوع التدريب"],
+        answer: 0,
+        explanation: "التدريب الروتيني المتكرر مرتبط بالتصلب الذهني، والتصلب مرتبط بالذكاء المنخفض؛ لذا يجب تنويع التدريب لمرونة أكبر."
+      },
+      {
+        id: "mcq-27", num: 27, type: "mcq", topic: "حل المشكلات",
+        q: "نسبة نجاح المجموعة الأولى في تجربة القصور الذاتي:",
+        options: ["40%", "65%", "20%", "90%"],
+        answer: 2,
+        explanation: "في تجربة زيكيلي حول القصور الذاتي والتدوير، نجح 20% فقط من المجموعة الأولى (التي تلقت عرضاً توضيحياً للمفاهيم فقط)."
+      },
+      {
+        id: "mcq-28", num: 28, type: "mcq", topic: "حل المشكلات",
+        q: "نسبة نجاح المجموعة الثانية:",
+        options: ["65%", "20%", "10%", "50%"],
+        answer: 0,
+        explanation: "في تجربة زيكيلي، نجح 65% من المجموعة الثانية التي طُلب منها التنبؤ أولاً ثم شاهدت عرضاً يدحض توقعها ثم قرأت."
+      },
+      {
+        id: "mcq-29", num: 29, type: "mcq", topic: "حل المشكلات",
+        q: "المشكلة التي تتطلب منافسة وفوز طرف:",
+        options: ["ندية", "غير محددة", "غير قابلة للحل", "غير ندية"],
+        answer: 0,
+        explanation: "تُصنف المشكلات إلى ندية (تتطلب منافسة وفوز طرف مثل الشطرنج) وغير ندية (كالكلمات المتقاطعة أو كتابة قصة)."
+      },
+      {
+        id: "mcq-30", num: 30, type: "mcq", topic: "حل المشكلات",
+        q: "مثال المشكلة الندية:",
+        options: ["الكلمات المتقاطعة", "مشكلة اجتماعية", "الشطرنج", "كتابة قصة"],
+        answer: 2,
+        explanation: "الشطرنج مثال على المشكلة الندية لوجود خصم ومنافسة وفوز أحد الطرفين، بينما البقية مشكلات غير ندية."
+      },
+      {
+        id: "mcq-31", num: 31, type: "mcq", topic: "حل المشكلات",
+        q: "المشكلة التي تفتقر للوضوح أو التحديد:",
+        options: ["محددة", "غير محددة", "ندية", "قابلة للحل"],
+        answer: 1,
+        explanation: "المشكلة المحددة تتسم بالوضوح والتحديد والحل الواضح والأدوات المعينة، أما غير المحددة فتفتقر لواحدة أو أكثر من ذلك."
+      },
+      {
+        id: "mcq-32", num: 32, type: "mcq", topic: "حل المشكلات",
+        q: "لعب الدور Role play يشجع على:",
+        options: ["التخمين", "ابتكار الأفكار والحلول", "الصمت", "التصلب"],
+        answer: 1,
+        explanation: "لعب الدور (Role play) من الطرق التسع للمعلم لتنمية تفكير حل المشكلات وتشجيع ابتكار الأفكار والحلول."
+      },
+      {
+        id: "mcq-33", num: 33, type: "mcq", topic: "حل المشكلات",
+        q: "من طرق تنمية تفكير حل المشكلة:",
+        options: ["الاكتفاء بالتلقين", "تقديم حل واحد", "صياغة المواد كمشكلات متحدية", "منع النقاش"],
+        answer: 2,
+        explanation: "أولى طرق المعلم لتنمية تفكير حل المشكلات هي صياغة المواد الدراسية كمشكلات متحدية تُحدث عدم توازن عقلي يولّد الدافعية."
+      },
+      {
+        id: "mcq-34", num: 34, type: "mcq", topic: "اتخاذ القرار",
+        q: "اتخاذ القرار يهدف إلى:",
+        options: ["تأجيل الحل", "اختيار عشوائي", "إنكار المشكلة", "اختيار أفضل الحلول المناسبة"],
+        answer: 3,
+        explanation: "اتخاذ القرار عملية ذهنية تهدف إلى اختيار أفضل الحلول المناسبة للفرد (في العمل أو الزواج أو اختيار صديق...) لتحقيق هدف معين."
+      },
+      {
+        id: "mcq-35", num: 35, type: "mcq", topic: "اتخاذ القرار",
+        q: "المرحلة الأولى لاتخاذ القرار:",
+        options: ["تحديد المشكلة", "إعادة التقييم", "ترتيب البدائل", "تحديد البدائل"],
+        answer: 0,
+        explanation: "مراحل اتخاذ القرار الست هي: تحديد المشكلة ← جمع المعلومات وتحليلها ← تحديد الهدف ← تحديد البدائل ← ترتيب البدائل ← إعادة تقييم أفضل 2–3 بدائل."
+      },
+      {
+        id: "mcq-36", num: 36, type: "mcq", topic: "اتخاذ القرار",
+        q: "المرحلة الأخيرة في مثال ميسون:",
+        options: ["جمع المعلومات", "تحديد المشكلة", "إعادة تقييم أفضل البدائل", "تحديد الهدف"],
+        answer: 2,
+        explanation: "في المرحلة السادسة والأخيرة في مثال ميسون، أعادت تقييم أفضل 2–3 بدائل لتختار الأنسب."
+      },
+      {
+        id: "mcq-37", num: 37, type: "mcq", topic: "اتخاذ القرار",
+        q: "البديل الأفضل لميسون:",
+        options: ["الخياطة", "دليل سياحي", "معهد عالٍ للغة الإنجليزية المتقدمة", "صالون تجميل"],
+        answer: 2,
+        explanation: "بما أن هدف ميسون كان دراسة الإنجليزية لتناسب ميولها، كان البديل الأفضل بعد إعادة التقييم هو «معهد عالٍ للغة الإنجليزية المتقدمة»."
+      },
+      {
+        id: "mcq-38", num: 38, type: "mcq", topic: "اتخاذ القرار",
+        q: "أي مما يلي من العوامل المؤثرة في القرار المهني؟",
+        options: ["فصيلة الدم", "اسم الشارع", "لون العينين", "العرض والطلب"],
+        answer: 3,
+        explanation: "من العوامل الـ ٢٠ المؤثرة في القرار المهني: الميول والقدرات، ومفهوم الذات، والصدفة، والعرض والطلب، والأجور، ومستوى التعليم."
+      },
+      {
+        id: "mcq-39", num: 39, type: "mcq", topic: "اتخاذ القرار",
+        q: "قرار نتيجته معروفة على وجه التأكيد هو قرار في حالة:",
+        options: ["الشك والمخاطرة", "اليقين", "الشك", "المخاطرة"],
+        answer: 1,
+        explanation: "القرار في حالة اليقين هو الذي تكون فيه نتيجة كل اختيار معروفة ومؤكدة مسبقاً."
+      },
+      {
+        id: "mcq-40", num: 40, type: "mcq", topic: "اتخاذ القرار",
+        q: "العمل في المفاعلات النووية مثال على قرار:",
+        options: ["الرغبة", "المخاطرة", "الهروب", "اليقين"],
+        answer: 1,
+        explanation: "من أمثلة قرارات المخاطرة في الكتاب: العمل في المناجم والمفاعلات النووية لما قد يترتب عليها من موت أو حروق أو عقم (Sterility)."
+      },
+      {
+        id: "mcq-41", num: 41, type: "mcq", topic: "اتخاذ القرار",
+        q: "عدة نتائج ممكنة واحتمالاتها غير معروفة:",
+        options: ["الشك", "الأمن", "اليقين", "التأكد"],
+        answer: 0,
+        explanation: "القرار في حالة الشك يكون أمام عدة نتائج محتملة ولكن احتمالات حدوث كل منها غير معروفة."
+      },
+      {
+        id: "mcq-42", num: 42, type: "mcq", topic: "اتخاذ القرار",
+        q: "اختيار الأكثر احتمالاً للنجاح استراتيجية:",
+        options: ["الهروب", "التفتيت", "الرغبة", "الأمن"],
+        answer: 3,
+        explanation: "استراتيجيات اتخاذ القرار الأربع هي: الرغبة (المرغوب)، الأمن (الأكثر احتمالاً للنجاح)، الهروب (الابتعاد عن النتائج السيئة)، والمركبة (المرغوب والأكثر احتمالاً للنجاح)."
+      },
+      {
+        id: "mcq-43", num: 43, type: "mcq", topic: "اتخاذ القرار",
+        q: "اختيار ما يبعد عن النتائج السيئة:",
+        options: ["المركبة", "الرغبة", "الهروب", "اليقين"],
+        answer: 2,
+        explanation: "استراتيجية الهروب في اتخاذ القرار تركز على تجنب المخاطر واختيار ما يبعد عن النتائج السيئة."
+      },
+      {
+        id: "mcq-44", num: 44, type: "mcq", topic: "اتخاذ القرار",
+        q: "المرغوب والأكثر احتمالاً للنجاح معاً:",
+        options: ["المركبة", "الهروب", "الأمن", "الرغبة"],
+        answer: 0,
+        explanation: "الاستراتيجية المركبة تجمع بين استراتيجيتي الرغبة والأمن؛ أي اختيار البديل المرغوب والأكثر احتمالاً للنجاح في آن واحد."
+      },
+      {
+        id: "mcq-45", num: 45, type: "mcq", topic: "إدارة الأزمات",
+        q: "من عرّف الأزمة بأنها مشكلة غير متوقعة قد تؤدي لكارثة؟",
+        options: ["ماير", "ستيرنبرج", "أوزوبل", "mehorn scher"],
+        answer: 3,
+        explanation: "عرّف mehorn scher الأزمة بأنها مشكلة غير متوقعة قد تؤدي إلى كارثة إن لم تُحل سريعاً."
+      },
+      {
+        id: "mcq-46", num: 46, type: "mcq", topic: "إدارة الأزمات",
+        q: "أي مما يلي من سمات الأزمة؟",
+        options: ["السيطرة التامة", "ضغط عامل الوقت", "البساطة", "وفرة المعلومات"],
+        answer: 1,
+        explanation: "من سمات الأزمة: أنها نقطة تحول، وتتطلب قرارات سريعة، وتهدد الأهداف والقيم، ويصاحبها ضعف السيطرة وضغط الوقت والضبابية والقلق."
+      },
+      {
+        id: "mcq-47", num: 47, type: "mcq", topic: "إدارة الأزمات",
+        q: "السمة التي أضافها عليوه:",
+        options: ["الهدوء", "الوضوح", "التكرار المنتظم", "المفاجأة ونقص المعلومات"],
+        answer: 3,
+        explanation: "أضاف عليوه إلى سمات الأزمة: المفاجأة، ونقص المعلومات، والتعقد والتشابك."
+      },
+      {
+        id: "mcq-48", num: 48, type: "mcq", topic: "إدارة الأزمات",
+        q: "الأفضل في الموسوعة الإدارية عند عدم تجنب المخاطر كلياً:",
+        options: ["تجاهلها", "تصعيدها", "إنكارها", "نقلها لشركات التأمين"],
+        answer: 3,
+        explanation: "تُعرّف الموسوعة الإدارية إدارة الأزمات بأنها المحافظة على الأصول والإيرادات والأفراد، وبحث المخاطر وتجنبها أو تخفيفها أو نقلها لشركات التأمين."
+      },
+      {
+        id: "mcq-49", num: 49, type: "mcq", topic: "إدارة الأزمات",
+        q: "أولى مراحل نظام إدارة الأزمات:",
+        options: ["اكتشاف إشارات الإنذار", "احتواء الأضرار", "استعادة النشاط", "التعلم"],
+        answer: 0,
+        explanation: "المراحل الخمس (الأعرجي): ١. اكتشاف إشارات الإنذار ← ٢. الاستعداد والوقاية ← ٣. احتواء الأضرار ← ٤. استعادة النشاط ← ٥. التعلم لمنع التكرار."
+      },
+      {
+        id: "mcq-50", num: 50, type: "mcq", topic: "إدارة الأزمات",
+        q: "المرحلة التي تنفذ الخطط وتمنع تفاقم الأزمة:",
+        options: ["الوقاية", "التعلم", "احتواء الأضرار", "الإنذار"],
+        answer: 2,
+        explanation: "مرحلة احتواء الأضرار (المرحلة الثالثة) يتم فيها تنفيذ الخطط المعدة مسبقاً والحد من انتشار الأزمة ومنع تفاقمها."
+      },
+      {
+        id: "mcq-51", num: 51, type: "mcq", topic: "إدارة الأزمات",
+        q: "آخر مراحل نظام إدارة الأزمات:",
+        options: ["اكتشاف الإشارات", "التعلم", "الاستعداد", "احتواء الأضرار"],
+        answer: 1,
+        explanation: "المرحلة الخامسة والأخيرة في نظام إدارة الأزمات هي مرحلة «التعلم» لاستخلاص الدروس ومنع تكرار الأزمة مستقبلاً."
+      },
+      {
+        id: "mcq-52", num: 52, type: "mcq", topic: "إدارة الأزمات",
+        q: "فريق الأزمات ينبغي أن يمثل:",
+        options: ["أقل سلطة", "جهة منافسة", "أعلى سلطة", "العملاء فقط"],
+        answer: 2,
+        explanation: "فريق إدارة الأزمات يمثل أعلى سلطة في المؤسسة ليتمكن من اتخاذ القرارات السريعة والحاسمة."
+      },
+      {
+        id: "mcq-53", num: 53, type: "mcq", topic: "إدارة الأزمات",
+        q: "النموذج الياباني في الأزمات يميل إلى:",
+        options: ["المركزية الشديدة", "الارتجال", "اللامركزية", "الإنكار"],
+        answer: 2,
+        explanation: "النموذج الياباني (جبر) يؤمن بأن الأقربين للأزمة أقدر على حلها، لذا يميل إلى اللامركزية وعقد اجتماعات تسمى «حلقات الجودة»."
+      },
+      {
+        id: "mcq-54", num: 54, type: "mcq", topic: "إدارة الأزمات",
+        q: "اجتماعات حل الأزمات في اليابان تسمى:",
+        options: ["نظام الفزعات", "لعب الدور", "منظمات التحسن", "حلقات الجودة"],
+        answer: 3,
+        explanation: "في النموذج الياباني لإدارة الأزمات تُعقد اجتماعات دورية للموظفين لحل المشكلات وتسمى «حلقات الجودة»."
+      },
+      {
+        id: "mcq-55", num: 55, type: "mcq", topic: "إدارة الأزمات",
+        q: "نظام كانبان يقوم على:",
+        options: ["تحفيز الأزمة وخلقها", "التأمين فقط", "انتظارها", "إنكار الأزمة"],
+        answer: 0,
+        explanation: "يقوم نظام كانبان الياباني على تحفيز الأزمة وخلقها افتراضياً ليبقى العاملون دائماً في حالة تأهب واستعداد."
+      },
+      {
+        id: "mcq-56", num: 56, type: "mcq", topic: "إدارة الأزمات",
+        q: "دراسة أمانة عمّان وجدت العناصر أعلى في المراحل:",
+        options: ["العلاجية والتنفيذية", "الوقائية", "التخطيطية", "اكتشاف الإشارات"],
+        answer: 0,
+        explanation: "كشفت دراسة دقامسة والأعرجي (أمانة عمّان الكبرى) عن خلل في النظام؛ حيث كانت العناصر أعلى في المراحل العلاجية منها في الوقائية."
+      },
+      {
+        id: "mcq-57", num: 57, type: "mcq", topic: "إدارة الأزمات",
+        q: "تعبير «نظام الفزعات» يدل على:",
+        options: ["اندفاع الجميع للحل أثناء الأزمة", "المحاكاة", "التخطيط المسبق", "الإنذار المبكر"],
+        answer: 0,
+        explanation: "يشير «نظام الفزعات» إلى ثقافة إدارة رد الفعل والمجابهة العشوائية واندفاع الجميع للحل فقط وقت حدوث الأزمة دون تخطيط مسبق."
+      },
+      {
+        id: "mcq-58", num: 58, type: "mcq", topic: "إدارة الأزمات",
+        q: "مجموعة افتراضات عن موقف لتصور الأزمة وبدائلها:",
+        options: ["الاحتواء", "التأهب", "الكبت", "السيناريو"],
+        answer: 3,
+        explanation: "السيناريو (حواش) هو مجموعة افتراضات عن موقف تساعد على تصور الأزمة وبدائل الحلول، ومنه أسوأ سيناريو (Worst case)."
+      },
+      {
+        id: "mcq-59", num: 59, type: "mcq", topic: "إدارة الأزمات",
+        q: "تقليد ظاهرة لتفسيرها والتنبؤ بسلوكها:",
+        options: ["العزل", "التفتيت", "التنفيس", "المحاكاة"],
+        answer: 3,
+        explanation: "المحاكاة هي تقليد ظاهرة لتفسيرها والتنبؤ بها باستخدام أسلوب كمي ونموذج."
+      },
+      {
+        id: "mcq-60", num: 60, type: "mcq", topic: "إدارة الأزمات",
+        q: "المحاكاة أفادت في تقليل وفيات حجاج:",
+        options: ["ماليزيا", "الأردن", "النرويج", "اليابان"],
+        answer: 0,
+        explanation: "من الأمثلة الواقعية الناجحة للمحاكاة المذكورة في الكتاب استخدامها في تقليل وفيات الحجاج الماليزيين."
+      },
+      {
+        id: "mcq-61", num: 61, type: "mcq", topic: "إدارة الأزمات",
+        q: "وسيلة للتنبؤ بمخاطر السيول:",
+        options: ["الفاكس", "الوفرة الوهمية", "إنكار الأزمة", "نظم المعلومات الجغرافية"],
+        answer: 3,
+        explanation: "تُستخدم نظم المعلومات الجغرافية (GIS) ضمن أنظمة الاتصالات والإنذار المبكر للتنبؤ بمخاطر السيول والفيضانات."
+      },
+      {
+        id: "mcq-62", num: 62, type: "mcq", topic: "إدارة الأزمات",
+        q: "الأعرجي أثبت تناسباً بين الجاهزية والاتجاه الوقائي وهو:",
+        options: ["طردي", "منعدم", "عكسي", "عشوائي"],
+        answer: 0,
+        explanation: "في دراسة الأعرجي (المصارف الأردنية)، ثبت أن الجاهزية لإدارة الأزمات تتناسب طردياً مع الاتجاه الوقائي أو العلاجي."
+      },
+      {
+        id: "mcq-63", num: 63, type: "mcq", topic: "إدارة الأزمات",
+        q: "التعتيم الإعلامي ونفي حدوث الأزمة:",
+        options: ["تفتيت الأزمة", "فرق العمل", "الاحتياطي التعبوي", "إنكار الأزمة"],
+        answer: 3,
+        explanation: "إنكار الأزمة طريقة تقليدية تقوم على التعتيم الإعلامي ونفي وجود الأزمة، وتشيع في الأنظمة الدكتاتورية (مثل إنكار انتشار وباء)."
+      },
+      {
+        id: "mcq-64", num: 64, type: "mcq", topic: "إدارة الأزمات",
+        q: "تأجيل ظهور الأزمة:",
+        options: ["تصعيد الأزمة", "تنفيس الأزمة", "بخس الأزمة", "كبت الأزمة"],
+        answer: 3,
+        explanation: "كبت الأزمة (طريقة تقليدية) يعني تأجيل ظهورها عبر تعامل مباشر لتدميرها قبل تفجرها."
+      },
+      {
+        id: "mcq-65", num: 65, type: "mcq", topic: "إدارة الأزمات",
+        q: "الصدام العلني العنيف دون مراعاة القيم:",
+        options: ["الوفرة الوهمية", "المشاركة الديمقراطية", "الاحتواء", "إخماد الأزمة"],
+        answer: 3,
+        explanation: "إخماد الأزمة أسلوب تقليدي يقوم على الصدام العلني العنيف مع الأزمة دون مراعاة المشاعر والقيم الإنسانية."
+      },
+      {
+        id: "mcq-66", num: 66, type: "mcq", topic: "إدارة الأزمات",
+        q: "الاعتراف بالأزمة مع التقليل من شأنها:",
+        options: ["إخماد الأزمة", "عزل الأزمة", "بخس الأزمة", "إنكار الأزمة"],
+        answer: 2,
+        explanation: "بخس الأزمة يعني الاعتراف بوجودها ولكن مع التقليل من شأنها وأثرها ونتائجها."
+      },
+      {
+        id: "mcq-67", num: 67, type: "mcq", topic: "إدارة الأزمات",
+        q: "تشبيه تنفيس البركان يخص:",
+        options: ["تنفيس الأزمة", "تفتيت الأزمة", "كبت الأزمة", "عزل القوى"],
+        answer: 0,
+        explanation: "تنفيس الأزمة يُشبه بـ«تنفيس البركان»؛ حيث يتم تخفيف الضغط تدريجياً لمنع الانفجار الكامل."
+      },
+      {
+        id: "mcq-68", num: 68, type: "mcq", topic: "إدارة الأزمات",
+        q: "المرحلة الأولى في تفريغ الأزمة:",
+        options: ["وضع البدائل", "الصدام", "التفاوض", "التعلم"],
+        answer: 1,
+        explanation: "تفريغ الأزمة (إيجاد مسارات بديلة) يمر بثلاث مراحل متتابعة: ١. الصدام ← ٢. وضع البدائل (كالبلياردو) ← ٣. التفاوض."
+      },
+      {
+        id: "mcq-69", num: 69, type: "mcq", topic: "إدارة الأزمات",
+        q: "الطريقة التقليدية التي تفصل صانعي الأزمة عن مؤيديهم:",
+        options: ["التصعيد", "عزل قوى الأزمة", "الاحتواء بالحوار", "فرق العمل"],
+        answer: 1,
+        explanation: "عزل قوى الأزمة طريقة تقليدية تهدف إلى فصل وعزل صانعي الأزمة عن مسارها ومؤيديها لإضعافها."
+      },
+      {
+        id: "mcq-70", num: 70, type: "mcq", topic: "إدارة الأزمات",
+        q: "أكثر الطرق غير التقليدية استخداماً:",
+        options: ["التدمير الذاتي", "فرق العمل", "الوفرة الوهمية", "التصعيد"],
+        answer: 1,
+        explanation: "فرق العمل (المؤقتة أو الدائمة) هي أكثر الطرق غير التقليدية استخداماً في إدارة الأزمات."
+      },
+      {
+        id: "mcq-71", num: 71, type: "mcq", topic: "إدارة الأزمات",
+        q: "طريقة تناسب المنظمات الصناعية عند نقص المواد الخام:",
+        options: ["الإخماد", "التصعيد", "الاحتياطي التعبوي", "إنكار الأزمة"],
+        answer: 2,
+        explanation: "الاحتياطي التعبوي يقوم على تحديد مواطن الضعف وتكوين احتياطي وقائي (مثل المواد الخام والسيولة في المنظمات الصناعية)."
+      },
+      {
+        id: "mcq-72", num: 72, type: "mcq", topic: "إدارة الأزمات",
+        q: "أكثر الطرق تأثيراً في الأزمات المتعلقة بالأفراد:",
+        options: ["الكبت", "الإخماد", "الإنكار", "المشاركة الديمقراطية"],
+        answer: 3,
+        explanation: "المشاركة الديمقراطية هي أكثر الطرق غير التقليدية تأثيراً في الأزمات البشرية، وتقوم على الشفافية بين الرئيس والمرؤوسين."
+      },
+      {
+        id: "mcq-73", num: 73, type: "mcq", topic: "إدارة الأزمات",
+        q: "حصر الأزمة في نطاق ضيق:",
+        options: ["الإنكار", "الاحتواء", "التنفيس", "التصعيد"],
+        answer: 1,
+        explanation: "الاحتواء يعني حصر الأزمة وتجميدها في نطاق ضيق (مثل احتواء الأزمات العمالية بالحوار مع قياداتها)."
+      },
+      {
+        id: "mcq-74", num: 74, type: "mcq", topic: "إدارة الأزمات",
+        q: "تستخدم مع الأزمة غير واضحة المعالم لفك التكتل:",
+        options: ["كبت الأزمة", "تصعيد الأزمة", "الوفرة الوهمية", "بخس الأزمة"],
+        answer: 1,
+        explanation: "يُستخدم أسلوب «تصعيد الأزمة» عندما تكون الأزمة غير واضحة المعالم وهناك تكتل خفي، وذلك لكشفه وفك التكتل."
+      },
+      {
+        id: "mcq-75", num: 75, type: "mcq", topic: "إدارة الأزمات",
+        q: "تحويل الأزمة الكبرى لأزمات صغيرة:",
+        options: ["تفتيت الأزمات", "الاحتياطي التعبوي", "الاحتواء", "إخماد الأزمة"],
+        answer: 0,
+        explanation: "تفتيت الأزمات هو الأسلوب الأفضل للأزمات الشديدة الخطرة؛ حيث يحوّل الأزمة الكبرى إلى أزمات صغيرة يسهل التعامل مع كل منها."
+      },
+      {
+        id: "mcq-76", num: 76, type: "mcq", topic: "إدارة الأزمات",
+        q: "من أصعب الطرق غير التقليدية:",
+        options: ["فرق العمل", "الاحتواء", "المشاركة", "التدمير الذاتي من الداخل"],
+        answer: 3,
+        explanation: "التدمير الذاتي والتفجير من الداخل (المواجهة العنيفة) من أصعب الطرق غير التقليدية، ويُستخدم عند غياب المعلومات والبديل."
+      },
+      {
+        id: "mcq-77", num: 77, type: "mcq", topic: "إدارة الأزمات",
+        q: "توفير المواد التموينية مؤقتاً للسيطرة نفسياً:",
+        options: ["الوفرة الوهمية", "التنفيس", "المحاكاة", "عزل القوى"],
+        answer: 0,
+        explanation: "الوفرة الوهمية أسلوب نفسي غير تقليدي يعتمد على توفير المواد التموينية مؤقتاً لتهدئة النفوس وامتصاص الذعر."
+      },
+      {
+        id: "mcq-78", num: 78, type: "mcq", topic: "إدارة الأزمات",
+        q: "التفاوض مع استخدام القوة هو الخيارات:",
+        options: ["الضاغطة فقط", "التنسيقية", "التعبوية", "التوفيقية"],
+        answer: 1,
+        explanation: "في مواجهة المسببات الخارجية للأزمة: الخيارات الضاغطة (التشدد والتهديد)، والتوفيقية (تسوية عادلة)، والتنسيقية (التفاوض مع استخدام القوة)."
+      },
+      {
+        id: "mcq-79", num: 79, type: "mcq", topic: "ماذا لو؟",
+        q: "لو كانت كثافة الماء ضعفها فالسفن:",
+        options: ["لا تتأثر", "تحمل النصف", "تحمل ضعف حمولتها", "تغرق فوراً"],
+        answer: 2,
+        explanation: "في تمرين «ماذا لو كانت كثافة الماء ضعف الحالية؟»: تسهل السباحة، وتحمل السفن ضعف حمولتها، بينما الصهاريج تحمل النصف فقط."
+      },
+      {
+        id: "mcq-80", num: 80, type: "mcq", topic: "ماذا لو؟",
+        q: "تخزين ثاني أكسيد الكربون اقترح في بحر:",
+        options: ["المتوسط", "الأحمر", "النرويج", "الميت"],
+        answer: 2,
+        explanation: "من اقتراحات العلماء للحد من حرارة الأرض: نثر غبار الألمنيوم والكبريت، مرآة عاكسة قطرها 2000 كم، وتخزين CO₂ في بحر النرويج."
+      },
+      {
+        id: "mcq-81", num: 81, type: "mcq", topic: "ماذا لو؟",
+        q: "الإنسان لا يهضم:",
+        options: ["الماء", "السيلولوز", "السكريات", "النشويات"],
+        answer: 1,
+        explanation: "يهضم الإنسان النشويات والسكريات ولكنه لا يهضم السيلولوز (الخشب والورق) لغياب الإنزيمات اللازمة، بخلاف الحيوانات العاشبة التي تهضمه ببكتيريا."
+      },
+      {
+        id: "mcq-82", num: 82, type: "mcq", topic: "ماذا لو؟",
+        q: "عدد الروائح الأولية عند جون آمور:",
+        options: ["ثلاث", "أربع", "سبع", "عشر"],
+        answer: 2,
+        explanation: "حدّد جون آمور 7 روائح أولية: كافور، مسك، زهور، نعناع، إيثر، نفاذة، وعفنة."
+      },
+      {
+        id: "mcq-83", num: 83, type: "mcq", topic: "ماذا لو؟",
+        q: "نكهة الطعام يحددها:",
+        options: ["الطعم مع الرائحة", "اللون وحده", "درجة الحرارة وحدها", "الطعم وحده"],
+        answer: 0,
+        explanation: "النكهة = الطعم + الرائحة، ولذلك تتأثر نكهة الطعام عند الإصابة بالزكام وفقدان الشم."
+      },
+      {
+        id: "mcq-84", num: 84, type: "mcq", topic: "ماذا لو؟",
+        q: "لو لم ينعكس الضوء أو ينكسر:",
+        options: ["ستتحسن المجاهر", "لن نستطيع الرؤية", "سنرى أوضح", "لن يتغير شيء"],
+        answer: 1,
+        explanation: "لو لم ينكسر الضوء أو ينعكس لتعطلت المرايا والعدسات والمجاهر والسينما، ولن نستطيع الرؤية أصلاً لأن عدسة العين تكسر الضوء."
+      },
+      {
+        id: "mcq-85", num: 85, type: "mcq", topic: "ماذا لو؟",
+        q: "الأفعى حسب النص ترى الأشعة:",
+        options: ["غاما", "السينية", "الراديوية", "تحت الحمراء"],
+        answer: 3,
+        explanation: "في تمرين الرؤية بالأشعة تحت الحمراء: الأفعى باردة الدم تستطيع رؤية الأشعة تحت الحمراء الصادرة عن ذوات الدم الحار في الظلام."
+      },
+      {
+        id: "mcq-86", num: 86, type: "mcq", topic: "ماذا لو؟",
+        q: "في عالم بلا احتكاك:",
+        options: ["تزيد الحاجة للبنزين", "يسهل المشي", "تثبت الكتب", "تستمر الحركة بدفعة واحدة"],
+        answer: 3,
+        explanation: "في عالم بلا احتكاك يصعب المشي والجلوس وتنزلق الأشياء، لكن السيارة والقطار والآلات تستمر في الحركة بدفعة واحدة."
+      },
+      {
+        id: "mcq-87", num: 87, type: "mcq", topic: "ماذا لو؟",
+        q: "من وسائل التواصل بلا غلاف جوي:",
+        options: ["شفرة موريس بالطرق", "الصفير", "الصراخ", "الراديو الصوتي المكشوف"],
+        answer: 0,
+        explanation: "بلا غلاف جوي لا ينتقل الصوت في الهواء، فيمكن التواصل عبر شفرة موريس بالطرق بالمطرقة أو على الكف، أو بلغة الإشارة، أو الكتابة على لوح."
+      },
+      {
+        id: "mcq-88", num: 88, type: "mcq", topic: "ماذا لو؟",
+        q: "معادلة تقدير الحضارات خارج الأرض تنسب إلى:",
+        options: ["أينشتاين", "ماير", "جون آمور", "فرانك دريك"],
+        answer: 3,
+        explanation: "خرجت معادلة دريك (فرانك دريك) لتقدير عدد الحضارات العاقلة خارج الأرض من مؤتمر غرين بنك عام 1959."
+      },
+      {
+        id: "mcq-89", num: 89, type: "mcq", topic: "ماذا لو؟",
+        q: "لو كان القمر على ربع بعده فإن الشهر القمري:",
+        options: ["أربعة أيام", "سبعة أيام", "سنة", "ثلاثون يوماً"],
+        answer: 0,
+        explanation: "لو اقترب القمر إلى ربع المسافة الحالية سيبدو قطره 4 أمثال، ويصبح الشهر القمري 4 أيام، والمد 64 ضعفاً."
+      },
+      {
+        id: "mcq-90", num: 90, type: "mcq", topic: "ماذا لو؟",
+        q: "وزنك على القمر يساوي من وزنك على الأرض:",
+        options: ["النصف", "الربع", "الضعف", "السدس"],
+        answer: 3,
+        explanation: "الجاذبية على سطح القمر أقل، لذا فإن وزن الإنسان على القمر يساوي سدس وزنه على الأرض (بينما الكتلة تبقى ثابتة)."
+      },
+      {
+        id: "mcq-91", num: 91, type: "mcq", topic: "إدارة الأزمات",
+        q: "عرّف الأزمة بأنها توقف الأحداث واضطراب العادات:",
+        options: ["اللوزي", "جبر", "عليوه", "حواش"],
+        answer: 2,
+        explanation: "عرّف عليوه الأزمة بأنها توقف الأحداث في المنظمة واضطراب العادات."
+      },
+      {
+        id: "mcq-92", num: 92, type: "mcq", topic: "حل المشكلات",
+        q: "استراتيجية ديناميكية الخطة تتضمن:",
+        options: ["منع طلب المساعدة", "إلغاء الأهداف", "تحديد زمن مناسب للحل", "تجاهل أثر المشكلة"],
+        answer: 2,
+        explanation: "رسم خطة ديناميكية يشمل: التعريف الإجرائي، متى ومع من تحدث، أثرها، أفضل الحلول، زمن مناسب للحل، مساعد عند الضرورة، والأهداف."
+      },
+      {
+        id: "mcq-93", num: 93, type: "mcq", topic: "حل المشكلات",
+        q: "قارن ماير في دراسته بين شروط عددها:",
+        options: ["خمسة", "سبعة", "تسعة", "ثلاثة"],
+        answer: 0,
+        explanation: "قارن ماير (Mayer) في دراسته حول التوجيهات اللفظية بين 5 شروط تجريبية، وتفوقت المجموعة الخامسة الأكثر توجيهاً."
+      },
+      {
+        id: "mcq-94", num: 94, type: "mcq", topic: "حل المشكلات",
+        q: "عدد المتعلمين في كل مجموعة بتجربة القصور الذاتي:",
+        options: ["20", "50", "100", "10"],
+        answer: 0,
+        explanation: "شملت تجربة زيكيلي في القصور الذاتي والتدوير مجموعتين، ضمت كل مجموعة منهما 20 متعلماً."
+      },
+      {
+        id: "mcq-95", num: 95, type: "mcq", topic: "حل المشكلات",
+        q: "من حلول مشكلة المرشد الأكاديمي:",
+        options: ["زيادة أعماله الإدارية", "توضيح طبيعة عمله للطلاب والأولياء", "تقليل لقائه بالطلاب", "منع النشاطات"],
+        answer: 1,
+        explanation: "من حلول مشكلة قلة مراجعي المرشد الأكاديمي: توضيح طبيعة عمله للطلاب والمدرسين وأولياء الأمور ولقاء الطلاب في الفصول والأنشطة."
+      },
+      {
+        id: "mcq-96", num: 96, type: "mcq", topic: "إدارة الأزمات",
+        q: "المرحلة التي يقوم فيها الجهاز الإداري باستعادة توازنه:",
+        options: ["الوقاية", "اكتشاف الإشارات", "استعادة النشاط", "التعلم"],
+        answer: 2,
+        explanation: "المرحلة الرابعة من نظام إدارة الأزمات هي «استعادة النشاط» حيث يستعيد الجهاز الإداري توازنه وأداءه الطبيعي بعد احتواء الأضرار."
+      },
+      {
+        id: "mcq-97", num: 97, type: "mcq", topic: "إدارة الأزمات",
+        q: "من الطرق الشائعة لتفريغ الأزمة من مضمونها:",
+        options: ["الوفرة الوهمية", "حلقات الجودة", "الفاكس", "التحالفات المؤقتة"],
+        answer: 3,
+        explanation: "تفريغ الأزمة من مضمونها من أنجح الطرق غير التقليدية وتعتمد على: التحالفات المؤقتة، والاعتراف الجزئي ثم الإنكار، وتزعم الضغط ثم توجيهه بعيداً."
+      },
+      {
+        id: "mcq-98", num: 98, type: "mcq", topic: "إدارة الأزمات",
+        q: "الخيارات الضاغطة تشمل:",
+        options: ["التسوية العادلة", "التنازل الكامل", "التشدد والتهديد المباشر", "الصمت"],
+        answer: 2,
+        explanation: "في التعامل مع المسببات الخارجية للأزمة، الخيارات الضاغطة تعتمد على التشدد والتهديد المباشر."
+      },
+      {
+        id: "mcq-99", num: 99, type: "mcq", topic: "ماذا لو؟",
+        q: "سبب كون الثلج يطفو على الماء أنه:",
+        options: ["أسخن من الماء", "مساوٍ له تماماً", "أثقل من الماء", "أخف من الماء"],
+        answer: 3,
+        explanation: "الثلج أقل كثافة وأخف من الماء السائل، ولذلك يطفو على السطح ويشكل طبقة عازلة تحمي الأسماك تحتها."
+      },
+      {
+        id: "mcq-100", num: 100, type: "mcq", topic: "ماذا لو؟",
+        q: "لو تجمد الماء ونزل الثلج للقاع فإن:",
+        options: ["البحار تسخن", "الأسماك تموت", "لا يحدث شيء", "الأسماك تتكاثر"],
+        answer: 1,
+        explanation: "لو كان الثلج أثقل من الماء لنزل إلى القاع وتجمدت البحار والمحيطات بالكامل وماتت جميع الأسماك والكائنات البحرية."
+      },
+
+      // ==================== ١٠٠ سؤال صح وغلط ====================
+      {
+        id: "tf-1", num: 1, type: "tf", topic: "إدارة الأزمات",
+        q: "أسوأ سيناريو تدريب على تخيل أسوأ المواقف.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ أسوأ سيناريو (Worst case) يدرب المؤسسة والعاملين على تخيل أسوأ الاحتمالات والاستعداد لها."
+      },
+      {
+        id: "tf-2", num: 2, type: "tf", topic: "إدارة الأزمات",
+        q: "كبت الأزمة يعني تأجيل ظهورها.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ كبت الأزمة طريقة تقليدية تعني تأجيل ظهور الأزمة بتعامل مباشر لتدميرها."
+      },
+      {
+        id: "tf-3", num: 3, type: "tf", topic: "ماذا لو؟",
+        q: "الثقب الأسود يسمح للضوء بمغادرته.",
+        answer: 1,
+        explanation: "الصواب: الثقب الأسود لا يغادره شيء حتى الضوء بسبب جاذبيته الهائلة."
+      },
+      {
+        id: "tf-4", num: 4, type: "tf", topic: "إدارة الأزمات",
+        q: "سيول المنطقة المذكورة كانت مفاجئة تماماً ولا تتكرر.",
+        answer: 1,
+        explanation: "الصواب: هي سيول سنوية ومتوقعة (خبر 2006)، ومع ذلك لم يكن هناك تحرك مما يدل على غياب التخطيط."
+      },
+      {
+        id: "tf-5", num: 5, type: "tf", topic: "حل المشكلات",
+        q: "الخبير يعتمد على التأمل وإمعان النظر.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من خصائص الخبير في حل المشكلات تجنب التخمين (Guessing) والاعتماد على التأمل والدقة."
+      },
+      {
+        id: "tf-6", num: 6, type: "tf", topic: "حل المشكلات",
+        q: "التأهب قد يعطل الأداء في مسائل من نوع آخر.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ بحسب لوتسنز، التأهب المفيد في مسائل معينة قد يعطل حل مسائل من نوع آخر لأنه نوع من العادات الذهنية."
+      },
+      {
+        id: "tf-7", num: 7, type: "tf", topic: "ماذا لو؟",
+        q: "الثلج في الواقع أثقل من الماء.",
+        answer: 1,
+        explanation: "الصواب: الثلج في الواقع أخف من الماء (أقل كثافة) ولذلك يطفو على سطحه."
+      },
+      {
+        id: "tf-8", num: 8, type: "tf", topic: "حل المشكلات",
+        q: "التعريف الإجرائي يحدد متى تحدث المشكلة ومع من.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التعريف الإجرائي يحدد المحددات المكانية والزمانية والشخصانية للمشكلة (متى وأين ومع من تحدث)."
+      },
+      {
+        id: "tf-9", num: 9, type: "tf", topic: "ماذا لو؟",
+        q: "على القمر غلاف جوي يسبب الشفق.",
+        answer: 1,
+        explanation: "الصواب: على سطح القمر لا يوجد هواء ولا غلاف جوي ولا رياح ولا شفق."
+      },
+      {
+        id: "tf-10", num: 10, type: "tf", topic: "إدارة الأزمات",
+        q: "التدمير من الداخل خطير لأنه يستخدم عند نقص المعلومات.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التدمير الذاتي والتفجير من الداخل من أصعب وأخطر الطرق غير التقليدية ويُستخدم عند غياب المعلومات والبديل."
+      },
+      {
+        id: "tf-11", num: 11, type: "tf", topic: "اتخاذ القرار",
+        q: "قيم الأسرة والمجتمع تؤثر في القرار المهني.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ قيم الفرد والأسرة والمجتمع من بين العوامل الـ ٢٠ المؤثرة في القرار المهني."
+      },
+      {
+        id: "tf-12", num: 12, type: "tf", topic: "اتخاذ القرار",
+        q: "جمع المعلومات يأتي بعد تحديد المشكلة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الخطوة الأولى في اتخاذ القرار هي تحديد المشكلة، تليها مباشرة الخطوة الثانية وهي جمع المعلومات وتحليلها."
+      },
+      {
+        id: "tf-13", num: 13, type: "tf", topic: "ماذا لو؟",
+        q: "الإنسان الأخضر فكرة غير عملية لمحدودية مساحة جسمه.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ لأن مساحة جسم الإنسان محدودة ويرتدي الملابس ويستهلك طاقة كثيرة مقارنة بما يمكن أن ينتجه الكلوروفيل."
+      },
+      {
+        id: "tf-14", num: 14, type: "tf", topic: "حل المشكلات",
+        q: "يمكن استخدام الاستبانة لمعرفة أسباب الضعف.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ كما ورد في مثال تدني التحصيل في الإنجليزية: استطلاع رأي الطلاب بالمواجهة أو بالاستبانة."
+      },
+      {
+        id: "tf-15", num: 15, type: "tf", topic: "إدارة الأزمات",
+        q: "فرق العمل تتطلب خبراء في مجالات مختلفة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ فرق إدارة الأزمات تضم خبراء متعددين لضمان السرعة والتناسق دون صدفة."
+      },
+      {
+        id: "tf-16", num: 16, type: "tf", topic: "حل المشكلات",
+        q: "الكلمات المتقاطعة مشكلة غير ندية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الكلمات المتقاطعة وكتابة القصة والمشكلات الاجتماعية أمثلة على المشكلات غير الندية (بلا خصم منافس)."
+      },
+      {
+        id: "tf-17", num: 17, type: "tf", topic: "إدارة الأزمات",
+        q: "الاحتياطي التعبوي يجهز بعد انتهاء الأزمة.",
+        answer: 1,
+        explanation: "الصواب: الاحتياطي التعبوي يُجهز وقائياً قبل حدوث الأزمة لتغطية مواطن الضعف (مواد خام، سيولة)."
+      },
+      {
+        id: "tf-18", num: 18, type: "tf", topic: "حل المشكلات",
+        q: "متابعة تنفيذ الخطة حتى تكتمل من خطوات ستيرنبرج.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الخطوة الثامنة في استراتيجية ستيرنبرج هي متابعة التنفيذ حتى تكتمل الخطة."
+      },
+      {
+        id: "tf-19", num: 19, type: "tf", topic: "إدارة الأزمات",
+        q: "وضع البدائل في تفريغ الأزمة يشبه لعبة البلياردو.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المرحلة الثانية في تفريغ الأزمة هي وضع البدائل وفتح مسارات بديلة (شُبّهت بلعبة البلياردو)."
+      },
+      {
+        id: "tf-20", num: 20, type: "tf", topic: "حل المشكلات",
+        q: "المرونة تساعد على التفكير في حلول أخرى.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تدريب الطلاب على حلول متعددة لا حل واحد ينمي المرونة التي تفتح الباب لحلول أخرى."
+      },
+      {
+        id: "tf-21", num: 21, type: "tf", topic: "إدارة الأزمات",
+        q: "إدارة الأزمات تشمل البحث عن المخاطر المحتملة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تبحث إدارة الأزمات عن المخاطر والأزمات المحتملة لتجنبها أو تخفيفها أو الاستعداد لها."
+      },
+      {
+        id: "tf-22", num: 22, type: "tf", topic: "إدارة الأزمات",
+        q: "الأزمة نقطة تحول تتطلب قرارات سريعة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الأزمة هي اللحظة الحرجة ونقطة التحول المهددة لبقاء المنظمة وتتطلب قرارات سريعة."
+      },
+      {
+        id: "tf-23", num: 23, type: "tf", topic: "حل المشكلات",
+        q: "من مصادر الخطأ عدم تخصيص وقت كافٍ للمشكلة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ عدم تخصيص وقت كافٍ للتفكير والتحليل هو أحد مصادر الخطأ الـ ١٦ في حل المشكلات."
+      },
+      {
+        id: "tf-24", num: 24, type: "tf", topic: "حل المشكلات",
+        q: "القفز إلى الإجابات يحسن حل المشكلة.",
+        answer: 1,
+        explanation: "الصواب: التفكير السريع والقفز إلى الإجابات هو مصدر للخطأ وليس للتحسين."
+      },
+      {
+        id: "tf-25", num: 25, type: "tf", topic: "حل المشكلات",
+        q: "تحديد المشكلات الأساسية والثانوية من تحليل المشكلة عند هايس.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تشمل مرحلة تحليل المشكلة عند هايس تعريفها إجرائياً وتحديد الأهداف والعوائق والمعززات والمشكلات الأساسية والثانوية."
+      },
+      {
+        id: "tf-26", num: 26, type: "tf", topic: "حل المشكلات",
+        q: "التمارين الموزعة تقوي التأهب أكثر من المركزة.",
+        answer: 1,
+        explanation: "الصواب: العكس؛ التمارين المركزة تقوي التأهب أكثر من التمارين الموزعة."
+      },
+      {
+        id: "tf-27", num: 27, type: "tf", topic: "إدارة الأزمات",
+        q: "الأزمة قد تحفز الإبداع وتمهد لمرحلة جديدة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الأزمة تتوسط المراحل المهمة في حياة الشعوب وقد تحفز الإبداع وتفتح آفاقاً جديدة."
+      },
+      {
+        id: "tf-28", num: 28, type: "tf", topic: "حل المشكلات",
+        q: "العمل الجماعي يضعف تفكير حل المشكلة.",
+        answer: 1,
+        explanation: "الصواب: العمل التعاوني الجماعي وتعلم الأقران ينمّي تفكير حل المشكلات ولا يضعفه."
+      },
+      {
+        id: "tf-29", num: 29, type: "tf", topic: "اتخاذ القرار",
+        q: "في قرار اليقين تكون نتيجة كل اختيار معروفة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ قرار اليقين يعني أن كل اختيار نتيجته معروفة ومؤكدة مسبقاً."
+      },
+      {
+        id: "tf-30", num: 30, type: "tf", topic: "ماذا لو؟",
+        q: "الصوت يحتاج لوسط مادي لينتقل.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ ولذلك لا ينتقل الصوت في الفراغ أو على سطح القمر أو في أرض بلا غلاف جوي."
+      },
+      {
+        id: "tf-31", num: 31, type: "tf", topic: "ماذا لو؟",
+        q: "التركيب من مهارات التفكير التباعدي.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ ورد في تمرين «نقل الروائح والطعم» أن التركيب مهارة من مهارات التفكير التباعدي."
+      },
+      {
+        id: "tf-32", num: 32, type: "tf", topic: "إدارة الأزمات",
+        q: "الخيارات التوفيقية تعتمد على التهديد المباشر.",
+        answer: 1,
+        explanation: "الصواب: الخيارات التوفيقية تعتمد على إيجاد تسوية عادلة، أما التشدد والتهديد فهو للخيارات الضاغطة."
+      },
+      {
+        id: "tf-33", num: 33, type: "tf", topic: "اتخاذ القرار",
+        q: "في قرار الشك والمخاطرة توجد بيانات لتقدير نسب النجاح.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ في قرار الشك والمخاطرة يكون الفرد غير متأكد تماماً لكن لديه بيانات تقدر نسبة نجاح كل اختيار."
+      },
+      {
+        id: "tf-34", num: 34, type: "tf", topic: "حل المشكلات",
+        q: "تقويم النتائج أول خطوة في حل المشكلة.",
+        answer: 1,
+        explanation: "الصواب: تقويم النتائج في ضوء الأهداف هو آخر خطوة في حل المشكلة وليس أولها."
+      },
+      {
+        id: "tf-35", num: 35, type: "tf", topic: "حل المشكلات",
+        q: "لا تحتاج المشكلة إلى أي معلومات سابقة لحلها.",
+        answer: 1,
+        explanation: "الصواب: تؤكد التعريفات أهمية وجود معلومات وخبرات سابقة لحل المشكلة."
+      },
+      {
+        id: "tf-36", num: 36, type: "tf", topic: "إدارة الأزمات",
+        q: "استعادة النشاط تسبق اكتشاف إشارات الإنذار.",
+        answer: 1,
+        explanation: "الصواب: اكتشاف إشارات الإنذار هو المرحلة الأولى، أما استعادة النشاط فتأتي في المرحلة الرابعة بعد احتواء الأضرار."
+      },
+      {
+        id: "tf-37", num: 37, type: "tf", topic: "حل المشكلات",
+        q: "الجو الصفي الدافئ يشجع على الاستقصاء.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ توفير جو صفي هادئ دافئ متقبل يشجع الاستقصاء والتعبير من طرق المعلم لتنمية حل المشكلات."
+      },
+      {
+        id: "tf-38", num: 38, type: "tf", topic: "حل المشكلات",
+        q: "الخبير يبدأ الحل من أعقد نقطة.",
+        answer: 1,
+        explanation: "الصواب: الخبير يحلل الأفكار المعقدة ويبدأ الحل دائماً من النقطة الأكثر وضوحاً."
+      },
+      {
+        id: "tf-39", num: 39, type: "tf", topic: "ماذا لو؟",
+        q: "السنة الضوئية وحدة لقياس المسافة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ السنة الضوئية تقيس المسافات الفلكية الشاسعة (مثل نجم على بُعد 50 سنة ضوئية)."
+      },
+      {
+        id: "tf-40", num: 40, type: "tf", topic: "حل المشكلات",
+        q: "قد تكون عوائق المشكلة في مجال العلاقات الأسرية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ العوائق قد تكون مادية أو تعليمية أو في العمل أو مع الرفاق أو في مجال الأسرة أو البحث العلمي."
+      },
+      {
+        id: "tf-41", num: 41, type: "tf", topic: "إدارة الأزمات",
+        q: "تاريخ القرن السابق يمثل سلسلة من الأزمات حسب النص.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تتوسط الأزمات المراحل المهمة في تاريخ الشعوب والقرن السابق حافل بسلسلة من الأزمات."
+      },
+      {
+        id: "tf-42", num: 42, type: "tf", topic: "حل المشكلات",
+        q: "السلوك المدخلي من عناصر المشكلة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ عناصر المشكلة الأربعة هي: المعطيات، والأهداف المنشودة، والسلوك المدخلي للحل، والعقبات."
+      },
+      {
+        id: "tf-43", num: 43, type: "tf", topic: "حل المشكلات",
+        q: "المثابرة مطلوبة للوصول للحل.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ عدم المثابرة يُعد من مصادر الخطأ في حل المشكلات، لذا فالمثابرة ضرورية للوصول للحل."
+      },
+      {
+        id: "tf-44", num: 44, type: "tf", topic: "إدارة الأزمات",
+        q: "إنكار الأزمة من الطرق غير التقليدية.",
+        answer: 1,
+        explanation: "الصواب: إنكار الأزمة هو أولى الطرق التقليدية لحل الأزمات وليس من الطرق غير التقليدية."
+      },
+      {
+        id: "tf-45", num: 45, type: "tf", topic: "إدارة الأزمات",
+        q: "نظام كانبان ينتظر الأزمة الحقيقية ليتحرك.",
+        answer: 1,
+        explanation: "الصواب: نظام كانبان الياباني يقوم على تحفيز الأزمة وخلقها افتراضياً ليبقى العاملون في حالة تأهب دائم."
+      },
+      {
+        id: "tf-46", num: 46, type: "tf", topic: "حل المشكلات",
+        q: "يرى ستيرنبرج البدء بالمشكلات التي تكلف أكبر جهد.",
+        answer: 1,
+        explanation: "الصواب: يرى ستيرنبرج البدء بالمشكلة الآنية والهامة (Key problems) التي لا تكلف جهداً كبيراً."
+      },
+      {
+        id: "tf-47", num: 47, type: "tf", topic: "إدارة الأزمات",
+        q: "الاحتواء يستخدم الحوار مع قيادات الأزمات العمالية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يُعد الاحتواء بالحوار من الطرق غير التقليدية الفعالة لحصر الأزمات العمالية في نطاق ضيق."
+      },
+      {
+        id: "tf-48", num: 48, type: "tf", topic: "ماذا لو؟",
+        q: "آثار الأقدام على القمر تبقى طويلاً لعدم وجود رياح.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ نظراً لعدم وجود هواء أو رياح أو أمطار على سطح القمر، تبقى آثار الأقدام محفوظة لفترة طويلة."
+      },
+      {
+        id: "tf-49", num: 49, type: "tf", topic: "ماذا لو؟",
+        q: "لو زادت كثافة الماء للضعف تصبح السباحة أسهل.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ زيادة كثافة الماء للضعف تزيد قوة الطفو فتصبح السباحة أسهل ولا يغرق الإنسان."
+      },
+      {
+        id: "tf-50", num: 50, type: "tf", topic: "ماذا لو؟",
+        q: "لو قل إحساس الإنسان بالألم فقد لا ينتبه لإصابته.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ لو لم يحس الإنسان بالألم فقد يُجرح أو تنكسر رجله أو يُلدغ ولا يشعر بذلك فيزداد الأمر سوءاً."
+      },
+      {
+        id: "tf-51", num: 51, type: "tf", topic: "إدارة الأزمات",
+        q: "مرحلة التعلم تهدف لمنع تكرار الأزمة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المرحلة الخامسة (التعلم) تدرس أسباب الأزمة وتستخلص الدروس لمنع تكرارها مستقبلاً."
+      },
+      {
+        id: "tf-52", num: 52, type: "tf", topic: "حل المشكلات",
+        q: "كانت المجموعة الضابطة عند ماير هي الأكفأ.",
+        answer: 1,
+        explanation: "الصواب: المجموعة الأخيرة (الأكثر توجيهاً وتعليمات وتلميحات) هي التي كانت الأكفأ في دراسة ماير."
+      },
+      {
+        id: "tf-53", num: 53, type: "tf", topic: "اتخاذ القرار",
+        q: "ميسون جمعت معلومات من عمداء الكليات والأصدقاء.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ في مرحلة جمع المعلومات جمعت ميسون معلومات من الدعاية والعمداء والأصدقاء حول الموقع والقبول والرسوم والمواعيد."
+      },
+      {
+        id: "tf-54", num: 54, type: "tf", topic: "اتخاذ القرار",
+        q: "الصدفة ليست من عوامل القرار المهني في الكتاب.",
+        answer: 1,
+        explanation: "الصواب: الصدفة (Chance) مذكورة ضمن العوامل الـ ٢٠ المؤثرة في القرار المهني في الكتاب."
+      },
+      {
+        id: "tf-55", num: 55, type: "tf", topic: "ماذا لو؟",
+        q: "معادلة دريك خرجت من مؤتمر عام 1959.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ خرجت معادلة دريك لتقدير عدد الحضارات العاقلة من مؤتمر غرين بنك عام 1959."
+      },
+      {
+        id: "tf-56", num: 56, type: "tf", topic: "إدارة الأزمات",
+        q: "التخطيط يساعد على تلافي عنصر المفاجأة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التخطيط يمنع الأزمة أو يخففها ويتلافى المفاجأة ويجعل رد الفعل منظماً."
+      },
+      {
+        id: "tf-57", num: 57, type: "tf", topic: "إدارة الأزمات",
+        q: "التصدي المرتجل للأزمات يجعل المجتمعات أصلب.",
+        answer: 1,
+        explanation: "الصواب: التصدي المرتجل يضعف المجتمعات ويفككها؛ فالمجتمعات ذات فرق الأزمات الكفؤة هي الأصلب والأكثر استمراراً."
+      },
+      {
+        id: "tf-58", num: 58, type: "tf", topic: "حل المشكلات",
+        q: "تحليل المعلومات وتنظيمها يسهل التعامل معها.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ جمع المعلومات وتحليلها وتنظيمها خطوة محورية تسهل الفهم وتوليد الحلول."
+      },
+      {
+        id: "tf-59", num: 59, type: "tf", topic: "إدارة الأزمات",
+        q: "الوفرة الوهمية أسلوب نفسي.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الوفرة الوهمية أسلوب نفسي يقوم على توفير المواد التموينية مؤقتاً لتهدئة الناس."
+      },
+      {
+        id: "tf-60", num: 60, type: "tf", topic: "حل المشكلات",
+        q: "المعرفة باستراتيجيات الحل غير لازمة للخبير.",
+        answer: 1,
+        explanation: "الصواب: من خصائص الخبير امتلاك معرفة واسعة ولازمة باستراتيجيات الحل وقاعدة معلومات واسعة في تخصصه."
+      },
+      {
+        id: "tf-61", num: 61, type: "tf", topic: "حل المشكلات",
+        q: "عند هايس لا يجوز تعديل أساليب الحل.",
+        answer: 1,
+        explanation: "الصواب: في مرحلة توضيح خطة الحل عند هايس يتم مراقبة الحل والتغلب على العقبات وتعديل الأساليب إذا لزم الأمر."
+      },
+      {
+        id: "tf-62", num: 62, type: "tf", topic: "إدارة الأزمات",
+        q: "التقييم الدوري لخطط الأزمات من عوامل النجاح.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المراجعة الدورية واختبار الخطط في ظروف مشابهة من عوامل نجاح إدارة الأزمات (دراسة أمانة عمّان)."
+      },
+      {
+        id: "tf-63", num: 63, type: "tf", topic: "إدارة الأزمات",
+        q: "الاتصالات الفعالة توفر الإنذارات مبكراً.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ نظام الاتصالات الداخلي والخارجي الفعال يوفر المعلومات والإنذارات مبكراً قبل تفاقم الأزمة."
+      },
+      {
+        id: "tf-64", num: 64, type: "tf", topic: "حل المشكلات",
+        q: "حل المشكلات عملية ذهنية تهدف لاستعادة الاتزان المفقود.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تهدف عملية حل المشكلات إلى مواجهة موقف غير مألوف لاستعادة الاتزان أو إزالة الغموض أو الخطر."
+      },
+      {
+        id: "tf-65", num: 65, type: "tf", topic: "حل المشكلات",
+        q: "تنويع أنماط التدريب يؤدي لعادات أكثر مرونة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ على المعلم تنويع التدريب لإكساب الطلاب مرونة أكبر وتجنب التصلب الناتج عن التدريب الروتيني."
+      },
+      {
+        id: "tf-66", num: 66, type: "tf", topic: "إدارة الأزمات",
+        q: "فرق العمل قد تكون مؤقتة أو دائمة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ فرق العمل هي أكثر الطرق غير التقليدية استخداماً ويمكن تشكيلها بشكل مؤقت أو دائم."
+      },
+      {
+        id: "tf-67", num: 67, type: "tf", topic: "حل المشكلات",
+        q: "ما يعد مشكلة عند شعب قد لا يعد مشكلة عند آخر.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يختلف إدراك المشكلات باختلاف الثقافات، فما تعتبره ثقافة ما مشكلة قد لا تعتبره ثقافة أخرى كذلك."
+      },
+      {
+        id: "tf-68", num: 68, type: "tf", topic: "ماذا لو؟",
+        q: "الحيوانات العاشبة تهضم السيلولوز بمساعدة البكتيريا.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الحيوانات العاشبة تهضم السيلولوز الموجود في النباتات والأعشاب بمساعدة بكتيريا خاصة في جهازها الهضمي."
+      },
+      {
+        id: "tf-69", num: 69, type: "tf", topic: "إدارة الأزمات",
+        q: "إدارة الأزمات لا تهتم بحماية العاملين.",
+        answer: 1,
+        explanation: "الصواب: إدارة الأزمات تهدف أساساً للمحافظة على الأفراد والأصول والإيرادات."
+      },
+      {
+        id: "tf-70", num: 70, type: "tf", topic: "حل المشكلات",
+        q: "استدعاء المفاهيم المرتبطة يساعد على اكتشاف مبدأ أعلى.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ استدعاء المفاهيم والمبادئ واكتشاف العلاقات بينها يساعد على الوصول لمبدأ أعلى (منظمات التحسن عند أوزوبل)."
+      },
+      {
+        id: "tf-71", num: 71, type: "tf", topic: "ماذا لو؟",
+        q: "عدسة العين تكسر الضوء وتجمعه على الشبكية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تعتمد الرؤية على انكسار الضوء عبر عدسة العين وتجميعه على الشبكية."
+      },
+      {
+        id: "tf-72", num: 72, type: "tf", topic: "ماذا لو؟",
+        q: "ثبت وجود حياة عاقلة على المريخ.",
+        answer: 1,
+        explanation: "الصواب: لا يوجد أي دليل علمي حتى الآن على وجود حياة عاقلة خارج الأرض، والبحث ما زال جارياً بالإشارات الراديوية."
+      },
+      {
+        id: "tf-73", num: 73, type: "tf", topic: "حل المشكلات",
+        q: "خطة حل المشكلة لا يحدد فيها زمن.",
+        answer: 1,
+        explanation: "الصواب: يتضمن رسم الخطة الديناميكية تحديد زمن مناسب لحل المشكلة."
+      },
+      {
+        id: "tf-74", num: 74, type: "tf", topic: "ماذا لو؟",
+        q: "غياب القمر يجعلنا نفتقد تأثيره في المد والجزر.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ القمر يفيد الأرض في التوقيت وحركة المد والجزر والإضاءة الليلية."
+      },
+      {
+        id: "tf-75", num: 75, type: "tf", topic: "ماذا لو؟",
+        q: "الإنسان يهضم السيلولوز بسهولة.",
+        answer: 1,
+        explanation: "الصواب: الإنسان لا يهضم السيلولوز لغياب الإنزيمات اللازمة لهضمه في جهازه الهضمي."
+      },
+      {
+        id: "tf-76", num: 76, type: "tf", topic: "ماذا لو؟",
+        q: "تستطيع الطيور الطيران على القمر.",
+        answer: 1,
+        explanation: "الصواب: لا تستطيع الطيور الطيران على القمر لعدم وجود هواء وغلاف جوي يدعم أجنحتها."
+      },
+      {
+        id: "tf-77", num: 77, type: "tf", topic: "إدارة الأزمات",
+        q: "تفتيت الأزمات يدمج الأزمات الصغيرة في كبيرة.",
+        answer: 1,
+        explanation: "الصواب: العكس؛ تفتيت الأزمات يحول الأزمة الكبيرة الخطرة إلى أزمات صغيرة يسهل التعامل معها."
+      },
+      {
+        id: "tf-78", num: 78, type: "tf", topic: "إدارة الأزمات",
+        q: "الإدارة السباقة تعتمد على التخطيط قبل الأزمة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الإدارة السباقة تخطط وتتنبأ قبل وقوع الأزمة بفكر إنذاري ووقائي، بخلاف إدارة رد الفعل التي تنتظرها."
+      },
+      {
+        id: "tf-79", num: 79, type: "tf", topic: "حل المشكلات",
+        q: "من خطة ستيرنبرج مشاركة صاحب المشكلة في التنفيذ.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الخطوة السابعة عند ستيرنبرج هي التنفيذ مع مشاركة صاحب المشكلة ومراعاة حالته والتسلسل المنطقي."
+      },
+      {
+        id: "tf-80", num: 80, type: "tf", topic: "حل المشكلات",
+        q: "من أسباب مشكلة المرشد نقص معلومات الطلاب عن عمله.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ نقص معلومات الطلاب عن دور المرشد الأكاديمي من الأسباب الرئيسية لقلة مراجعيه."
+      },
+      {
+        id: "tf-81", num: 81, type: "tf", topic: "إدارة الأزمات",
+        q: "إنكار الأزمة يشيع في الأنظمة الدكتاتورية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يكثر التعتيم الإعلامي وإنكار الأزمات (كإنكار الأوبئة) في الأنظمة الدكتاتورية."
+      },
+      {
+        id: "tf-82", num: 82, type: "tf", topic: "ماذا لو؟",
+        q: "الضوء يلتف حول الحواجز مثل الصوت في الواقع.",
+        answer: 1,
+        explanation: "الصواب: الضوء يسير في خطوط مستقيمة ولا يلتف حول الحواجز في الواقع (ولو انحنى حولها لرأينا ما خلف الخزائن والمغلفات)."
+      },
+      {
+        id: "tf-83", num: 83, type: "tf", topic: "اتخاذ القرار",
+        q: "من معايير البدائل درجة المخاطرة والمجهود.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تُقيّم البدائل بمعايير محددة تشمل: توافق الأهداف، والمنفعة، والمخاطرة، والجهد، والقيم والمجتمع."
+      },
+      {
+        id: "tf-84", num: 84, type: "tf", topic: "إدارة الأزمات",
+        q: "الأزمة تتميز بسيطرة كاملة على الأحداث.",
+        answer: 1,
+        explanation: "الصواب: من سمات الأزمة فقدان أو ضعف السيطرة على الأحداث وضغط الوقت والضبابية."
+      },
+      {
+        id: "tf-85", num: 85, type: "tf", topic: "ماذا لو؟",
+        q: "الكتلة تبقى ثابتة على القمر بينما يقل الوزن.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الكتلة ثابتة في أي مكان بالكون، أما الوزن فيقل على القمر إلى السدس لضعف جاذبيته."
+      },
+      {
+        id: "tf-86", num: 86, type: "tf", topic: "اتخاذ القرار",
+        q: "اتخاذ القرار يتطلب مهارات تفكير عليا.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يتطلب اتخاذ القرار مهارات تفكير عليا مثل التحليل والتقويم والاستقراء والاستنباط."
+      },
+      {
+        id: "tf-87", num: 87, type: "tf", topic: "ماذا لو؟",
+        q: "طبقة الثلج تعزل البرودة فتبقى الأسماك حية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ لأن الثلج أخف فيطفو على سطح الماء ويشكل طبقة عازلة تحفظ حرارة المياه أسفلها وتبقى الأسماك حية."
+      },
+      {
+        id: "tf-88", num: 88, type: "tf", topic: "اتخاذ القرار",
+        q: "استراتيجية الرغبة تعني اختيار الأكثر أمناً.",
+        answer: 1,
+        explanation: "الصواب: استراتيجية الرغبة تعني اختيار البديل المرغوب؛ أما اختيار الأكثر أمناً واحتمالاً للنجاح فهو استراتيجية الأمن."
+      },
+      {
+        id: "tf-89", num: 89, type: "tf", topic: "اتخاذ القرار",
+        q: "يقتصر اتخاذ القرار على مجال العمل فقط.",
+        answer: 1,
+        explanation: "الصواب: اتخاذ القرار يشمل كل مجالات الحياة مثل العمل والزواج واختيار الصديق أو ترك عمل وغيرها."
+      },
+      {
+        id: "tf-90", num: 90, type: "tf", topic: "اتخاذ القرار",
+        q: "تقييم البدائل يتم دون أي معايير.",
+        answer: 1,
+        explanation: "الصواب: يتم تقييم البدائل وفق معايير محددة سلفاً مثل توافق الأهداف والمنفعة والمخاطرة والجهد والقيم."
+      },
+      {
+        id: "tf-91", num: 91, type: "tf", topic: "حل المشكلات",
+        q: "من خطوات الحل توليد أفكار واستنتاجات أولية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الخطوة الرابعة من الخطوات العامة الثماني لحل المشكلات هي توليد أفكار واستنتاجات أولية."
+      },
+      {
+        id: "tf-92", num: 92, type: "tf", topic: "حل المشكلات",
+        q: "المشكلة المحددة تفتقر إلى الوضوح.",
+        answer: 1,
+        explanation: "الصواب: المشكلة المحددة تتصف بالوضوح والتحديد ووضوح الحل والأدوات، أما غير المحددة فهي التي تفتقر إلى ذلك."
+      },
+      {
+        id: "tf-93", num: 93, type: "tf", topic: "حل المشكلات",
+        q: "مجرد استدعاء المبدأ لفظياً يضمن حل المشكلة.",
+        answer: 1,
+        explanation: "الصواب: التلفظ بالمبدأ لا يضمن استخدامه أو حل المشكلة؛ بل يجب التدريب على التطبيق العملي كما أثبتت تجربة زيكيلي."
+      },
+      {
+        id: "tf-94", num: 94, type: "tf", topic: "إدارة الأزمات",
+        q: "المشاركة الديمقراطية تخفي الأزمة عن المرؤوسين.",
+        answer: 1,
+        explanation: "الصواب: المشاركة الديمقراطية تفصح عن الأزمة بشفافية كاملة بين الرئيس والمرؤوسين لإشراكهم في الحل."
+      },
+      {
+        id: "tf-95", num: 95, type: "tf", topic: "حل المشكلات",
+        q: "من حلول ضعف التحصيل توبيخ الطلاب الضعاف.",
+        answer: 1,
+        explanation: "الصواب: من الحلول الصحيحة تقبّل الطلاب رغم أخطائهم وإشراكهم وتعزيز الضعاف دون توبيخ."
+      },
+      {
+        id: "tf-96", num: 96, type: "tf", topic: "إدارة الأزمات",
+        q: "تتطلب الأزمة أساليب إدارية مبتكرة وسريعة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ كما عرّفتها منى شريف، الأزمة تنطوي على خطورة وتهديد وضيق وقت ومفاجأة وتتطلب أساليب مبتكرة سريعة."
+      },
+      {
+        id: "tf-97", num: 97, type: "tf", topic: "ماذا لو؟",
+        q: "طابعة الحبر تنتج الألوان بخلط أربعة ألوان.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ ورد في تمرين «نقل الروائح والطعم» أن الطابعة تنتج الألوان بخلط 4 ألوان أساسية."
+      },
+      {
+        id: "tf-98", num: 98, type: "tf", topic: "حل المشكلات",
+        q: "عدم تمثيل الأفكار بالرسوم من مصادر الخطأ.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ عدم تمثيل الأفكار برسوم ومخططات توضيحية يُعد من مصادر الخطأ الـ ١٦ في حل المشكلات."
+      },
+      {
+        id: "tf-99", num: 99, type: "tf", topic: "حل المشكلات",
+        q: "للمشكلة بُعد انفعالي مثل الحاجة إلى الحل.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ لكل مشكلة بُعد انفعالي يشمل الثقة، والحاجة إلى الحل، والشعور بالرضا أو عدمه."
+      },
+      {
+        id: "tf-100", num: 100, type: "tf", topic: "اتخاذ القرار",
+        q: "عمر الفرد ومستوى تعليمه يؤثران في القرار المهني.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ العمر المطلوب ومستوى التعليم من العوامل الـ ٢٠ المؤثرة في اتخاذ القرار المهني."
+      }
+    ];
+
+    const STORAGE_KEY = "thinking_skills_ch4_quiz_v1";
+    const MCQ_LETTERS = ["أ", "ب", "ج", "د"];
+    const TF_OPTIONS = ["صح ✔", "غلط ✘"];
+
+    let state = {
+      answers: {},
+      bookmarks: {},
+      quizMode: "instant",
+      examSubmitted: false,
+      viewMode: "list",
+      typeFilter: "all",
+      topicFilter: "all",
+      statusFilter: "all",
+      search: "",
+      perPage: 20,
+      page: 1,
+      singleIndex: 0,
+      order: QUESTIONS.map(q => q.id),
+      dark: false
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const saved = JSON.parse(raw);
+        if (saved.answers) state.answers = saved.answers;
+        if (saved.bookmarks) state.bookmarks = saved.bookmarks;
+        if (typeof saved.dark === "boolean") state.dark = saved.dark;
+      } catch (e) {
+        console.warn("Could not load saved state", e);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          answers: state.answers,
+          bookmarks: state.bookmarks,
+          dark: state.dark
+        }));
+      } catch (e) {
+        console.warn("Could not save state", e);
+      }
+    }
+
+    function normalizeArabic(str) {
+      return (str || "")
+        .replace(/[أإآ]/g, "ا")
+        .replace(/ة/g, "ه")
+        .replace(/ى/g, "ي")
+        .replace(/[\u064B-\u065F]/g, "")
+        .toLowerCase()
+        .trim();
+    }
+
+    const questionMap = Object.fromEntries(QUESTIONS.map(q => [q.id, q]));
+
+    function isGraded(qId) {
+      if (state.answers[qId] === undefined) return false;
+      if (state.quizMode === "instant") return true;
+      return state.examSubmitted;
+    }
+
+    function getFilteredQuestions() {
+      const searchNorm = normalizeArabic(state.search);
+      return state.order
+        .map(id => questionMap[id])
+        .filter(q => {
+          if (state.typeFilter !== "all" && q.type !== state.typeFilter) return false;
+          if (state.topicFilter !== "all" && q.topic !== state.topicFilter) return false;
+
+          const ans = state.answers[q.id];
+          const graded = isGraded(q.id);
+          if (state.statusFilter === "unanswered" && ans !== undefined) return false;
+          if (state.statusFilter === "correct" && (!graded || ans !== q.answer)) return false;
+          if (state.statusFilter === "wrong" && (!graded || ans === q.answer)) return false;
+          if (state.statusFilter === "bookmarked" && !state.bookmarks[q.id]) return false;
+
+          if (searchNorm) {
+            const haystack = normalizeArabic(
+              q.q + " " + (q.options ? q.options.join(" ") : "") + " " + q.explanation + " " + q.topic
+            );
+            if (!haystack.includes(searchNorm)) return false;
+          }
+          return true;
+        });
+    }
+
+    function updateStats() {
+      const total = QUESTIONS.length;
+      let answered = 0;
+      let correct = 0;
+      let wrong = 0;
+      let pending = 0;
+
+      for (const q of QUESTIONS) {
+        const ans = state.answers[q.id];
+        if (ans !== undefined) {
+          answered++;
+          if (isGraded(q.id)) {
+            if (ans === q.answer) correct++;
+            else wrong++;
+          } else {
+            pending++;
+          }
+        }
+      }
+
+      const gradedCount = correct + wrong;
+      const acc = gradedCount > 0 ? Math.round((correct / gradedCount) * 100) : 0;
+      const pctDone = Math.round((answered / total) * 100);
+
+      document.getElementById("statAnswered").textContent = `${answered} / ${total}`;
+      document.getElementById("statCorrect").textContent = correct;
+      document.getElementById("statWrong").textContent = wrong;
+      document.getElementById("statAccuracy").textContent = `${acc}%`;
+      document.getElementById("progressLabel").textContent = `الإنجاز: ${pctDone}%`;
+
+      document.getElementById("barCorrect").style.width = `${(correct / total) * 100}%`;
+      document.getElementById("barWrong").style.width = `${(wrong / total) * 100}%`;
+      document.getElementById("barPending").style.width = `${(pending / total) * 100}%`;
+
+      const bmCount = Object.values(state.bookmarks).filter(Boolean).length;
+      document.getElementById("bookmarkCount").textContent = bmCount;
+
+      const retryBtn = document.getElementById("retryWrongBtn");
+      retryBtn.style.display = wrong > 0 ? "inline-flex" : "none";
+
+      const examBanner = document.getElementById("examBanner");
+      const examBannerText = document.getElementById("examBannerText");
+      const submitExamBtn = document.getElementById("submitExamBtn");
+      if (state.quizMode === "exam") {
+        examBanner.style.display = "flex";
+        if (state.examSubmitted) {
+          examBannerText.textContent = `🎓 تم تصحيح الاختبار! نتيجتك: ${correct} صح و ${wrong} غلط من أصل ${answered} سؤال تم حله (الدقة ${acc}%).`;
+          submitExamBtn.textContent = "📝 متابعة الاختبار وإخفاء النتائج";
+        } else {
+          examBannerText.textContent = `📝 وضع الاختبار نشط: قمت بحل ${answered} سؤال حتى الآن. اضغط للتصحيح وعرض التوضيحات.`;
+          submitExamBtn.textContent = "✅ إنهاء وتصحيح الاختبار";
+        }
+      } else {
+        examBanner.style.display = "none";
+      }
+    }
+
+    function renderQuestionCard(q) {
+      const ans = state.answers[q.id];
+      const graded = isGraded(q.id);
+      const isCorrect = graded && ans === q.answer;
+      const isWrong = graded && ans !== q.answer;
+      const isBookmarked = !!state.bookmarks[q.id];
+
+      const card = document.createElement("article");
+      card.className = "q-card" + (isCorrect ? " is-correct" : isWrong ? " is-wrong" : "");
+      card.dataset.qid = q.id;
+
+      const typeLabel = q.type === "mcq" ? "اختيار من متعدد" : "صح وغلط";
+      const typeClass = q.type === "mcq" ? "type-mcq" : "type-tf";
+      const options = q.type === "mcq" ? q.options : TF_OPTIONS;
+
+      let optionsHtml = "";
+      options.forEach((optText, idx) => {
+        let cls = "opt-btn";
+        let statusIcon = "";
+
+        if (graded) {
+          if (idx === q.answer) {
+            cls += " correct";
+            statusIcon = "✔";
+          } else if (idx === ans) {
+            cls += " wrong";
+            statusIcon = "✘";
+          }
+        } else if (ans === idx) {
+          cls += " selected-exam";
+          statusIcon = "●";
+        }
+
+        const letterHtml = q.type === "mcq"
+          ? `<span class="opt-letter">${MCQ_LETTERS[idx]}</span>`
+          : "";
+
+        optionsHtml += `
+          <button class="${cls}" data-qid="${q.id}" data-opt="${idx}" ${graded ? "disabled" : ""}>
+            <span class="opt-left">
+              ${letterHtml}
+              <span>${optText}</span>
+            </span>
+            <span class="opt-status">${statusIcon}</span>
+          </button>
+        `;
+      });
+
+      let expHtml = "";
+      if (graded) {
+        const correctText = q.type === "mcq"
+          ? `${MCQ_LETTERS[q.answer]}) ${q.options[q.answer]}`
+          : TF_OPTIONS[q.answer];
+        expHtml = `
+          <div class="explanation ${isCorrect ? "ok" : "bad"}">
+            <div class="exp-title">
+              ${isCorrect ? "✔ إجابة صحيحة! أحسنت" : `✘ إجابة خاطئة — الإجابة الصحيحة هي: ${correctText}`}
+            </div>
+            <div><strong>التوضيح:</strong> ${q.explanation}</div>
+          </div>
+        `;
+      }
+
+      card.innerHTML = `
+        <div class="q-header">
+          <div style="flex:1;">
+            <div class="q-meta">
+              <span class="q-num ${q.type}">#${q.num}</span>
+              <span class="badge ${typeClass}">${typeLabel}</span>
+              <span class="badge">${q.topic}</span>
+            </div>
+            <div class="q-text">${q.q}</div>
+          </div>
+          <div class="q-actions-mini">
+            ${ans !== undefined ? `<button class="icon-btn reset-one-btn" data-qid="${q.id}" title="إعادة حل هذا السؤال">↺</button>` : ""}
+            <button class="icon-btn bookmark-btn ${isBookmarked ? "bookmarked" : ""}" data-qid="${q.id}" title="${isBookmarked ? "إزالة من المحفوظة" : "حفظ السؤال للمراجعة"}">
+              ${isBookmarked ? "★" : "☆"}
+            </button>
+          </div>
+        </div>
+        <div class="options-grid ${q.type === "tf" ? "tf-grid" : ""}">
+          ${optionsHtml}
+        </div>
+        ${expHtml}
+      `;
+
+      return card;
+    }
+
+    function render() {
+      updateStats();
+      const filtered = getFilteredQuestions();
+      const container = document.getElementById("questionsContainer");
+      const navBar = document.getElementById("navBar");
+      const keyboardHint = document.getElementById("keyboardHint");
+      container.innerHTML = "";
+
+      if (filtered.length === 0) {
+        navBar.style.display = "none";
+        keyboardHint.style.display = "none";
+        container.innerHTML = `
+          <div class="empty-state">
+            <h3>لا توجد أسئلة مطابقة للفلتر الحالي</h3>
+            <p>جرّب تغيير البحث أو اختيار «الكل» من الفلاتر أعلاه.</p>
+          </div>
+        `;
+        return;
+      }
+
+      if (state.viewMode === "single") {
+        if (state.singleIndex >= filtered.length) state.singleIndex = filtered.length - 1;
+        if (state.singleIndex < 0) state.singleIndex = 0;
+
+        const q = filtered[state.singleIndex];
+        container.appendChild(renderQuestionCard(q));
+
+        navBar.style.display = "flex";
+        keyboardHint.style.display = "block";
+        navBar.innerHTML = `
+          <button class="btn btn-outline" id="prevSingleBtn" ${state.singleIndex === 0 ? "disabled" : ""}>→ السؤال السابق</button>
+          <span style="font-weight:800; color:var(--text-muted);">السؤال ${state.singleIndex + 1} من ${filtered.length}</span>
+          <button class="btn btn-primary" id="nextSingleBtn" ${state.singleIndex >= filtered.length - 1 ? "disabled" : ""}>السؤال التالي ←</button>
+        `;
+
+        document.getElementById("prevSingleBtn").onclick = () => {
+          if (state.singleIndex > 0) { state.singleIndex--; render(); }
+        };
+        document.getElementById("nextSingleBtn").onclick = () => {
+          if (state.singleIndex < filtered.length - 1) { state.singleIndex++; render(); }
+        };
+      } else {
+        keyboardHint.style.display = "none";
+        const perPage = state.perPage;
+        const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
+        if (state.page > totalPages) state.page = totalPages;
+        if (state.page < 1) state.page = 1;
+
+        const start = (state.page - 1) * perPage;
+        const slice = filtered.slice(start, start + perPage);
+
+        const frag = document.createDocumentFragment();
+        slice.forEach(q => frag.appendChild(renderQuestionCard(q)));
+        container.appendChild(frag);
+
+        if (totalPages > 1) {
+          navBar.style.display = "flex";
+          let pagesHtml = `
+            <button class="page-btn" id="prevPageBtn" ${state.page === 1 ? "disabled" : ""}>السابق</button>
+          `;
+          for (let p = 1; p <= totalPages; p++) {
+            if (p === 1 || p === totalPages || Math.abs(p - state.page) <= 2) {
+              pagesHtml += `<button class="page-btn ${p === state.page ? "active" : ""}" data-page="${p}">${p}</button>`;
+            } else if (Math.abs(p - state.page) === 3) {
+              pagesHtml += `<span style="padding:0 4px; color:var(--text-muted);">...</span>`;
+            }
+          }
+          pagesHtml += `
+            <button class="page-btn" id="nextPageBtn" ${state.page === totalPages ? "disabled" : ""}>التالي</button>
+          `;
+
+          navBar.innerHTML = `
+            <span style="font-size:0.88rem; font-weight:700; color:var(--text-muted);">
+              عرض ${start + 1} – ${Math.min(start + perPage, filtered.length)} من ${filtered.length} سؤال
+            </span>
+            <div class="nav-pages">${pagesHtml}</div>
+          `;
+
+          document.getElementById("prevPageBtn").onclick = () => {
+            if (state.page > 1) { state.page--; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+          };
+          document.getElementById("nextPageBtn").onclick = () => {
+            if (state.page < totalPages) { state.page++; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+          };
+          navBar.querySelectorAll("[data-page]").forEach(btn => {
+            btn.onclick = () => {
+              state.page = Number(btn.dataset.page);
+              render();
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            };
+          });
+        } else {
+          navBar.style.display = "none";
+        }
+      }
+    }
+
+    function applyTheme() {
+      document.body.classList.toggle("dark", state.dark);
+      document.getElementById("themeToggle").textContent = state.dark ? "☀️ الوضع النهاري" : "🌙 الوضع الليلي";
+    }
+
+    document.getElementById("questionsContainer").addEventListener("click", (e) => {
+      const optBtn = e.target.closest(".opt-btn");
+      if (optBtn && !optBtn.disabled) {
+        const qid = optBtn.dataset.qid;
+        const optIdx = Number(optBtn.dataset.opt);
+        state.answers[qid] = optIdx;
+        saveState();
+        render();
+        return;
+      }
+
+      const bmBtn = e.target.closest(".bookmark-btn");
+      if (bmBtn) {
+        const qid = bmBtn.dataset.qid;
+        state.bookmarks[qid] = !state.bookmarks[qid];
+        if (!state.bookmarks[qid]) delete state.bookmarks[qid];
+        saveState();
+        render();
+        return;
+      }
+
+      const resetOne = e.target.closest(".reset-one-btn");
+      if (resetOne) {
+        const qid = resetOne.dataset.qid;
+        delete state.answers[qid];
+        saveState();
+        render();
+      }
+    });
+
+    document.getElementById("typeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#typeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.typeFilter = btn.dataset.type;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("quizModeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#quizModeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.quizMode = btn.dataset.mode;
+      if (state.quizMode === "exam") {
+        state.examSubmitted = false;
+      }
+      render();
+    });
+
+    document.getElementById("viewModeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#viewModeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.viewMode = btn.dataset.view;
+      document.getElementById("perPageSelect").style.display = state.viewMode === "list" ? "block" : "none";
+      render();
+    });
+
+    document.getElementById("statusPills").addEventListener("click", (e) => {
+      const pill = e.target.closest(".pill");
+      if (!pill) return;
+      document.querySelectorAll("#statusPills .pill").forEach(p => p.classList.remove("active"));
+      pill.classList.add("active");
+      state.statusFilter = pill.dataset.status;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("topicFilter").addEventListener("change", (e) => {
+      state.topicFilter = e.target.value;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("perPageSelect").addEventListener("change", (e) => {
+      state.perPage = Number(e.target.value);
+      state.page = 1;
+      render();
+    });
+
+    document.getElementById("submitExamBtn").addEventListener("click", () => {
+      state.examSubmitted = !state.examSubmitted;
+      render();
+    });
+
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      state.dark = !state.dark;
+      applyTheme();
+      saveState();
+    });
+
+    document.getElementById("shuffleBtn").addEventListener("click", () => {
+      for (let i = state.order.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [state.order[i], state.order[j]] = [state.order[j], state.order[i]];
+      }
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("retryWrongBtn").addEventListener("click", () => {
+      const wrongIds = QUESTIONS
+        .filter(q => isGraded(q.id) && state.answers[q.id] !== q.answer)
+        .map(q => q.id);
+      if (wrongIds.length === 0) return;
+
+      wrongIds.forEach(id => delete state.answers[id]);
+      saveState();
+
+      state.statusFilter = "unanswered";
+      document.querySelectorAll("#statusPills .pill").forEach(p => {
+        p.classList.toggle("active", p.dataset.status === "unanswered");
+      });
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      if (!confirm("هل تريد مسح جميع إجاباتك والبدء من جديد؟")) return;
+      state.answers = {};
+      state.examSubmitted = false;
+      state.order = QUESTIONS.map(q => q.id);
+      state.page = 1;
+      state.singleIndex = 0;
+      saveState();
+      render();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (state.viewMode !== "single") return;
+      if (document.activeElement && ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+
+      const filtered = getFilteredQuestions();
+      if (!filtered.length) return;
+      const q = filtered[state.singleIndex];
+
+      if (e.key === "ArrowLeft") {
+        if (state.singleIndex < filtered.length - 1) { state.singleIndex++; render(); }
+      } else if (e.key === "ArrowRight") {
+        if (state.singleIndex > 0) { state.singleIndex--; render(); }
+      } else if (!isGraded(q.id)) {
+        const maxOpts = q.type === "mcq" ? 4 : 2;
+        const num = Number(e.key);
+        if (num >= 1 && num <= maxOpts) {
+          state.answers[q.id] = num - 1;
+          saveState();
+          render();
+        }
+      }
+    });
+
+    loadState();
+    applyTheme();
+    render();
+  </script>
+</body>
+</html>

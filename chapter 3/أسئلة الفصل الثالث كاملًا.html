@@ -1,0 +1,2676 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بنك أسئلة الفصل الثالث: فن التفكير الإبداعي — ٢٠٠ سؤال تفاعلي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f5fb;
+      --surface: #ffffff;
+      --surface-soft: #f9f8fd;
+      --text: #1c1e33;
+      --text-muted: #5c627a;
+      --border: #e3e2f1;
+      --primary: #5b21b6;
+      --primary-hover: #4c1d95;
+      --primary-soft: #ede9fe;
+      --teal: #0f766e;
+      --teal-soft: #e6f6f4;
+      --amber: #d97706;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --success-border: #22c55e;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --danger-border: #ef4444;
+      --warning: #b45309;
+      --warning-bg: #fef3c7;
+      --shadow: 0 4px 20px rgba(28, 30, 51, 0.06);
+      --radius: 16px;
+    }
+
+    body.dark {
+      --bg: #0e101f;
+      --surface: #171a2e;
+      --surface-soft: #20243d;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #2d3354;
+      --primary: #936eff;
+      --primary-hover: #a78bfa;
+      --primary-soft: rgba(147, 110, 255, 0.17);
+      --teal: #2dd4bf;
+      --teal-soft: rgba(45, 212, 191, 0.14);
+      --success: #4ade80;
+      --success-bg: rgba(34, 197, 94, 0.16);
+      --success-border: #22c55e;
+      --danger: #f87171;
+      --danger-bg: rgba(239, 68, 68, 0.16);
+      --danger-border: #ef4444;
+      --warning: #fbbf24;
+      --warning-bg: rgba(251, 191, 36, 0.14);
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+      transition: background 0.25s ease, color 0.25s ease;
+      padding-bottom: 60px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1e1b4b 0%, #5b21b6 55%, #d97706 100%);
+      color: #fff;
+      padding: 28px 20px 34px;
+      box-shadow: 0 8px 30px rgba(91, 33, 182, 0.24);
+    }
+
+    .hero-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hero-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .hero p {
+      opacity: 0.93;
+      font-size: 0.95rem;
+      margin-top: 2px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.88rem;
+      border: 1px solid transparent;
+      border-radius: 11px;
+      padding: 8px 14px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-danger-soft {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border-color: transparent;
+    }
+    .btn-danger-soft:hover {
+      border-color: var(--danger-border);
+    }
+
+    .btn-success {
+      background: var(--teal);
+      color: #fff;
+    }
+    .btn-success:hover {
+      filter: brightness(0.92);
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: -18px auto 0;
+      padding: 0 16px;
+    }
+
+    .stats-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      position: sticky;
+      top: 10px;
+      z-index: 30;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .stat-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 12px;
+      text-align: center;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .stat-value {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-top: 1px;
+    }
+
+    .stat-value.ok { color: var(--success); }
+    .stat-value.bad { color: var(--danger); }
+    .stat-value.accent { color: var(--primary); }
+
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .progress-track {
+      flex: 1;
+      height: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      display: flex;
+    }
+
+    .progress-correct {
+      background: #22c55e;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-wrong {
+      background: #ef4444;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-pending {
+      background: var(--primary);
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-text {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .controls-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .tabs-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tab-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: var(--surface-soft);
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .tab-btn {
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 7px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(91, 33, 182, 0.25);
+    }
+
+    .mode-switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .filters-row {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr auto;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .input, .select {
+      font-family: inherit;
+      font-size: 0.9rem;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 9px 13px;
+      outline: none;
+      width: 100%;
+      transition: border-color 0.2s ease;
+    }
+
+    .input:focus, .select:focus {
+      border-color: var(--primary);
+    }
+
+    .status-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .pills-left, .pills-right {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .pill {
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .pill.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .exam-banner {
+      background: var(--warning-bg);
+      color: var(--warning);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .questions-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .q-card.is-correct {
+      border-right: 5px solid var(--success-border);
+    }
+
+    .q-card.is-wrong {
+      border-right: 5px solid var(--danger-border);
+    }
+
+    .q-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .q-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 28px;
+      padding: 0 9px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .q-num.mcq { background: var(--primary); }
+    .q-num.tf { background: var(--teal); }
+
+    .badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .badge.type-mcq {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: transparent;
+    }
+
+    .badge.type-tf {
+      background: var(--teal-soft);
+      color: var(--teal);
+      border-color: transparent;
+    }
+
+    .q-text {
+      font-size: 1.07rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .q-actions-mini {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      transition: all 0.18s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .icon-btn.bookmarked {
+      background: var(--warning-bg);
+      color: #d97706;
+      border-color: #f59e0b;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .options-grid.tf-grid {
+      grid-template-columns: repeat(2, minmax(120px, 220px));
+    }
+
+    .opt-btn {
+      font-family: inherit;
+      text-align: right;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: all 0.18s ease;
+      line-height: 1.55;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      transform: translateY(-1px);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .opt-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .opt-btn.selected-exam {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .opt-btn.correct {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .opt-btn.correct .opt-letter {
+      background: var(--success-border);
+      color: #fff;
+      border-color: var(--success-border);
+    }
+
+    .opt-btn.wrong {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+      color: var(--danger);
+      font-weight: 700;
+    }
+
+    .opt-btn.wrong .opt-letter {
+      background: var(--danger-border);
+      color: #fff;
+      border-color: var(--danger-border);
+    }
+
+    .opt-status {
+      font-size: 1.05rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .explanation {
+      margin-top: 14px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      line-height: 1.75;
+      animation: fadeIn 0.22s ease;
+    }
+
+    .explanation.ok {
+      background: var(--success-bg);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: var(--text);
+    }
+
+    .explanation.bad {
+      background: var(--danger-bg);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: var(--text);
+    }
+
+    .exp-title {
+      font-weight: 800;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .explanation.ok .exp-title { color: var(--success); }
+    .explanation.bad .exp-title { color: var(--danger); }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .nav-bar {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .nav-pages {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .page-btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.85rem;
+      min-width: 36px;
+      height: 36px;
+      padding: 0 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .page-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .page-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 46px 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .empty-state h3 {
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .keyboard-hint {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .filters-row {
+        grid-template-columns: 1fr;
+      }
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+      .options-grid.tf-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .stats-card {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-title-wrap">
+        <div class="hero-icon">✨</div>
+        <div>
+          <h1>بنك أسئلة الفصل الثالث: فن التفكير الإبداعي</h1>
+          <p>٢٠٠ سؤال تفاعلي (١٠٠ اختيار من متعدد + ١٠٠ صح وغلط) مع التصحيح الفوري وتصويب الخطأ والتوضيح</p>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-glass" id="themeToggle" title="تبديل الوضع الليلي والنهاري">🌙 الوضع الليلي</button>
+        <button class="btn btn-glass" id="shuffleBtn" title="خلط ترتيب الأسئلة">🔀 ترتيب عشوائي</button>
+        <button class="btn btn-glass" id="resetBtn" title="مسح جميع الإجابات والبدء من جديد">🔄 بدء من جديد</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Live Stats Dashboard -->
+    <section class="stats-card">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">تم الحل</div>
+          <div class="stat-value accent" id="statAnswered">0 / 200</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات صحيحة ✔</div>
+          <div class="stat-value ok" id="statCorrect">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات خاطئة ✘</div>
+          <div class="stat-value bad" id="statWrong">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">نسبة الدقة</div>
+          <div class="stat-value" id="statAccuracy">0%</div>
+        </div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-track">
+          <div class="progress-correct" id="barCorrect" style="width:0%"></div>
+          <div class="progress-wrong" id="barWrong" style="width:0%"></div>
+          <div class="progress-pending" id="barPending" style="width:0%"></div>
+        </div>
+        <div class="progress-text" id="progressLabel">الإنجاز: 0%</div>
+      </div>
+    </section>
+
+    <!-- Controls Panel -->
+    <section class="controls-card">
+      <div class="tabs-row">
+        <div class="tab-group" id="typeTabs">
+          <button class="tab-btn active" data-type="all">الكل (200)</button>
+          <button class="tab-btn" data-type="mcq">اختيار من متعدد (100)</button>
+          <button class="tab-btn" data-type="tf">صح وغلط (100)</button>
+        </div>
+
+        <div class="mode-switch">
+          <div class="tab-group" id="quizModeTabs">
+            <button class="tab-btn active" data-mode="instant">⚡ تصحيح فوري</button>
+            <button class="tab-btn" data-mode="exam">📝 وضع الاختبار</button>
+          </div>
+          <div class="tab-group" id="viewModeTabs">
+            <button class="tab-btn active" data-view="list">📋 قائمة</button>
+            <button class="tab-btn" data-view="single">🎯 سؤال بسؤال</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filters-row">
+        <input type="text" id="searchInput" class="input" placeholder="🔍 ابحث في الأسئلة أو التوضيحات (مثال: TRIZ، ألتشلر، تورانس، ليفين، الإشراق)..." />
+        <select id="topicFilter" class="select">
+          <option value="all">📚 كل موضوعات الفصل الثالث</option>
+          <option value="التفكير الابتكاري">١. ماهية التفكير الابتكاري</option>
+          <option value="المهارات المعلوماتية">٢. المهارات المعلوماتية</option>
+          <option value="استراتيجيات TRIZ">٣. استراتيجيات TRIZ (٤٠ مبدأ)</option>
+          <option value="إدارة التغيير">٤. إدارة التغيير والتحول</option>
+          <option value="ذكاء الإقناع">٥. ذكاء الإقناع</option>
+        </select>
+        <select id="perPageSelect" class="select" style="width:auto; min-width: 140px;">
+          <option value="10">10 أسئلة / صفحة</option>
+          <option value="20" selected>20 سؤالاً / صفحة</option>
+          <option value="50">50 سؤالاً / صفحة</option>
+          <option value="200">عرض الكل</option>
+        </select>
+      </div>
+
+      <div class="status-pills">
+        <div class="pills-left" id="statusPills">
+          <button class="pill active" data-status="all">الكل</button>
+          <button class="pill" data-status="unanswered">لم يُحل بعد</button>
+          <button class="pill" data-status="correct">الصحيحة ✔</button>
+          <button class="pill" data-status="wrong">الخاطئة ✘</button>
+          <button class="pill" data-status="bookmarked">المحفوظة ⭐ (<span id="bookmarkCount">0</span>)</button>
+        </div>
+        <div class="pills-right">
+          <button class="btn btn-danger-soft" id="retryWrongBtn" style="display:none;">🔁 إعادة حل الأخطاء فقط</button>
+        </div>
+      </div>
+
+      <div class="exam-banner" id="examBanner" style="display:none;">
+        <span id="examBannerText">📝 أنت الآن في وضع الاختبار: اختر إجاباتك أولاً دون ظهور النتيجة، ثم اضغط على زر التصحيح.</span>
+        <button class="btn btn-success" id="submitExamBtn">✅ إنهاء وتصحيح الاختبار</button>
+      </div>
+    </section>
+
+    <!-- Questions Area -->
+    <section id="questionsContainer" class="questions-list"></section>
+
+    <!-- Pagination / Single Navigation -->
+    <section id="navBar" class="nav-bar" style="display:none;"></section>
+    <div id="keyboardHint" class="keyboard-hint" style="display:none;">
+      اختصارات لوحة المفاتيح في وضع السؤال الواحد: الأسهم يمين/يسار للتنقل بين الأسئلة، والأرقام 1-4 لاختيار الإجابة.
+    </div>
+  </main>
+
+  <script>
+    const QUESTIONS = [
+      // ==================== ١٠٠ سؤال اختيار من متعدد ====================
+      {
+        id: "mcq-1", num: 1, type: "mcq", topic: "التفكير الابتكاري",
+        q: "الابتكار في اللغة مأخوذ من الفعل:",
+        options: ["بَرَكَ", "بَكَرَ", "رَكَبَ", "كَبَرَ"],
+        answer: 1,
+        explanation: "الابتكار في اللغة مأخوذ من الفعل «بَكَرَ»، والاسم «بِكر»، والجمع «أبكار»."
+      },
+      {
+        id: "mcq-2", num: 2, type: "mcq", topic: "التفكير الابتكاري",
+        q: "العقل المبتكر القادر على الوصول لحلول جديدة وأصيلة هو تعريف:",
+        options: ["سقراط", "سبيرمان", "مكيافيلي", "أفلاطون"],
+        answer: 1,
+        explanation: "عرّف سبيرمان (1931) العقل المبتكر بأنه العقل الذي يصل لحلول جديدة وأصيلة لمشكلات لم يسبقه غيره إليها."
+      },
+      {
+        id: "mcq-3", num: 3, type: "mcq", topic: "التفكير الابتكاري",
+        q: "من عرّف الابتكار بأنه «عملية تحسس للمشكلات»؟",
+        options: ["جيلفورد", "جوردن", "سيمبسون", "تورانس"],
+        answer: 3,
+        explanation: "عرّف تورانس (Torrance) الابتكار بأنه عملية تحسس للمشكلات والوعي بها وبمواطن الضعف والفجوات والتنافر والنقص، ثم صياغة الفرضيات وفحصها وتوصيل النتائج."
+      },
+      {
+        id: "mcq-4", num: 4, type: "mcq", topic: "التفكير الابتكاري",
+        q: "أول مراحل التفكير الابتكاري هي:",
+        options: ["التحضير والإعداد", "التحقيق", "الإشراق", "الحضانة"],
+        answer: 0,
+        explanation: "ترتيب مراحل التفكير الابتكاري الأربع هو: التحضير والإعداد ← الحضانة ← الإشراق ← التحقيق."
+      },
+      {
+        id: "mcq-5", num: 5, type: "mcq", topic: "التفكير الابتكاري",
+        q: "المرحلة التي تمثل ذروة العملية الابتكارية هي:",
+        options: ["التحضير", "الحضانة", "الإشراق", "التحقيق"],
+        answer: 2,
+        explanation: "مرحلة الإشراق (Illumination) هي ذروة العملية الابتكارية؛ حيث تظهر الفكرة الصحيحة فجأة وبشكل عفوي ويتضح ما كان مبهماً."
+      },
+      {
+        id: "mcq-6", num: 6, type: "mcq", topic: "التفكير الابتكاري",
+        q: "فسّر جيلفورد مرحلة:",
+        options: ["الإشراق", "الحضانة", "التحضير", "التحقيق"],
+        answer: 1,
+        explanation: "فسّر جيلفورد مرحلة الحضانة (Incubation) بأنها: «حالة من القلق والخوف اللاشعوري والتردد بالقيام بالعمل والبحث عن الحلول»."
+      },
+      {
+        id: "mcq-7", num: 7, type: "mcq", topic: "التفكير الابتكاري",
+        q: "فسّر جوردن بأنها «مرحلة الإعداد المعرفي والتفاعل معه» مرحلة:",
+        options: ["الحضانة", "التحضير", "الإشراق", "التحقيق"],
+        answer: 1,
+        explanation: "مرحلة التحضير والإعداد هي بذرة الابتكار بجمع المعلومات بشكل منظم، وقد وصفها جوردن بأنها «الإعداد المعرفي والتفاعل معه»."
+      },
+      {
+        id: "mcq-8", num: 8, type: "mcq", topic: "التفكير الابتكاري",
+        q: "المرحلتان الإراديتان في الابتكار هما:",
+        options: ["الإشراق والتحقيق", "التحضير والتحقيق", "التحضير والحضانة", "الحضانة والإشراق"],
+        answer: 1,
+        explanation: "المرحلتان الأولى (التحضير) والرابعة (التحقيق) إراديتان تتمّان بوعي وإرادة الفرد، بينما الثانية (الحضانة) والثالثة (الإشراق) لاشعوريتان."
+      },
+      {
+        id: "mcq-9", num: 9, type: "mcq", topic: "التفكير الابتكاري",
+        q: "التحقق من صحة الأفكار وتطابقها مع الواقع يتم في مرحلة:",
+        options: ["الإشراق", "التحضير", "التحقيق", "الحضانة"],
+        answer: 2,
+        explanation: "مرحلة التحقيق (Verification) هي المرحلة الرابعة والإرادية التي يتم فيها فحص صحة الأفكار وتطابقها مع الواقع وحيازتها على الرضا الاجتماعي."
+      },
+      {
+        id: "mcq-10", num: 10, type: "mcq", topic: "التفكير الابتكاري",
+        q: "القدرة على إنتاج أكبر عدد من الأفكار في وقت محدد هي:",
+        options: ["المرونة", "الطلاقة", "الأصالة", "إدراك التفاصيل"],
+        answer: 1,
+        explanation: "الطلاقة (Fluency) هي إنتاج أكبر عدد من الأفكار الإبداعية حول موضوع في وحدة زمنية ثابتة مقارنة بالأقران."
+      },
+      {
+        id: "mcq-11", num: 11, type: "mcq", topic: "التفكير الابتكاري",
+        q: "القدرة على تغيير طريقة التفكير بتغير الموقف هي:",
+        options: ["المحافظة على الاتجاه", "الطلاقة", "المرونة", "الأصالة"],
+        answer: 2,
+        explanation: "المرونة (Flexibility) تعني تغيير طريقة ومسار التفكير بتغير الموقف (إيجابي، سلبي، عاطفي...) مع توليد أفكار متنوعة."
+      },
+      {
+        id: "mcq-12", num: 12, type: "mcq", topic: "التفكير الابتكاري",
+        q: "الإنتاج غير المألوف الذي لم يسبق إليه أحد هو:",
+        options: ["الأصالة", "الحساسية للمشكلات", "المرونة", "الطلاقة"],
+        answer: 0,
+        explanation: "الأصالة (Originality) هي إنتاج فكرة غير مألوفة لم يسبق إليها أحد، ولا تخضع للأفكار الشائعة والحلول التقليدية."
+      },
+      {
+        id: "mcq-13", num: 13, type: "mcq", topic: "التفكير الابتكاري",
+        q: "إدراك مواطن الضعف أو النقص في العمل يسمى:",
+        options: ["الأصالة", "الحساسية للمشكلات", "الطلاقة", "إدراك التفاصيل"],
+        answer: 1,
+        explanation: "الحساسية للمشكلات هي القدرة على إدراك مواطن الضعف والنقص ورؤية مشكلات كثيرة في الموقف الواحد بنظرة غير مألوفة."
+      },
+      {
+        id: "mcq-14", num: 14, type: "mcq", topic: "التفكير الابتكاري",
+        q: "استمرار الفرد في التفكير في المشكلة لفترة طويلة هو:",
+        options: ["الطلاقة", "المحافظة على الاتجاه", "الأصالة", "إدراك التفاصيل"],
+        answer: 1,
+        explanation: "المحافظة على الاتجاه تعني استمرار التفكير في المشكلة فترة طويلة ومواصلة الجهد حتى الوصول إلى حلول جديدة."
+      },
+      {
+        id: "mcq-15", num: 15, type: "mcq", topic: "التفكير الابتكاري",
+        q: "إعطاء تفاصيل دقيقة عن الفكرة التي في الذهن هو:",
+        options: ["إدراك التفاصيل", "الطلاقة", "المرونة", "الأصالة"],
+        answer: 0,
+        explanation: "إدراك التفاصيل (Elaboration) هو إعطاء تفاصيل دقيقة وموسعة عن الفكرة والصورة التي في المخيلة."
+      },
+      {
+        id: "mcq-16", num: 16, type: "mcq", topic: "التفكير الابتكاري",
+        q: "من قال «التخيل أهم من المعرفة»؟",
+        options: ["أفلاطون", "أينشتين", "سقراط", "إديسون"],
+        answer: 1,
+        explanation: "ألبرت أينشتين هو صاحب المقولة الشهيرة «التخيل أهم من المعرفة» التي وردت في غلاف الفصل ومؤهلات الفرد المبتكر."
+      },
+      {
+        id: "mcq-17", num: 17, type: "mcq", topic: "التفكير الابتكاري",
+        q: "قال إديسون إن الاختراع:",
+        options: ["99% إلهام و1% مثابرة", "10% إلهام و90% حظ", "1% إلهام و99% مثابرة", "50% إلهام و50% مثابرة"],
+        answer: 2,
+        explanation: "أكد توماس إديسون أهمية المثابرة بقوله إن الاختراع هو «1% إلهام و99% مثابرة»."
+      },
+      {
+        id: "mcq-18", num: 18, type: "mcq", topic: "التفكير الابتكاري",
+        q: "أي مما يلي من المعوقات الداخلية للابتكار؟",
+        options: ["ضعف الثقة بالنفس", "انخفاض دخل الأسرة", "أساليب التدريس التلقينية", "التسلط في المجتمع"],
+        answer: 0,
+        explanation: "ضعف الثقة بالنفس من المعوقات الداخلية، بينما انخفاض دخل الأسرة وأساليب التلقين والتسلط في المجتمع من المعوقات الخارجية."
+      },
+      {
+        id: "mcq-19", num: 19, type: "mcq", topic: "التفكير الابتكاري",
+        q: "أي مما يلي من المعوقات الخارجية للابتكار؟",
+        options: ["أساليب التدريس التلقينية", "الخوف المبالغ من الفشل", "العجز عن تحمل الغموض", "مقاومة استخدام الخيال"],
+        answer: 0,
+        explanation: "أساليب التدريس التلقينية من المعوقات الخارجية (التعليمية)، أما الخوف من الفشل والعجز عن تحمل الغموض ومقاومة الخيال فمعوقات داخلية."
+      },
+      {
+        id: "mcq-20", num: 20, type: "mcq", topic: "التفكير الابتكاري",
+        q: "من أساليب تنمية الابتكار:",
+        options: ["الالتزام التام بالروتين", "المبالغة في المنطقية", "رفض الفكرة الجديدة فوراً", "طرح سؤال «ماذا لو؟»"],
+        answer: 3,
+        explanation: "من أساليب تنمية الابتكار (اسأل وتخيّل): الانتباه للمشكلات وطرح سؤال «ماذا لو؟» وكثرة التساؤل والثقة بالأفكار الجديدة."
+      },
+      {
+        id: "mcq-21", num: 21, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "وُصف بأنه «قابلة العقول» أي مولد المعلومات:",
+        options: ["أفلاطون", "ألتشلر", "تورانس", "سقراط"],
+        answer: 3,
+        explanation: "وُصف الفيلسوف سقراط بـ«قابلة العقول» أي مولّد للمعلومات، وكان يدحض أفكار السفسطائيين بالحجة والبرهان بالحوار."
+      },
+      {
+        id: "mcq-22", num: 22, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "ذكر جميع استخدامات الألمنيوم مثال على طلاقة:",
+        options: ["الكلمات", "التعبير الحركي", "المعاني", "الأشكال"],
+        answer: 2,
+        explanation: "تنقسم الطلاقة إلى لفظية (كلمات)، ومعاني/فكرية (مثل كل استخدامات الألمنيوم ومضار الحرب)، وأشكال (رسم أشكال)."
+      },
+      {
+        id: "mcq-23", num: 23, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "رسم أكبر عدد من الأشياء بالدوائر والنقاط مثال على طلاقة:",
+        options: ["الكلمات", "الأفكار المجردة", "المعاني", "الأشكال"],
+        answer: 3,
+        explanation: "رسم أكبر عدد من الأشكال باستخدام المثلثات والمربعات أو الدوائر والنقاط والحروف يمثل «طلاقة الأشكال»."
+      },
+      {
+        id: "mcq-24", num: 24, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "المرونة هي عكس:",
+        options: ["الأصالة", "الانفتاح الفكري", "الجمود الذهني", "الطلاقة"],
+        answer: 2,
+        explanation: "المرونة (Flexibility) هي عكس الجمود الذهني، وتتطلب الانفتاح الفكري والأخذ والعطاء في الحوار وعدم التعصب."
+      },
+      {
+        id: "mcq-25", num: 25, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "تغيير الكائن الحي لونه ليتكيف مع محيطه مثال على المرونة:",
+        options: ["في إعادة التفسير", "التلقائية", "التكيفية", "اللفظية"],
+        answer: 2,
+        explanation: "المرونة التكيفية هي التكيف مع تغير الظروف، مثل الكائنات الحية التي تغير أشكالها وألوانها درءاً للخطر."
+      },
+      {
+        id: "mcq-26", num: 26, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "طرح الفكرة بعدة صور ليفهمها السامع هو مرونة:",
+        options: ["إعادة تفسير المعلومات", "التحرر من الجمود", "التلقائية", "التكيف"],
+        answer: 0,
+        explanation: "مرونة إعادة تفسير المعلومات تعني طرح الفكرة الواحدة بعدة صور ومعانٍ وأمثلة مختلفة ليفهمها السامع."
+      },
+      {
+        id: "mcq-27", num: 27, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "الفرضية هي:",
+        options: ["قانون عام", "حقيقة علمية ثابتة", "قول غير مثبت صحته", "نتيجة نهائية"],
+        answer: 2,
+        explanation: "الفرضية (Hypothesis) هي قول غير مثبت صحته يخضعه الباحثون للبحث والتجريب لإزالة الغموض."
+      },
+      {
+        id: "mcq-28", num: 28, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "من شروط الفرضية الجيدة:",
+        options: ["الموضوعية والبعد عن الذاتية", "الاعتماد على الرأي الشخصي", "ألا ترتبط بمشكلة", "أن تكون فرضية واحدة فقط"],
+        answer: 0,
+        explanation: "شروط الفرضية الجيدة: أن تساهم في حل مشكلة، وكلما زاد عدد الفرضيات كان أفضل، وأن تكون موضوعية بعيدة عن الذاتية."
+      },
+      {
+        id: "mcq-29", num: 29, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "قراءة ما بين السطور للاستدلال على ما هو أبعد من المعطيات من مهارة:",
+        options: ["التنبؤ", "التلخيص", "التصنيف", "الترتيب"],
+        answer: 0,
+        explanation: "مهارة التنبؤ في ضوء المعطيات (Predicting) هي توليد معلومات من معطيات الموقف وقراءة ما بين السطور للاستدلال على ما هو أبعد."
+      },
+      {
+        id: "mcq-30", num: 30, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "ليس من أبعاد مهارة التنبؤ المذكورة:",
+        options: ["الزمان", "العينة", "اللون", "الموضوع"],
+        answer: 2,
+        explanation: "أبعاد مهارة التنبؤ الثلاثة هي: الزمان، والموضوع، والعينة المدروسة؛ ولا يوجد بُعد باسم «اللون»."
+      },
+      {
+        id: "mcq-31", num: 31, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "استخدام الحواس للحصول على معلومات عن ظاهرة هو:",
+        options: ["المقارنة", "الملاحظة", "التصنيف", "التطبيق"],
+        answer: 1,
+        explanation: "الملاحظة (Observation) هي استخدام حاسة أو أكثر من الحواس الخمس للحصول على معلومات عن شيء أو ظاهرة (سترانج وموريس 1966)."
+      },
+      {
+        id: "mcq-32", num: 32, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "نسبة الاتفاق بين الملاحظين في الدراسات التجريبية تصل إلى:",
+        options: ["30%", "80%", "100% دائماً", "50%"],
+        answer: 1,
+        explanation: "في الدراسات التجريبية يشترك ملاحظون وتصل نسبة الاتفاق بينهم إلى 80%."
+      },
+      {
+        id: "mcq-33", num: 33, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "رؤية العصا مكسورة في الماء مثال على:",
+        options: ["قوة الذاكرة", "التنبؤ الزماني", "خداع الحواس", "دقة التصنيف"],
+        answer: 2,
+        explanation: "تحتاج الملاحظة إلى معرفة علمية لتجنب خداع الحواس، ومن أشهر أمثلته رؤية السراب كأنه ماء ورؤية العصا مكسورة في الماء."
+      },
+      {
+        id: "mcq-34", num: 34, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "تحدث عن «عالم المُثُل» في سياق المقارنة:",
+        options: ["سقراط", "أينشتين", "مكيافيلي", "أفلاطون"],
+        answer: 3,
+        explanation: "تحدث أفلاطون عن «عالم المُثُل» ومنه عالم المساواة كمعيار للتفريق بين الطويل والقصير في سياق المقارنة."
+      },
+      {
+        id: "mcq-35", num: 35, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "المقارنة بين الخلية الحيوانية والنباتية من حيث جوانب محددة هي مقارنة:",
+        options: ["مغلقة", "سردية", "مفتوحة", "عشوائية"],
+        answer: 0,
+        explanation: "المقارنة المغلقة تحدد جوانب المقارنة مسبقاً (مثل النواة والجدار والتغذية)، أما المفتوحة فتترك للطالب حرية ذكر كل أوجه الشبه والاختلاف."
+      },
+      {
+        id: "mcq-36", num: 36, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "وضع الأشياء في مجموعات حسب خصائصها المشتركة هو:",
+        options: ["الترتيب", "التنبؤ", "التصنيف", "التفسير"],
+        answer: 2,
+        explanation: "التصنيف (Classification) هو وضع الأشياء في مجموعات حسب خصائص مشتركة، لبناء الإطار المرجعي المعرفي."
+      },
+      {
+        id: "mcq-37", num: 37, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "المفردات التي لا تُصنف قد توضع تحت عنوان:",
+        options: ["رئيسيات", "فرضيات", "متفرقات", "مستبعدات"],
+        answer: 2,
+        explanation: "في عملية التصنيف، ما لا يندرج تحت الفئات المحددة يُفرد وحده أو يُوضع تحت عنوان «متفرقات»."
+      },
+      {
+        id: "mcq-38", num: 38, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "ليس من شروط عملية التصنيف:",
+        options: ["استنفاد الفروق المميزة", "وضوح معاني الفئات", "الشمولية", "السرعة الخاطفة"],
+        answer: 3,
+        explanation: "شروط التصنيف الأربعة هي: الشمولية، والتبيان والانسجام، واستنفاد الفروق المميزة، ووضوح معاني الفئات (شَمِل، انسجم، استنفد، وضّح)."
+      },
+      {
+        id: "mcq-39", num: 39, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "وضع الأحداث في سياق متتابع وفق معيار معين هو:",
+        options: ["التلخيص", "الترتيب", "التصنيف", "الملاحظة"],
+        answer: 1,
+        explanation: "الترتيب (Ordering) هو وضع الأشياء أو الأحداث المرتبطة في سياق متتابع وفق معيار محدد (كالحجم أو الزمن أو القيمة)."
+      },
+      {
+        id: "mcq-40", num: 40, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "يصبح الترتيب أصعب كلما كانت الفروق بين الأشياء:",
+        options: ["معدومة المعيار", "طفيفة", "واضحة", "كبيرة"],
+        answer: 1,
+        explanation: "كلما قلت الفروق وأصبحت طفيفة بين العناصر المراد ترتيبها كان الترتيب أصعب، وللخبرة السابقة دور في تسهيله."
+      },
+      {
+        id: "mcq-41", num: 41, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "من أدوات تنظيم المعلومات التي تساعد متخذ القرار:",
+        options: ["الرسوم البيانية", "الإطناب", "الأحكام المطلقة", "التخمين"],
+        answer: 0,
+        explanation: "تساعد الرسوم البيانية متخذ القرار في استيعاب المعلومات واتخاذ القرار بدلاً من قراءة صفحات كثيرة."
+      },
+      {
+        id: "mcq-42", num: 42, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "يحتفظ المسجل الحسي بالمعلومات لمدة:",
+        options: ["ساعة", "يوم كامل", "دقيقتين", "أقل من نصف ثانية"],
+        answer: 3,
+        explanation: "يستلم المسجل الحسي المعلومات من الحواس ويفقدها بعد أقل من نصف ثانية ما لم تُعالج وتنتقل للذاكرة قصيرة المدى."
+      },
+      {
+        id: "mcq-43", num: 43, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "احتمالية الاحتفاظ بمعلومات المسجل الحسي تعتمد على:",
+        options: ["السرعة والحظ", "اللون والحجم", "التمييز والانتباه", "التكرار السنوي"],
+        answer: 2,
+        explanation: "يعتمد الاحتفاظ بمعلومات المسجل الحسي على التمييز (مقارنة المثير بما في الذاكرة طويلة المدى) والانتباه."
+      },
+      {
+        id: "mcq-44", num: 44, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "استخدام القوانين المتعلمة في موقف جديد هو مهارة:",
+        options: ["التطبيق", "الملاحظة", "التلخيص", "الترتيب"],
+        answer: 0,
+        explanation: "التطبيق هو استخدام المفاهيم والقوانين والمبادئ والنظريات والحقائق المتعلمة في موقف جديد."
+      },
+      {
+        id: "mcq-45", num: 45, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "إضفاء معنى على خبراتنا الحياتية هو:",
+        options: ["التنبؤ", "التصنيف", "التطبيق", "التفسير"],
+        answer: 3,
+        explanation: "التفسير هو إضفاء معنى على خبراتنا أو استخلاصه منها، ويأخذ أشكالاً مثل الرسوم البيانية والكاريكاتير والخرائط والجداول."
+      },
+      {
+        id: "mcq-46", num: 46, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "الوصول إلى لب الموضوع وحذف التفاصيل غير الأساسية هو:",
+        options: ["التنظيم", "التلخيص", "المقارنة", "التفسير"],
+        answer: 1,
+        explanation: "التلخيص يعني الوصول إلى لب الموضوع وجوهره وحذف التفاصيل غير الأساسية والوصف الزائد دون إطناب."
+      },
+      {
+        id: "mcq-47", num: 47, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "العلاقة بين الليل والنهار مثال على علاقة:",
+        options: ["سببية", "تناظرية وظيفية", "رياضية", "ارتباطية"],
+        answer: 3,
+        explanation: "العلاقة الارتباطية هي تلازم أو تتابع بين ظاهرتين دون أن يسبب أحدهما الآخر، مثل الليل والنهار والمد والجزر."
+      },
+      {
+        id: "mcq-48", num: 48, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "الماء والأكسجين للحياة مثال على سبب:",
+        options: ["غير ضروري وغير كاف", "ضروري وكاف", "كاف وغير ضروري", "ضروري وغير كاف"],
+        answer: 3,
+        explanation: "الماء والأكسجين ضروريان لاستمرار الحياة، لكنهما غير كافيين وحدهما لأننا نحتاج أيضاً إلى الطعام؛ لذا فهو «سبب ضروري وغير كافٍ»."
+      },
+      {
+        id: "mcq-49", num: 49, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "عطل الكهرباء سبباً لعدم تشغيل السيارة مثال على سبب:",
+        options: ["كاف وليس ضرورياً", "ضروري وليس كافياً", "ارتباطي فقط", "ضروري وكاف"],
+        answer: 0,
+        explanation: "عطل الكهرباء يكفي وحده لمنع تشغيل السيارة لكنه ليس السبب الوحيد المحتمل (فقد ينفد الوقود مثلاً)؛ لذا هو «سبب كافٍ وغير ضروري»."
+      },
+      {
+        id: "mcq-50", num: 50, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "«الكاميرا للمصور كالعين للإنسان» علاقة:",
+        options: ["تفضيل", "تضاد", "تناظر", "ترادف"],
+        answer: 2,
+        explanation: "التناظر هو تشابه جزئي بين زوجين يحتاج استدلالاً عقلياً، ومن أنواعه التناظر الوظيفي: «الكاميرا للمصور كالعين للإنسان»."
+      },
+      {
+        id: "mcq-51", num: 51, type: "mcq", topic: "المهارات المعلوماتية",
+        q: "العلاقة بين «الأسد» و«الهزبر»:",
+        options: ["سبب ونتيجة", "ترادف", "تفضيل", "تضاد"],
+        answer: 1,
+        explanation: "الهزبر من أسماء الأسد، لذا فالعلاقة اللفظية بينهما هي «الترادف»."
+      },
+      {
+        id: "mcq-52", num: 52, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "اسم TRIZ مشتق من جملة:",
+        options: ["إنجليزية", "ألمانية", "روسية", "يونانية"],
+        answer: 2,
+        explanation: "TRIZ تعني «نظرية الحل الابتكاري للمشكلات» (Theory of Inventive Problem Solving)، والاختصار TRIZ مشتق من الجملة الروسية الأصلية."
+      },
+      {
+        id: "mcq-53", num: 53, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "مؤسس برنامج TRIZ هو:",
+        options: ["كيرت ليفين", "تورانس", "هنري ألتشلر", "جين شارب"],
+        answer: 2,
+        explanation: "وُلد برنامج TRIZ في الاتحاد السوفييتي على يد العالم والباحث هنري ألتشلر (Henry Altshuller)."
+      },
+      {
+        id: "mcq-54", num: 54, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "عدد المبادئ الإبداعية في TRIZ:",
+        options: ["30", "50", "10", "40"],
+        answer: 3,
+        explanation: "درس ألتشلر مئات الآلاف من براءات الاختراع واستخلص منها 40 مبدأً إبداعياً لحل المشكلات."
+      },
+      {
+        id: "mcq-55", num: 55, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "استخلص ألتشلر مبادئه من دراسة:",
+        options: ["براءات الاختراع", "تقارير المدارس", "كتب الفلسفة", "استبيانات الطلاب"],
+        answer: 0,
+        explanation: "اعتمد ألتشلر في بناء مبادئ TRIZ الأربعين على دراسة مئات الآلاف من براءات الاختراع الهندسية والصناعية."
+      },
+      {
+        id: "mcq-56", num: 56, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "جعل الجسم سهل الفك والتركيب من مبدأ:",
+        options: ["التجزئة", "الدمج", "التعشيش", "الوسيط"],
+        answer: 0,
+        explanation: "مبدأ التجزئة/التقسيم (رقم 1 - Segmentation) يشمل تقسيم الشيء لأجزاء مستقلة، وسهولة الفك والتركيب، وزيادة درجة التقسيم."
+      },
+      {
+        id: "mcq-57", num: 57, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "فصل المكونات المسببة للضرر عن النظام من مبدأ:",
+        options: ["الاستخلاص", "التجانس", "الشمولية", "النسخ"],
+        answer: 0,
+        explanation: "مبدأ الفصل والاستخلاص (رقم 2 - Extraction) يعني فصل الجزء الضار أو الأجزاء المتداخلة أو عزل واستبقاء الجزء الضروري والمفيد فقط."
+      },
+      {
+        id: "mcq-58", num: 58, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "تصميم شيء يؤدي عدة وظائف هو مبدأ:",
+        options: ["التعشيش", "الدمج", "اللاتماثل", "الشمولية"],
+        answer: 3,
+        explanation: "مبدأ الشمولية (رقم 6 - Universality) يعني أن يؤدي شيء واحد عدة وظائف، فلا نحتاج لأنظمة أخرى لهذه الوظائف."
+      },
+      {
+        id: "mcq-59", num: 59, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "وضع أشياء بعضها داخل بعض هو مبدأ:",
+        options: ["التكوير", "البعد الآخر", "التجزئة", "التعشيش"],
+        answer: 3,
+        explanation: "مبدأ التعشيش/الاحتواء (رقم 7 - Nesting) يعني وضع شيء داخل شيء أو عدة أشياء داخل بعضها (مثل دمية ماتريوشكا)."
+      },
+      {
+        id: "mcq-60", num: 60, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "ربط الأشياء المتشابهة زمانياً أو مكانياً هو مبدأ:",
+        options: ["الدمج", "القلب", "النبذ", "الفصل"],
+        answer: 0,
+        explanation: "مبدأ الدمج (رقم 5 - Combining) يعني الربط الزماني أو المكاني للمتشابهات وتنفيذ العمليات المتوازية في وقت واحد."
+      },
+      {
+        id: "mcq-61", num: 61, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "استخدام التسخين بدل التبريد من مبدأ:",
+        options: ["التمدد الحراري", "الوسيط", "التغذية الراجعة", "القلب/العكس"],
+        answer: 3,
+        explanation: "مبدأ القلب/العكس (رقم 13 - Inversion) يعني عكس الإجراء المعتاد: كالتسخين بدل التبريد، وجعل المتحرك ثابتاً والعكس، وقلب الشيء رأساً على عقب."
+      },
+      {
+        id: "mcq-62", num: 62, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "تحويل الحركة الخطية إلى دورانية من مبدأ:",
+        options: ["التكوير والانحناء", "الاهتزاز", "البعد الآخر", "الاستمرارية"],
+        answer: 0,
+        explanation: "مبدأ التكوير/التقويس (رقم 14 - Spheroidality/Curvature) يستخدم المنحني بدل المستقيم، والكرات والأسطوانات والحركة الدورانية والطرد المركزي."
+      },
+      {
+        id: "mcq-63", num: 63, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "ترتيب الأجسام في عدة طوابق من مبدأ:",
+        options: ["التعشيش", "الدمج", "التجزئة", "البعد الآخر"],
+        answer: 3,
+        explanation: "مبدأ البعد الآخر (رقم 15 - Another Dimension) يعني الانتقال لبعدين أو ثلاثة أبعاد، كترتيب الأجسام في عدة طوابق أو إمالة الجسم."
+      },
+      {
+        id: "mcq-64", num: 64, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "استخدام عمل متقطع أو نبضات بدل المستمر هو:",
+        options: ["الاستمرارية", "الاندفاع", "التفريط", "العمل الدوري"],
+        answer: 3,
+        explanation: "مبدأ العمل الدوري (رقم 16 - Periodic Action) يستخدم عملاً متقطعاً أو نبضات بدل العمل المستمر مع استغلال فترات التوقف."
+      },
+      {
+        id: "mcq-65", num: 65, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "الاستفادة من النفايات في أغراض مفيدة تندرج تحت:",
+        options: ["التوسيد المسبق", "الأغشية المرنة", "النسخ", "الخدمة الذاتية"],
+        answer: 3,
+        explanation: "مبدأ الخدمة الذاتية (رقم 20 - Self-Service) يعني أن يخدم الشيء وينظم نفسه، ويشمل استغلال النفايات والمخلفات والطاقة المهدرة."
+      },
+      {
+        id: "mcq-66", num: 66, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "توفير أدوات الطوارئ مسبقاً من مبدأ:",
+        options: ["القوة الموازنة", "تساوي الجهد", "التوسيد المسبق", "العمل الدوري"],
+        answer: 2,
+        explanation: "مبدأ التوسيد المسبق (رقم 11 - Cushion in Advance) يعني تعويض ضعف الموثوقية مقدماً بتوفير أدوات ووسائل الطوارئ مسبقاً."
+      },
+      {
+        id: "mcq-67", num: 67, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "استبدال شيء غال أو هش بصورة أرخص منه هو مبدأ:",
+        options: ["النسخ", "المواد المركبة", "التجانس", "الوسيط"],
+        answer: 0,
+        explanation: "مبدأ النسخ (رقم 21 - Copying) يعني استخدام نسخة أبسط وأرخص بدل الشيء الغالي والهش، أو استخدام نسخ ضوئية."
+      },
+      {
+        id: "mcq-68", num: 68, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "تنفيذ العمليات الخطرة بسرعة خاطفة هو مبدأ:",
+        options: ["العمل المسبق", "الاندفاع/القفز", "الاستمرارية", "القلب"],
+        answer: 1,
+        explanation: "مبدأ الاندفاع/القفز (رقم 33 - Rushing Through) يعني تنفيذ الخطوات الضارة أو الخطرة بسرعة كبيرة خاطفة لتقليل الضرر."
+      },
+      {
+        id: "mcq-69", num: 69, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "استخدام وسادة هوائية بدل جزء صلب من مبدأ:",
+        options: ["البيئة الخاملة", "الموائع", "الأغشية الرقيقة", "المسامية"],
+        answer: 1,
+        explanation: "مبدأ استخدام الموائع (رقم 36 - Pneumatics & Hydraulics) يستبدل الأجزاء الصلبة بالغاز أو السائل مثل النفخ والملء بسائل والوسادة الهوائية."
+      },
+      {
+        id: "mcq-70", num: 70, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "استبدال خامة واحدة بعدة مواد مناسبة هو مبدأ:",
+        options: ["التجانس", "المواد المركبة", "المواد المسامية", "تغيير الخصائص"],
+        answer: 1,
+        explanation: "مبدأ المواد المركبة (رقم 40 - Composite Materials) يعني استخدام عدة مواد بدل مادة واحدة بحيث تناسب كل مادة غرضها."
+      },
+      {
+        id: "mcq-71", num: 71, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "التغيير من صلب إلى سائل أو غاز من مبدأ:",
+        options: ["النبذ والتجديد", "اللاتماثل", "تغيير الخصائص", "التمدد الحراري"],
+        answer: 2,
+        explanation: "مبدأ تغيير الخصائص (رقم 26 - Parameter Change) يشمل تغيير الحالة الفيزيائية (غاز/سائل/صلب) أو درجة التركيز والمرونة والحرارة والضغط."
+      },
+      {
+        id: "mcq-72", num: 72, type: "mcq", topic: "إدارة التغيير",
+        q: "صاحب تعريف التغيير: «تبديل أو تعديل أو إلغاء أو إضافة مخطط لها»:",
+        options: ["ليفين", "مصطفى", "مكيافيلي", "اللوزي"],
+        answer: 3,
+        explanation: "عرّف اللوزي (1998) التغيير بأنه أي تبديل أو تعديل أو إلغاء أو إضافة مخطط لها في الأهداف أو السياسات أو القيم أو الإمكانيات أو أساليب العمل."
+      },
+      {
+        id: "mcq-73", num: 73, type: "mcq", topic: "إدارة التغيير",
+        q: "المسؤولية الأولى في إحداث التغيير بالمدرسة تقع على:",
+        options: ["العمال", "المدير", "أولياء الأمور", "الطلاب"],
+        answer: 1,
+        explanation: "تقع المسؤولية الأولى في إحداث التغيير على مديري المدارس كقادة تربويين، وعليهم الاقتناع بالتغيير ومعرفة أهدافه."
+      },
+      {
+        id: "mcq-74", num: 74, type: "mcq", topic: "إدارة التغيير",
+        q: "ارتباط التغيير بإمكانيات المنظمة وظروفها هو شرط:",
+        options: ["الفاعلية", "الواقعية", "المشاركة", "الإصلاح"],
+        answer: 1,
+        explanation: "شرط الواقعية (من شروط التغيير السبعة) يعني أن يكون التغيير مرتبطاً بواقع المنظمة وإمكانياتها ومواردها وظروفها."
+      },
+      {
+        id: "mcq-75", num: 75, type: "mcq", topic: "إدارة التغيير",
+        q: "خضوع كل قرار لاعتبارات التكلفة والعائد هو شرط:",
+        options: ["الرشد", "الفاعلية", "الابتكار", "التوافقية"],
+        answer: 0,
+        explanation: "شرط الرشد في إدارة التغيير يعني أن يخضع كل قرار لاعتبارات التكلفة والعائد الاقتصادي والتربوي."
+      },
+      {
+        id: "mcq-76", num: 76, type: "mcq", topic: "إدارة التغيير",
+        q: "قدرة التغيير على التأثير في الآخرين هي شرط:",
+        options: ["الواقعية", "التوافقية", "الرشد", "الفاعلية"],
+        answer: 3,
+        explanation: "شرط الفاعلية يعني امتلاك التغيير قدرة حقيقية على التأثير في الآخرين وتوجيه قوى الفعل نحو الأهداف."
+      },
+      {
+        id: "mcq-77", num: 77, type: "mcq", topic: "إدارة التغيير",
+        q: "المرحلة الأولى من مراحل التكيف مع التغيير:",
+        options: ["الصدمة", "التراجع الدفاعي", "الاعتراف", "القبول"],
+        answer: 0,
+        explanation: "مراحل التكيف الأربع مع التغيير بالترتيب هي: الصدمة ← التراجع الدفاعي ← الاعتراف ← القبول والتكيف."
+      },
+      {
+        id: "mcq-78", num: 78, type: "mcq", topic: "إدارة التغيير",
+        q: "الغضب والتمسك بالماضي يميزان مرحلة:",
+        options: ["الاعتراف", "التراجع الدفاعي", "القبول", "الصدمة"],
+        answer: 1,
+        explanation: "مرحلة التراجع الدفاعي (المرحلة الثانية) تتميز بالغضب والرفض والتمسك بالماضي والطرق المعتادة وتجنب المجازفة."
+      },
+      {
+        id: "mcq-79", num: 79, type: "mcq", topic: "إدارة التغيير",
+        q: "المرحلة التي يتوقف فيها الناس عن الإنكار ويشعرون بالحزن والتحرر:",
+        options: ["القبول", "التراجع الدفاعي", "الاعتراف", "الصدمة"],
+        answer: 2,
+        explanation: "في مرحلة الاعتراف (الثالثة) يتوقف الأفراد عن الإنكار ويدركون الفقد ويشعرون بالحزن والتحرر معاً ويبدؤون استكشاف الإيجابيات والسلبيات."
+      },
+      {
+        id: "mcq-80", num: 80, type: "mcq", topic: "إدارة التغيير",
+        q: "عدد مراحل نموذج كيرت ليفين:",
+        options: ["7", "5", "3", "4"],
+        answer: 2,
+        explanation: "يتكون نموذج كيرت ليفين (1945) من 3 مراحل: التحلل (Unfreezing)، التغيير (Change)، ثم التجميد/التثبيت (Refreezing)."
+      },
+      {
+        id: "mcq-81", num: 81, type: "mcq", topic: "إدارة التغيير",
+        q: "المرحلة الأولى في نموذج ليفين:",
+        options: ["Planning", "Unfreezing", "Change", "Refreezing"],
+        answer: 1,
+        explanation: "المرحلة الأولى في نموذج كيرت ليفين هي Unfreezing أي التحلل والتخلي عن الوضع القديم."
+      },
+      {
+        id: "mcq-82", num: 82, type: "mcq", topic: "إدارة التغيير",
+        q: "عدد مراحل نموذج جين شارب:",
+        options: ["4", "3", "5", "7"],
+        answer: 2,
+        explanation: "يتكون نموذج جين شارب من 5 مراحل: التوقع والتحليل الابتدائي، تطوير الاستراتيجية، بناء القدرة، الكفاح المفتوح، ونهاية الصراع."
+      },
+      {
+        id: "mcq-83", num: 83, type: "mcq", topic: "إدارة التغيير",
+        q: "قال إن للمصلح أعداء من كل من أفادهم النظام القديم:",
+        options: ["مكيافيلي", "سقراط", "ألتشلر", "أينشتين"],
+        answer: 0,
+        explanation: "قال مكيافيلي: «إن للمصلح أعداء يتمثلون بجميع من أفادهم النظام القديم»."
+      },
+      {
+        id: "mcq-84", num: 84, type: "mcq", topic: "إدارة التغيير",
+        q: "أكثر طرق خفض مقاومة التغيير شيوعاً:",
+        options: ["الإلزام الصريح", "الاتصال للإقناع", "الفصل", "المناورة"],
+        answer: 1,
+        explanation: "الاتصال للإقناع وتعيين وكلاء التغيير هو أول وأكثر طرق التعامل مع المقاومين شيوعاً («أعطِه نظارتك ليرى ما تراه»)."
+      },
+      {
+        id: "mcq-85", num: 85, type: "mcq", topic: "إدارة التغيير",
+        q: "آخر ورقة تلجأ إليها الإدارة مع المقاومين:",
+        options: ["المشاركة", "التفاوض", "الدعم", "النقل والفصل"],
+        answer: 3,
+        explanation: "المرحلة السابعة والأخيرة في حلول المقاومة (مصطفى 2005) هي النقل والفصل والتعيين، وتُعد آخر ورقة عند تعذر الإلزام وضيق الوقت."
+      },
+      {
+        id: "mcq-86", num: 86, type: "mcq", topic: "إدارة التغيير",
+        q: "الالتفاف حول الهدف وسياسة الإقدام والإحجام تسمى:",
+        options: ["الاتصال", "التفاوض", "المشاركة", "المناورة"],
+        answer: 3,
+        explanation: "المناورة (المرحلة الخامسة) هي سلوك سياسي يقوم على الإقدام والإحجام أو الالتفاف حول الهدف لخفض المقاومة."
+      },
+      {
+        id: "mcq-87", num: 87, type: "mcq", topic: "إدارة التغيير",
+        q: "التحول ينطلق من حاجة لتغيير:",
+        options: ["المعتقدات", "اللوائح فقط", "المباني", "التصرفات بمحفز خارجي"],
+        answer: 0,
+        explanation: "الفرق الجوهري: التغيير ينطلق من محفز خارجي لتغيير التصرفات، أما التحول فينطلق من حاجة داخلية لتغيير المعتقدات نابعة من الذات."
+      },
+      {
+        id: "mcq-88", num: 88, type: "mcq", topic: "إدارة التغيير",
+        q: "من صفات التغيير مقارنة بالتحول أنه:",
+        options: ["شبه دائم دون متابعة", "نابع من المعتقدات", "لا يحتاج تدخلاً خارجياً", "قد يكون صغيراً وتدريجياً"],
+        answer: 3,
+        explanation: "التغيير قد يكون صغيراً وتدريجياً ويحتاج متابعة وتدخلاً خارجياً، بينما التحول غالباً كبير ومعقد وشبه دائم ونابع من الداخل."
+      },
+      {
+        id: "mcq-89", num: 89, type: "mcq", topic: "ذكاء الإقناع",
+        q: "ليس من تحديات الإقناع المذكورة:",
+        options: ["ارتفاع درجة الحرارة", "الحديث الكثير", "ضعف الاستعداد", "جبل من المعلومات"],
+        answer: 0,
+        explanation: "تحديات الإقناع العشرة تشمل الحديث الكثير وجبل المعلومات وضعف الاستعداد وحالة اليأس والخوف من الرفض وغيرها، وليس بينها ارتفاع درجة الحرارة."
+      },
+      {
+        id: "mcq-90", num: 90, type: "mcq", topic: "ذكاء الإقناع",
+        q: "يعتبر نصف عملية الإقناع:",
+        options: ["رفع الصوت", "تكرار الاسم", "طول الحديث", "التعامل مع الفريق المعارض"],
+        answer: 3,
+        explanation: "في مثال الإقناع بالإقلاع عن التدخين، يُعد التعامل مع الفريق المعارض وتوقع ردوده وحججه نصف عملية الإقناع."
+      },
+      {
+        id: "mcq-91", num: 91, type: "mcq", topic: "ذكاء الإقناع",
+        q: "أسلوب الإقناع الأكثر فعالية في الأمور المادية المحسوسة:",
+        options: ["الصمت", "الإلزام", "المقارنة", "المناورة"],
+        answer: 2,
+        explanation: "المقارنة من أهم وأفضل أساليب الإقناع، وتكون أفعل وأنجح في الأمور المادية والمحسوسة مقارنة بالأمور الفكرية والشعورية."
+      },
+      {
+        id: "mcq-92", num: 92, type: "mcq", topic: "ذكاء الإقناع",
+        q: "من أبرز أساليب التكرار الراهن:",
+        options: ["إرسال رسالة بعد شهر", "التهديد", "الاستفهام", "التجاهل"],
+        answer: 2,
+        explanation: "التكرار الراهن هو تكرار الفكرة أثناء الجولة، ومن أبرز أساليبه «الاستفهام»، بينما إرسال رسالة بعد فترة يسمى «التكرار للتذكير»."
+      },
+      {
+        id: "mcq-93", num: 93, type: "mcq", topic: "ذكاء الإقناع",
+        q: "بائع سلعة متوسطة الجودة بسعر تنافسي يركز على:",
+        options: ["السعر", "لون العبوة", "تاريخ الشركة", "تعدد الاستخدامات"],
+        answer: 0,
+        explanation: "ضمن أسلوب المميزات التنافسية: السلعة متوسطة الجودة بسعر تنافسي يُركَّز فيها على السعر، أما الغالية متعددة الاستخدام فيُركَّز على تعدد استخداماتها."
+      },
+      {
+        id: "mcq-94", num: 94, type: "mcq", topic: "ذكاء الإقناع",
+        q: "الدمج بين أساليب الإقناع المختلفة يسمى:",
+        options: ["العرض المتكامل", "المقارنة المغلقة", "التفاوض", "الإلحاح"],
+        answer: 0,
+        explanation: "العرض المتكامل يدمج جميع الأساليب: المعلومات والأرقام والمقارنة والتجريب والتكرار والميزات التنافسية والسلبيات المحتملة والتفاعل."
+      },
+      {
+        id: "mcq-95", num: 95, type: "mcq", topic: "ذكاء الإقناع",
+        q: "إذا كانت الشركة تعاني ضائقة مالية فركّز عند الإقناع على:",
+        options: ["الجوانب الترفيهية", "الجوانب الربحية", "زيادة العمالة", "الشكل الجمالي"],
+        answer: 1,
+        explanation: "مراعاة الظروف العامة للشركة: في الضائقة المالية نركز على الربحية، ومع العمالة الفائضة نركز على الجوانب التشغيلية، وفي الظرف الطبيعي نركز على تطوير العمل."
+      },
+      {
+        id: "mcq-96", num: 96, type: "mcq", topic: "التفكير الابتكاري",
+        q: "تتعدد معوقات التفكير الابتكاري إلى نوعين هما:",
+        options: ["مفتوحة ومغلقة", "لفظية وشكلية", "داخلية وخارجية", "سببية وارتباطية"],
+        answer: 2,
+        explanation: "تنقسم معوقات التفكير الابتكاري إلى نوعين رئيسيين: معوقات داخلية (تتعلق بالشخص) ومعوقات خارجية (تتعلق بالأسرة والمجتمع والتعليم)."
+      },
+      {
+        id: "mcq-97", num: 97, type: "mcq", topic: "ذكاء الإقناع",
+        q: "زيت السيارات في مثال الإقناع يستهدف:",
+        options: ["طلاب المدارس", "الأطباء", "المزارعين فقط", "العاملين بصيانة السيارات والسائقين"],
+        answer: 3,
+        explanation: "لتقدير الظروف نحدد من هم المستهدفون؛ ففي مثال زيت السيارات يكون المستهدفون هم مراكز الصيانة والعناية بالسيارات والسائقين."
+      },
+      {
+        id: "mcq-98", num: 98, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "من مبادئ TRIZ الذي يقوم على المقارنة بالماضي لتحسين العمل:",
+        options: ["العمل الدوري", "التوسيد المسبق", "التغذية الراجعة", "الدمج"],
+        answer: 2,
+        explanation: "مبدأ التغذية الراجعة (رقم 18 - Feedback) يعتمد على جمع معلومات لتحسين الأداء من خلال المقارنة بالماضي وتغيير مقدارها أو تأثيرها."
+      },
+      {
+        id: "mcq-99", num: 99, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "إضافة طلاء أو عناصر مسامية للشيء تتبع مبدأ:",
+        options: ["المواد المركبة", "الأغشية المرنة", "تغيير اللون", "المواد النفاذة"],
+        answer: 3,
+        explanation: "مبدأ المواد النفاذة/المسامية (رقم 23 - Porous Materials) يعني جعل الشيء مسامياً بإضافة عناصر مسامية أو ملء المسام بمواد أو وظائف."
+      },
+      {
+        id: "mcq-100", num: 100, type: "mcq", topic: "استراتيجيات TRIZ",
+        q: "استخدام مواد ملونة أو عاكسة لرؤية ما يصعب رؤيته يتبع مبدأ:",
+        options: ["النسخ", "تغيير اللون", "المسامية", "التجانس"],
+        answer: 1,
+        explanation: "مبدأ تغيير اللون (رقم 24 - Color Change) يعني تغيير لون الشيء أو شفافيته أو بيئته واستخدام مواد ملونة أو عاكسة لتحسين الرؤية أو الإشعاع."
+      },
+
+      // ==================== ١٠٠ سؤال صح وغلط ====================
+      {
+        id: "tf-1", num: 1, type: "tf", topic: "التفكير الابتكاري",
+        q: "الابتكار من الضرورات الأساسية في إدارة الحياة والمؤسسات.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ لأن الزمن والطموحات في نمو مستمر والأداء بالطرق الروتينية لم يعد كافياً."
+      },
+      {
+        id: "tf-2", num: 2, type: "tf", topic: "التفكير الابتكاري",
+        q: "الاستمرار في الأداء بالطرق الروتينية يؤدي إلى التقدم المستمر.",
+        answer: 1,
+        explanation: "التصحيح: الاستمرار بالطرق الروتينية يؤدي إلى الثبات والتجمد ثم التراجع أو الفشل."
+      },
+      {
+        id: "tf-3", num: 3, type: "tf", topic: "التفكير الابتكاري",
+        q: "يرى أصحاب اتجاه العملية أن الابتكار يحدث فجأة دون مراحل.",
+        answer: 1,
+        explanation: "التصحيح: الابتكار عملية عقلية إنتاجية لا تتم فجأة بل تمر بمراحل متتابعة (تحضير، حضانة، إشراق، تحقيق)."
+      },
+      {
+        id: "tf-4", num: 4, type: "tf", topic: "التفكير الابتكاري",
+        q: "من معاني التفكير الابتكاري دمج فكرتين مستقلتين أو أكثر في فكرة جديدة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من مكونات التفكير الابتكاري دمج فكرتين مستقلتين أو أكثر لإنتاج فكرة جديدة لم تكن موجودة."
+      },
+      {
+        id: "tf-5", num: 5, type: "tf", topic: "التفكير الابتكاري",
+        q: "ينطوي التفكير الابتكاري على عناصر معرفية وانفعالية وأخلاقية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يتميز التفكير الابتكاري بالشمولية والتعقيد وتداخل العناصر المعرفية والانفعالية والأخلاقية."
+      },
+      {
+        id: "tf-6", num: 6, type: "tf", topic: "التفكير الابتكاري",
+        q: "مرحلة الحضانة هي أولى مراحل التفكير الابتكاري.",
+        answer: 1,
+        explanation: "التصحيح: المرحلة الأولى هي مرحلة التحضير والإعداد، وتأتي الحضانة في المرتبة الثانية."
+      },
+      {
+        id: "tf-7", num: 7, type: "tf", topic: "التفكير الابتكاري",
+        q: "في مرحلة التحضير تُجمع المعلومات بشكل منظم بعيداً عن العشوائية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ مرحلة التحضير هي بذرة الابتكار وفيها يُحدد جانب المشكلة وتُجمع المعلومات بنظام بعيداً عن العشوائية."
+      },
+      {
+        id: "tf-8", num: 8, type: "tf", topic: "التفكير الابتكاري",
+        q: "مرحلة الإشراق يصل فيها الفرد للحل بصورة متعمدة ومخططة خطوة بخطوة.",
+        answer: 1,
+        explanation: "التصحيح: في مرحلة الإشراق يظهر الحل بشكل فجائي عفوي ولاشعوري وغير متوقع."
+      },
+      {
+        id: "tf-9", num: 9, type: "tf", topic: "التفكير الابتكاري",
+        q: "تلعب الظروف المكانية والزمانية دوراً في تحريك حالة الإشراق.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ للظروف المكانية والزمانية والبيئة دور مهم في تحريك لحظة الإشراق."
+      },
+      {
+        id: "tf-10", num: 10, type: "tf", topic: "التفكير الابتكاري",
+        q: "مرحلتا الحضانة والإشراق إراديتان.",
+        answer: 1,
+        explanation: "التصحيح: مرحلتا الحضانة والإشراق لاشعوريتان، أما الإراديتان فهما التحضير والتحقيق."
+      },
+      {
+        id: "tf-11", num: 11, type: "tf", topic: "التفكير الابتكاري",
+        q: "تقاس الطلاقة بعدد الأفكار في وحدة زمنية مقارنة بالأقران.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الطلاقة تُقاس بعدد الأفكار الإبداعية المنتجة حول موضوع في وحدة زمنية ثابتة مقارنة بالأقران."
+      },
+      {
+        id: "tf-12", num: 12, type: "tf", topic: "التفكير الابتكاري",
+        q: "الأصالة تعني تكرار الأفكار الشائعة.",
+        answer: 1,
+        explanation: "التصحيح: الأصالة هي إنتاج غير المألوف الذي لم يسبق إليه أحد، ولا تخضع للأفكار الشائعة."
+      },
+      {
+        id: "tf-13", num: 13, type: "tf", topic: "التفكير الابتكاري",
+        q: "المبدع يرى مشكلات كثيرة في الموقف الواحد.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ هذه هي خاصية الحساسية للمشكلات، حيث يرى المبدع مواطن نقص ومشكلات عديدة في الموقف الواحد بنظرة غير مألوفة."
+      },
+      {
+        id: "tf-14", num: 14, type: "tf", topic: "التفكير الابتكاري",
+        q: "المحافظة على الاتجاه تعني استمرار التفكير في المشكلة حتى الوصول لحلول.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تعني الاستمرار والمثابرة في التفكير في المشكلة فترة طويلة حتى الوصول إلى حلول جديدة."
+      },
+      {
+        id: "tf-15", num: 15, type: "tf", topic: "التفكير الابتكاري",
+        q: "المبدعون راضون غالباً عن الأوضاع الراهنة.",
+        answer: 1,
+        explanation: "التصحيح: من صفات الشخصية الابتكارية عدم الرضا عن الأوضاع الراهنة طلباً للتجديد والتحسين."
+      },
+      {
+        id: "tf-16", num: 16, type: "tf", topic: "التفكير الابتكاري",
+        q: "يتميز المبتكر بالاستقلالية والتحرر من النزعة التقليدية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يتميز المبتكر بالاستقلالية والتحرر من التقليدية مع احترام التقاليد ذات الحكمة."
+      },
+      {
+        id: "tf-17", num: 17, type: "tf", topic: "التفكير الابتكاري",
+        q: "يخرج المبدعون عن المألوف لمجرد حب المخالفة.",
+        answer: 1,
+        explanation: "التصحيح: يخرجون عن المألوف بسبب طموحهم العالي إلى الكمال وتحسين الأوضاع، لا لمجرد حب المخالفة."
+      },
+      {
+        id: "tf-18", num: 18, type: "tf", topic: "التفكير الابتكاري",
+        q: "الموهبة والذكاء الاجتماعي من مؤهلات الفرد المبتكر.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من المؤهلات الشخصية للمبتكر الذكاء الشخصي والاجتماعي والموهبة بكل أنواعها والخبرات والخيال الواسع."
+      },
+      {
+        id: "tf-19", num: 19, type: "tf", topic: "التفكير الابتكاري",
+        q: "لتنمية الابتكار يجب تجنب الخطأ والتجربة تماماً.",
+        answer: 1,
+        explanation: "التصحيح: لا تخف من الخطأ؛ فالتجربة والخطأ طريق للنجاح والوصول إلى أفكار مبتكرة."
+      },
+      {
+        id: "tf-20", num: 20, type: "tf", topic: "التفكير الابتكاري",
+        q: "ينصح بتجنب مناقشة الأفكار في مراحلها الأولى مع كثيري النقد.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ لأن النقد المبكر والمستمر قد يقتل الفكرة الوليدة قبل نضوجها وتطويرها."
+      },
+      {
+        id: "tf-21", num: 21, type: "tf", topic: "التفكير الابتكاري",
+        q: "من أساليب تنمية الابتكار وضع قلم ومفكرة في حجرة النوم.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يُنصح بدراسة المشكلة قبل النوم ووضع قلم ومفكرة بالغرفة لتسجيل الأفكار التي تخطر فجأة."
+      },
+      {
+        id: "tf-22", num: 22, type: "tf", topic: "التفكير الابتكاري",
+        q: "ضعف الثقة بالنفس من المعوقات الخارجية.",
+        answer: 1,
+        explanation: "التصحيح: ضعف الثقة بالنفس من المعوقات الداخلية (الشخصية) للابتكار."
+      },
+      {
+        id: "tf-23", num: 23, type: "tf", topic: "التفكير الابتكاري",
+        q: "المنهج المحكوم بالزمن والامتحان من المعوقات الخارجية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المنهج الدراسي المحكوم بالزمن والامتحان والنتيجة وأساليب التلقين من المعوقات الخارجية."
+      },
+      {
+        id: "tf-24", num: 24, type: "tf", topic: "المهارات المعلوماتية",
+        q: "كان سقراط يدحض أفكار السفسطائيين بالحوار والبرهان.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ لُقّب سقراط بـ«قابلة العقول» وكان يدحض أفكار السفسطائيين بالحجة والبرهان عبر الحوار."
+      },
+      {
+        id: "tf-25", num: 25, type: "tf", topic: "المهارات المعلوماتية",
+        q: "مهارات توليد المعلومات لا تهتم بالسرعة والسهولة.",
+        answer: 1,
+        explanation: "التصحيح: مهارات توليد المعلومات تأخذ السرعة والسهولة في الاعتبار عند توليد البدائل والأفكار."
+      },
+      {
+        id: "tf-26", num: 26, type: "tf", topic: "المهارات المعلوماتية",
+        q: "كتابة كلمات تبدأ بحرف معين مثال على الطلاقة اللفظية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ مثل كتابة كلمات تبدأ بحرف «س» وتنتهي بـ«ى» أو كلمات بلام قمرية وشمسية."
+      },
+      {
+        id: "tf-27", num: 27, type: "tf", topic: "المهارات المعلوماتية",
+        q: "التعصب دليل على المرونة الفكرية.",
+        answer: 1,
+        explanation: "التصحيح: التعصب والتحيز العرقي والديني والانغلاق من أصعب أنواع الجمود الذهني وليس المرونة."
+      },
+      {
+        id: "tf-28", num: 28, type: "tf", topic: "المهارات المعلوماتية",
+        q: "المرونة ضرورية لمهارات التفاوض وحل النزاعات.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المرونة ترتبط بالتفكير فوق المعرفي وهي ضرورية للتكيف وحل المشكلات والاتصال والتفاوض وحل النزاعات."
+      },
+      {
+        id: "tf-29", num: 29, type: "tf", topic: "المهارات المعلوماتية",
+        q: "المرونة مطلوبة أثناء التخطيط فقط.",
+        answer: 1,
+        explanation: "التصحيح: يجب أن تحضر المرونة في جميع المراحل: في التخطيط والتنفيذ والتقييم."
+      },
+      {
+        id: "tf-30", num: 30, type: "tf", topic: "المهارات المعلوماتية",
+        q: "طلب فوائد المغناطيس خلال دقيقتين مثال على المرونة التلقائية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المرونة التلقائية هي القدرة العفوية على تغيير الحالة الذهنية مثل ذكر كل فوائد المغناطيس خلال دقيقتين."
+      },
+      {
+        id: "tf-31", num: 31, type: "tf", topic: "المهارات المعلوماتية",
+        q: "كلما قل عدد الفرضيات في البحث كان أفضل.",
+        answer: 1,
+        explanation: "التصحيح: من شروط وضع الفرضيات أنه كلما زاد عدد الفرضيات كان أفضل لإيجاد الحل الأدق."
+      },
+      {
+        id: "tf-32", num: 32, type: "tf", topic: "المهارات المعلوماتية",
+        q: "تستخدم الفرضيات في التشخيص والتنبؤ.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تُستخدم الفرضيات في التشخيص والتنبؤ مثل عمل الأطباء ورجال المخابرات والمرشدين النفسيين."
+      },
+      {
+        id: "tf-33", num: 33, type: "tf", topic: "المهارات المعلوماتية",
+        q: "للفرضية وظيفة توجيهية في البحث عن المعلومات.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ وظيفة الفرضية توجيهية؛ إذ توجه الباحث في البحث عن المعلومات وتضيف معنى لمجموعة معطيات."
+      },
+      {
+        id: "tf-34", num: 34, type: "tf", topic: "المهارات المعلوماتية",
+        q: "التنبؤ لا يعتمد على المعطيات الموجودة في الموقف.",
+        answer: 1,
+        explanation: "التصحيح: التنبؤ يولّد المعلومات الجديدة انطلاقاً من المعطيات المتوافرة في الموقف وقراءة ما بين السطور."
+      },
+      {
+        id: "tf-35", num: 35, type: "tf", topic: "المهارات المعلوماتية",
+        q: "بيانات العينة تساعد في وصف المجتمع الذي أخذت منه.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ بُعد العينة في التنبؤ يعني وصف المجتمع الذي أُخذت منه العينة (مثل بيانات الفقراء تصف مجتمع الفقراء)."
+      },
+      {
+        id: "tf-36", num: 36, type: "tf", topic: "المهارات المعلوماتية",
+        q: "من نتائج انتشار الأمراض المعدية زيادة نفقات العلاج.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من التنبؤات المترتبة على انتشار الأمراض المعدية اعتلال الصحة وزيادة نفقات العلاج والحاجة للدواء وانشغال المستشفيات."
+      },
+      {
+        id: "tf-37", num: 37, type: "tf", topic: "المهارات المعلوماتية",
+        q: "الملاحظة العلمية مجرد نظرة سطحية.",
+        answer: 1,
+        explanation: "التصحيح: الملاحظة العلمية عملية ذهنية متفحصة هادفة لها سبب وتركيز انتباه ودقة وليست نظرة سطحية."
+      },
+      {
+        id: "tf-38", num: 38, type: "tf", topic: "المهارات المعلوماتية",
+        q: "على الملاحظ وصف ما رآه دون زيادة أو نقصان.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الأمانة العلمية في الملاحظة تتطلب وصف ما لوحظ بدقة دون زيادة أو نقصان أو خيال."
+      },
+      {
+        id: "tf-39", num: 39, type: "tf", topic: "المهارات المعلوماتية",
+        q: "يمكن للملاحظ الاعتماد على أقوال الآخرين بدل مشاهدته.",
+        answer: 1,
+        explanation: "التصحيح: يجب أن يصف الملاحظ ما شاهده بنفسه بحواسه لا من أقوال الآخرين أو الخيال."
+      },
+      {
+        id: "tf-40", num: 40, type: "tf", topic: "المهارات المعلوماتية",
+        q: "الملاحظة عنصر مهم في التعلم بالنمذجة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الملاحظة عنصر أساسي في التعلم بالنمذجة ومشاهدة سلوك النموذج وتقليده."
+      },
+      {
+        id: "tf-41", num: 41, type: "tf", topic: "المهارات المعلوماتية",
+        q: "المعرفة العلمية تساعد في تجنب خداع الحواس.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الملاحظة الدقيقة تحتاج حواساً سليمة ومعرفة علمية لتجنب خداع الحواس كالسراب وانكسار العصا في الماء."
+      },
+      {
+        id: "tf-42", num: 42, type: "tf", topic: "المهارات المعلوماتية",
+        q: "المقارنة لا تحتاج إلى معيار.",
+        answer: 1,
+        explanation: "التصحيح: المقارنة مهارة أساسية لتنظيم المعلومات ولا بد لها من معيار واضح للمقارنة على أساسه."
+      },
+      {
+        id: "tf-43", num: 43, type: "tf", topic: "المهارات المعلوماتية",
+        q: "طلب ذكر كل أوجه الشبه والاختلاف بين المنطاد والطائرة مقارنة مغلقة.",
+        answer: 1,
+        explanation: "التصحيح: هذه «مقارنة مفتوحة» لأنها لم تقيد الطالب بجوانب محددة، بخلاف المقارنة المغلقة."
+      },
+      {
+        id: "tf-44", num: 44, type: "tf", topic: "المهارات المعلوماتية",
+        q: "تحتاج المقارنة إلى معرفة مسبقة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تعطي المقارنة الطالب حرية التفكير دون تلقين وتحتاج إلى معرفة مسبقة وتخيل واستبصار."
+      },
+      {
+        id: "tf-45", num: 45, type: "tf", topic: "المهارات المعلوماتية",
+        q: "من خطوات التصنيف تحديد الأهداف المرجوة منه.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الخطوة الأولى في استراتيجية التصنيف ذات الخطوات السبع هي تحديد الأهداف."
+      },
+      {
+        id: "tf-46", num: 46, type: "tf", topic: "المهارات المعلوماتية",
+        q: "غموض أسماء الفئات لا يؤثر على نظام التصنيف.",
+        answer: 1,
+        explanation: "التصحيح: وضوح معاني الفئات من شروط التصنيف الأساسية، وغموضها يجعل نظام التصنيف بلا فائدة."
+      },
+      {
+        id: "tf-47", num: 47, type: "tf", topic: "المهارات المعلوماتية",
+        q: "التسلسل الزمني من معايير الترتيب.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من معايير الترتيب: الحجم، الزمن، السهل والصعب، العمر والطول والوزن، والتكلفة والقيمة."
+      },
+      {
+        id: "tf-48", num: 48, type: "tf", topic: "المهارات المعلوماتية",
+        q: "كلما كانت الفروق طفيفة كان الترتيب أسهل.",
+        answer: 1,
+        explanation: "التصحيح: العكس؛ كلما كانت الفروق طفيفة وقليلة كان الترتيب أصعب."
+      },
+      {
+        id: "tf-49", num: 49, type: "tf", topic: "المهارات المعلوماتية",
+        q: "دور المعلم أن يرشد الطلاب للوصول إلى مصادر المعلومات.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المعلم حلقة وصل ترشد الطلاب للوصول إلى مصادر المعلومات وتنظيمها في زمن الانفجار المعرفي."
+      },
+      {
+        id: "tf-50", num: 50, type: "tf", topic: "المهارات المعلوماتية",
+        q: "يشبه نموذج معالجة المعلومات عمل الحاسوب.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يقوم نموذج معالجة المعلومات على غرار الحاسوب: مدخلات ← مسجل حسي ← ذاكرة قصيرة ← ذاكرة طويلة."
+      },
+      {
+        id: "tf-51", num: 51, type: "tf", topic: "المهارات المعلوماتية",
+        q: "المسجل الحسي يحتفظ بالمعلومات بشكل دائم.",
+        answer: 1,
+        explanation: "التصحيح: يحتفظ المسجل الحسي بالمعلومات لبرهة أقل من نصف ثانية فقط ما لم تُعالج وتنتقل للذاكرة قصيرة المدى."
+      },
+      {
+        id: "tf-52", num: 52, type: "tf", topic: "المهارات المعلوماتية",
+        q: "كثير من المعلومات الداخلة إلى الذاكرة يُنسى.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ كثير من المعلومات الداخلة إلى المسجل الحسي والذاكرة القصيرة تُفقد وتُنسى إذا لم تتعرض للانتباه والتمييز والمعالجة."
+      },
+      {
+        id: "tf-53", num: 53, type: "tf", topic: "المهارات المعلوماتية",
+        q: "التطبيق هو توظيف المعلومات في مواقف جديدة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التطبيق يعني استخدام المفاهيم والقوانين والمبادئ والحقائق المتعلمة في موقف جديد."
+      },
+      {
+        id: "tf-54", num: 54, type: "tf", topic: "المهارات المعلوماتية",
+        q: "يفضل في التفسير إطلاق الأحكام المطلقة.",
+        answer: 1,
+        explanation: "التصحيح: يجب الابتعاد وتجنب الأحكام المطلقة في التفسير، والاعتماد على التدريب والمقارنة."
+      },
+      {
+        id: "tf-55", num: 55, type: "tf", topic: "المهارات المعلوماتية",
+        q: "قد يأخذ التفسير شكل الرسوم البيانية أو الكاريكاتير.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من أشكال التفسير: الرسوم البيانية والكاريكاتير والخرائط والجداول والبروشورات والملصقات."
+      },
+      {
+        id: "tf-56", num: 56, type: "tf", topic: "المهارات المعلوماتية",
+        q: "التلخيص يتطلب الإطناب والإسهاب.",
+        answer: 1,
+        explanation: "التصحيح: التلخيص يتطلب الدقة والإيجاز والتقنين والفاعلية الاقتصادية دون إطناب."
+      },
+      {
+        id: "tf-57", num: 57, type: "tf", topic: "المهارات المعلوماتية",
+        q: "يعاد في التلخيص صياغة الموضوع بلغة الملخص.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يشمل التلخيص القراءة ما بين السطور وإعادة الصياغة بلغة الملخِّص وخبرته."
+      },
+      {
+        id: "tf-58", num: 58, type: "tf", topic: "المهارات المعلوماتية",
+        q: "العلاقة الارتباطية تعني أن أحد الشيئين سبب في الآخر.",
+        answer: 1,
+        explanation: "التصحيح: هذه هي «العلاقة السببية»؛ أما العلاقة الارتباطية فهي مجرد تلازم أو تتابع دون أن يسبب أحدهما الآخر."
+      },
+      {
+        id: "tf-59", num: 59, type: "tf", topic: "المهارات المعلوماتية",
+        q: "العلاقة بين المد والجزر ارتباطية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المد والجزر (مثل الليل والنهار) علاقة تتابع وتلازم ارتباطية دون أن يكون المد سبباً للجزر."
+      },
+      {
+        id: "tf-60", num: 60, type: "tf", topic: "المهارات المعلوماتية",
+        q: "أبيض وأسود علاقة تضاد.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من العلاقات اللفظية علاقة التضاد مثل: ليل ونهار، وأبيض وأسود."
+      },
+      {
+        id: "tf-61", num: 61, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "برنامج TRIZ من أهم برامج التفكير ويخدم المخترعين والمصممين.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يخدم برنامج TRIZ المخترعين والمصممين ويُستخدم الآن في مختلف مجالات النشاط الإنساني."
+      },
+      {
+        id: "tf-62", num: 62, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "نشأت TRIZ أصلاً في المجالات الأدبية.",
+        answer: 1,
+        explanation: "التصحيح: نشأت TRIZ أصلاً في المجالات الهندسية والصناعية من دراسة براءات الاختراع ثم توسعت لمجالات أخرى."
+      },
+      {
+        id: "tf-63", num: 63, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "انتقلت TRIZ من الاتحاد السوفييتي إلى اليابان وأوروبا.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ بعد انتشارها في مدارس الاتحاد السوفييتي في السبعينيات، انتقلت إلى اليابان وأوروبا وتُدرّس في جامعات كثيرة."
+      },
+      {
+        id: "tf-64", num: 64, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "مبدأ الدمج يعني تقسيم الشيء إلى أجزاء مستقلة.",
+        answer: 1,
+        explanation: "التصحيح: تقسيم الشيء إلى أجزاء مستقلة هو «مبدأ التجزئة»، أما «الدمج» فهو الربط الزماني أو المكاني للمتشابهات."
+      },
+      {
+        id: "tf-65", num: 65, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "النوعية المحلية تجعل كل جزء يعمل في أفضل الظروف الممكنة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ مبدأ النوعية المحلية/الموقعية (رقم 3) يحسّن كفاءة كل جزء ويضعه في أنسب وضع وأفضل ظروف ممكنة."
+      },
+      {
+        id: "tf-66", num: 66, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "مبدأ اللاتماثل يعني تحويل الشيء غير المتناظر إلى متناظر.",
+        answer: 1,
+        explanation: "التصحيح: العكس؛ مبدأ اللاتماثل (رقم 4) يعني تحويل الشيء من متناظر إلى غير متناظر أو زيادة عدم التناظر."
+      },
+      {
+        id: "tf-67", num: 67, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "من تطبيقات القوة الموازنة استخدام قوة الهواء أو الماء للرفع.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ مبدأ القوة الموازنة (رقم 8) يعوض الوزن بقوة أخرى كالتفاعل مع البيئة (الهواء والماء) للرفع."
+      },
+      {
+        id: "tf-68", num: 68, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "العمل التمهيدي المضاد يضبط الآثار الضارة لعمل له فوائد ومضار.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ مبدأ العمل التمهيدي المضاد (رقم 9) يأخذ احتياطات مسبقة لضبط الآثار الضارة أو يطبق إجهاداً مسبقاً يعادل الجهد اللاحق."
+      },
+      {
+        id: "tf-69", num: 69, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "العمل المسبق يعني تأجيل التغييرات إلى ما بعد الحاجة إليها.",
+        answer: 1,
+        explanation: "التصحيح: مبدأ العمل المسبق/القبلي (رقم 10) يعني تنفيذ التغيير قبل الحاجة إليه وترتيب الأشياء في المكان الأنسب دون ضياع وقت."
+      },
+      {
+        id: "tf-70", num: 70, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "مبدأ تساوي الجهد يقلل الحاجة إلى رفع الأشياء أو خفضها.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ مبدأ تساوي الجهد/تقليل التباين (رقم 12) يعيد تصميم بيئة العمل لتقليل التغيرات وتقليل الرفع والخفض."
+      },
+      {
+        id: "tf-71", num: 71, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "قلب الضار إلى نافع قد يتم بإضافة ضار إلى ضار آخر.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ مبدأ قلب الضار إلى نافع (رقم 17) يستغل الضار لتحقيق فائدة، أو يضيف ضاراً لضار، أو يضخمه حتى لا يضر."
+      },
+      {
+        id: "tf-72", num: 72, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "مبدأ الوسيط يشترط ألا يمكن فصل الشيء بعد دمجه.",
+        answer: 1,
+        explanation: "التصحيح: مبدأ الوسيط (رقم 19) يعتمد على الدمج المؤقت الذي يسهل فصله وإعادته لحالته الأصلية."
+      },
+      {
+        id: "tf-73", num: 73, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "التجانس يعني تفاعل الأجسام مع أجسام من نفس المادة أو الصفات.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ مبدأ التجانس (رقم 25 - Homogeneity) يقوم على التفاعل مع أجسام مماثلة من نفس المادة أو الصفات."
+      },
+      {
+        id: "tf-74", num: 74, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "مبدأ التمدد الحراري يستفيد من تمدد المواد وتقلصها.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ مبدأ التمدد الحراري (رقم 28) يستثمر التمدد بالحرارة والتقلص بالبرودة واختلاف معاملات التمدد بين المواد."
+      },
+      {
+        id: "tf-75", num: 75, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "البدائل الرخيصة تعني استخدام أشياء غالية طويلة العمر بدل الرخيصة.",
+        answer: 1,
+        explanation: "التصحيح: العكس تماماً؛ مبدأ البدائل الرخيصة (رقم 34) يعني استخدام أشياء رخيصة قصيرة العمر بدل الغالية طويلة العمر."
+      },
+      {
+        id: "tf-76", num: 76, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "مبدأ اللاميكانيكية يستبدل الوسائل الميكانيكية بوسائل حسية أو مجالات.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ مبدأ اللاميكانيكية (رقم 35) يستبدل الأنظمة الميكانيكية بمجسات ضوئية وصوتية وشمية ومجالات كهربائية ومغناطيسية."
+      },
+      {
+        id: "tf-77", num: 77, type: "tf", topic: "إدارة التغيير",
+        q: "التغيير في المؤسسات يجب أن يكون مخططاً ومنظماً.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ إدارة التغيير هي إدارة الجهد المخطط والمنظم لتحقيق الأهداف بالتوظيف العلمي للموارد المتاحة."
+      },
+      {
+        id: "tf-78", num: 78, type: "tf", topic: "إدارة التغيير",
+        q: "شرط المشاركة يعني انفراد المدير بقرار التغيير.",
+        answer: 1,
+        explanation: "التصحيح: شرط المشاركة يعني التفاعل الإيجابي والمشاركة الواعية من جميع المتأثرين بالتغيير وليس انفراد المدير."
+      },
+      {
+        id: "tf-79", num: 79, type: "tf", topic: "إدارة التغيير",
+        q: "التغيير الذي لا يحقق الارتقاء والتقدم يفقد مضمونه.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ شرط الابتكار يؤكد ضرورة وجود قدرات تطويرية أفضل من القائم، وإلا فقد التغيير مضمونه."
+      },
+      {
+        id: "tf-80", num: 80, type: "tf", topic: "إدارة التغيير",
+        q: "يشعر معظم الناس بالارتياح للتغيير منذ اللحظة الأولى.",
+        answer: 1,
+        explanation: "التصحيح: كثير من الناس يمرون بالصدمة والتراجع الدفاعي ويتجنبون التغيير ويرونه تهديداً ومجازفة في البداية."
+      },
+      {
+        id: "tf-81", num: 81, type: "tf", topic: "إدارة التغيير",
+        q: "ينخفض إنتاج العاملين غالباً في مرحلة الصدمة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ في مرحلة الصدمة يسود الشعور بالتهديد والإنكار وشلل الحركة وعدم الاطمئنان وهبوط الإنتاج."
+      },
+      {
+        id: "tf-82", num: 82, type: "tf", topic: "إدارة التغيير",
+        q: "تسريع مراحل التكيف لا يحتاج إلى أي حذر.",
+        answer: 1,
+        explanation: "التصحيح: تسريع مراحل التكيف يحتاج عناية وحذراً شديداً حتى لا تُحمل «الأمتعة» والمشكلات غير المنجزة للمرحلة التالية."
+      },
+      {
+        id: "tf-83", num: 83, type: "tf", topic: "إدارة التغيير",
+        q: "مرحلة Refreezing تعني تثبيت التغيير والمحافظة عليه.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المرحلة الثالثة في نموذج كيرت ليفين هي Refreezing أي تبني وتثبيت التغيير والمحافظة عليه."
+      },
+      {
+        id: "tf-84", num: 84, type: "tf", topic: "إدارة التغيير",
+        q: "الخوف من فقد السلطة أو الموارد من أسباب مقاومة التغيير.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ فقد المزايا المكتسبة (الخوف على السلطة والنفوذ والموارد والصداقات) من أبرز أسباب مقاومة التغيير."
+      },
+      {
+        id: "tf-85", num: 85, type: "tf", topic: "إدارة التغيير",
+        q: "فهم العاملين لأهداف التغيير يزيد مقاومتهم له.",
+        answer: 1,
+        explanation: "التصحيح: قصور الفهم والثقة وغياب الوضوح حول أهداف التغيير هو سبب المقاومة، وليس فهم الأهداف."
+      },
+      {
+        id: "tf-86", num: 86, type: "tf", topic: "إدارة التغيير",
+        q: "قد يقاوم الفرد التغيير خوفاً من عجزه عن اكتساب مهارات جديدة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يُعرف هذا السبب بـ«المرونة المحدودة»، كالخوف من العجز عن تعلم الحاسب رغم فهم ضرورته."
+      },
+      {
+        id: "tf-87", num: 87, type: "tf", topic: "إدارة التغيير",
+        q: "عدم توافر الموارد لا يعد من معوقات إدارة التغيير.",
+        answer: 1,
+        explanation: "التصحيح: عدم توافر الموارد المناسبة يُعد من المعوقات الأساسية لإدارة التغيير في المؤسسة التربوية."
+      },
+      {
+        id: "tf-88", num: 88, type: "tf", topic: "إدارة التغيير",
+        q: "إشراك المتأثرين بالتغيير يزيد التزامهم به.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ أخذ رأي المتأثرين في مرحلة المشاركة يزيد التزامهم بالتغيير ويهيئ مناخ الإبداع."
+      },
+      {
+        id: "tf-89", num: 89, type: "tf", topic: "إدارة التغيير",
+        q: "الإلزام هو أول خطوة للتعامل مع المقاومين.",
+        answer: 1,
+        explanation: "التصحيح: البداية تكون بالاتصال للإقناع وتعيين وكلاء التغيير، أما الإلزام فهو المرحلة السادسة قبل الأخيرة."
+      },
+      {
+        id: "tf-90", num: 90, type: "tf", topic: "إدارة التغيير",
+        q: "الإلزام الضمني صيغة غير مكتوبة أو تلميح.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ ينقسم الإلزام إلى ضمني (تلميح غير مكتوب) وصريح (سياسة أو قرار رسمي مكتوب)."
+      },
+      {
+        id: "tf-91", num: 91, type: "tf", topic: "إدارة التغيير",
+        q: "التحول لا يحدث إلا بمحفز خارجي.",
+        answer: 1,
+        explanation: "التصحيح: التحول نابع من محفزات وحاجة داخلية لتغيير المعتقدات ولا يحتاج جهداً خارجياً، بخلاف التغيير."
+      },
+      {
+        id: "tf-92", num: 92, type: "tf", topic: "ذكاء الإقناع",
+        q: "قوة الإقناع تساعد على كسب المفاوضات وتحسين العلاقات.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ قوة الإقناع تمكّنك من قراءة الناس واكتساب ثقتهم وتحسين علاقاتك وكسب المفاوضات وإبرام صفقات أكثر."
+      },
+      {
+        id: "tf-93", num: 93, type: "tf", topic: "ذكاء الإقناع",
+        q: "في الإقناع تكفي معرفة الموضوع ولا أهمية لإدراك الظروف.",
+        answer: 1,
+        explanation: "التصحيح: إدراك وتقدير الظروف (طبيعة المستهدفين والظروف العامة المحيطة) له تأثير كبير وحاسم في نجاح الإقناع."
+      },
+      {
+        id: "tf-94", num: 94, type: "tf", topic: "ذكاء الإقناع",
+        q: "من المهم تحديد الفئة العمرية والمستوى الثقافي للمستهدفين.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ معرفة العمر والجنس والمستوى الثقافي والمادي والاجتماعي للمستهدفين أساس لتوجيه رسالة الإقناع بنجاح."
+      },
+      {
+        id: "tf-95", num: 95, type: "tf", topic: "ذكاء الإقناع",
+        q: "المقارنة أكثر فعالية في المواضيع الفكرية والشعورية.",
+        answer: 1,
+        explanation: "التصحيح: المقارنة أفعل وأنجح في المواضيع المادية والمحسوسة، وأصعب في المواضيع الفكرية والشعورية."
+      },
+      {
+        id: "tf-96", num: 96, type: "tf", topic: "ذكاء الإقناع",
+        q: "اختيار الوقت والمكان المناسبين يساعد على الإقناع.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من النصائح الثماني للتأثير اختيار الوقت والمكان المناسبين لعرض فكرتك."
+      },
+      {
+        id: "tf-97", num: 97, type: "tf", topic: "ذكاء الإقناع",
+        q: "ينصح بأن يكون المقنع غامضاً ليبدو أكثر ذكاءً.",
+        answer: 1,
+        explanation: "التصحيح: لا تكن غامضاً؛ يُنصح دائماً بالوضوح والصراحة والتواضع لكسب القبول والثقة."
+      },
+      {
+        id: "tf-98", num: 98, type: "tf", topic: "ذكاء الإقناع",
+        q: "من نصائح التأثير الحصول على ردود الفعل بسؤال الناس عن آرائهم.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التفاعل وسؤال المستمعين عن آرائهم للحصول على ردود الفعل من النصائح الثماني المهمة للتأثير."
+      },
+      {
+        id: "tf-99", num: 99, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "مبدأ الخدمة الذاتية يشمل استغلال المخلفات والطاقة المهدرة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ في مبدأ الخدمة الذاتية (رقم 20) يخدم الشيء وينظم نفسه ويستغل النفايات والمخلفات والطاقة المهدرة."
+      },
+      {
+        id: "tf-100", num: 100, type: "tf", topic: "استراتيجيات TRIZ",
+        q: "مبدأ العمل الدوري يعني استبدال العمل المتقطع بعمل مستمر.",
+        answer: 1,
+        explanation: "التصحيح: العكس؛ مبدأ العمل الدوري (رقم 16) يعني استبدال العمل المستمر بعمل متقطع أو دوري أو نبضات."
+      }
+    ];
+
+    const STORAGE_KEY = "thinking_skills_ch3_quiz_v1";
+    const MCQ_LETTERS = ["أ", "ب", "ج", "د"];
+    const TF_OPTIONS = ["صح ✔", "غلط ✘"];
+
+    let state = {
+      answers: {},
+      bookmarks: {},
+      quizMode: "instant",
+      examSubmitted: false,
+      viewMode: "list",
+      typeFilter: "all",
+      topicFilter: "all",
+      statusFilter: "all",
+      search: "",
+      perPage: 20,
+      page: 1,
+      singleIndex: 0,
+      order: QUESTIONS.map(q => q.id),
+      dark: false
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const saved = JSON.parse(raw);
+        if (saved.answers) state.answers = saved.answers;
+        if (saved.bookmarks) state.bookmarks = saved.bookmarks;
+        if (typeof saved.dark === "boolean") state.dark = saved.dark;
+      } catch (e) {
+        console.warn("Could not load saved state", e);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          answers: state.answers,
+          bookmarks: state.bookmarks,
+          dark: state.dark
+        }));
+      } catch (e) {
+        console.warn("Could not save state", e);
+      }
+    }
+
+    function normalizeArabic(str) {
+      return (str || "")
+        .replace(/[أإآ]/g, "ا")
+        .replace(/ة/g, "ه")
+        .replace(/ى/g, "ي")
+        .replace(/[\u064B-\u065F]/g, "")
+        .toLowerCase()
+        .trim();
+    }
+
+    const questionMap = Object.fromEntries(QUESTIONS.map(q => [q.id, q]));
+
+    function isGraded(qId) {
+      if (state.answers[qId] === undefined) return false;
+      if (state.quizMode === "instant") return true;
+      return state.examSubmitted;
+    }
+
+    function getFilteredQuestions() {
+      const searchNorm = normalizeArabic(state.search);
+      return state.order
+        .map(id => questionMap[id])
+        .filter(q => {
+          if (state.typeFilter !== "all" && q.type !== state.typeFilter) return false;
+          if (state.topicFilter !== "all" && q.topic !== state.topicFilter) return false;
+
+          const ans = state.answers[q.id];
+          const graded = isGraded(q.id);
+          if (state.statusFilter === "unanswered" && ans !== undefined) return false;
+          if (state.statusFilter === "correct" && (!graded || ans !== q.answer)) return false;
+          if (state.statusFilter === "wrong" && (!graded || ans === q.answer)) return false;
+          if (state.statusFilter === "bookmarked" && !state.bookmarks[q.id]) return false;
+
+          if (searchNorm) {
+            const haystack = normalizeArabic(
+              q.q + " " + (q.options ? q.options.join(" ") : "") + " " + q.explanation + " " + q.topic
+            );
+            if (!haystack.includes(searchNorm)) return false;
+          }
+          return true;
+        });
+    }
+
+    function updateStats() {
+      const total = QUESTIONS.length;
+      let answered = 0;
+      let correct = 0;
+      let wrong = 0;
+      let pending = 0;
+
+      for (const q of QUESTIONS) {
+        const ans = state.answers[q.id];
+        if (ans !== undefined) {
+          answered++;
+          if (isGraded(q.id)) {
+            if (ans === q.answer) correct++;
+            else wrong++;
+          } else {
+            pending++;
+          }
+        }
+      }
+
+      const gradedCount = correct + wrong;
+      const acc = gradedCount > 0 ? Math.round((correct / gradedCount) * 100) : 0;
+      const pctDone = Math.round((answered / total) * 100);
+
+      document.getElementById("statAnswered").textContent = `${answered} / ${total}`;
+      document.getElementById("statCorrect").textContent = correct;
+      document.getElementById("statWrong").textContent = wrong;
+      document.getElementById("statAccuracy").textContent = `${acc}%`;
+      document.getElementById("progressLabel").textContent = `الإنجاز: ${pctDone}%`;
+
+      document.getElementById("barCorrect").style.width = `${(correct / total) * 100}%`;
+      document.getElementById("barWrong").style.width = `${(wrong / total) * 100}%`;
+      document.getElementById("barPending").style.width = `${(pending / total) * 100}%`;
+
+      const bmCount = Object.values(state.bookmarks).filter(Boolean).length;
+      document.getElementById("bookmarkCount").textContent = bmCount;
+
+      const retryBtn = document.getElementById("retryWrongBtn");
+      retryBtn.style.display = wrong > 0 ? "inline-flex" : "none";
+
+      const examBanner = document.getElementById("examBanner");
+      const examBannerText = document.getElementById("examBannerText");
+      const submitExamBtn = document.getElementById("submitExamBtn");
+      if (state.quizMode === "exam") {
+        examBanner.style.display = "flex";
+        if (state.examSubmitted) {
+          examBannerText.textContent = `🎓 تم تصحيح الاختبار! نتيجتك: ${correct} صح و ${wrong} غلط من أصل ${answered} سؤال تم حله (الدقة ${acc}%).`;
+          submitExamBtn.textContent = "📝 متابعة الاختبار وإخفاء النتائج";
+        } else {
+          examBannerText.textContent = `📝 وضع الاختبار نشط: قمت بحل ${answered} سؤال حتى الآن. اضغط للتصحيح وعرض التوضيحات.`;
+          submitExamBtn.textContent = "✅ إنهاء وتصحيح الاختبار";
+        }
+      } else {
+        examBanner.style.display = "none";
+      }
+    }
+
+    function renderQuestionCard(q) {
+      const ans = state.answers[q.id];
+      const graded = isGraded(q.id);
+      const isCorrect = graded && ans === q.answer;
+      const isWrong = graded && ans !== q.answer;
+      const isBookmarked = !!state.bookmarks[q.id];
+
+      const card = document.createElement("article");
+      card.className = "q-card" + (isCorrect ? " is-correct" : isWrong ? " is-wrong" : "");
+      card.dataset.qid = q.id;
+
+      const typeLabel = q.type === "mcq" ? "اختيار من متعدد" : "صح وغلط";
+      const typeClass = q.type === "mcq" ? "type-mcq" : "type-tf";
+      const options = q.type === "mcq" ? q.options : TF_OPTIONS;
+
+      let optionsHtml = "";
+      options.forEach((optText, idx) => {
+        let cls = "opt-btn";
+        let statusIcon = "";
+
+        if (graded) {
+          if (idx === q.answer) {
+            cls += " correct";
+            statusIcon = "✔";
+          } else if (idx === ans) {
+            cls += " wrong";
+            statusIcon = "✘";
+          }
+        } else if (ans === idx) {
+          cls += " selected-exam";
+          statusIcon = "●";
+        }
+
+        const letterHtml = q.type === "mcq"
+          ? `<span class="opt-letter">${MCQ_LETTERS[idx]}</span>`
+          : "";
+
+        optionsHtml += `
+          <button class="${cls}" data-qid="${q.id}" data-opt="${idx}" ${graded ? "disabled" : ""}>
+            <span class="opt-left">
+              ${letterHtml}
+              <span>${optText}</span>
+            </span>
+            <span class="opt-status">${statusIcon}</span>
+          </button>
+        `;
+      });
+
+      let expHtml = "";
+      if (graded) {
+        const correctText = q.type === "mcq"
+          ? `${MCQ_LETTERS[q.answer]}) ${q.options[q.answer]}`
+          : TF_OPTIONS[q.answer];
+        expHtml = `
+          <div class="explanation ${isCorrect ? "ok" : "bad"}">
+            <div class="exp-title">
+              ${isCorrect ? "✔ إجابة صحيحة! أحسنت" : `✘ إجابة خاطئة — الإجابة الصحيحة هي: ${correctText}`}
+            </div>
+            <div><strong>التوضيح:</strong> ${q.explanation}</div>
+          </div>
+        `;
+      }
+
+      card.innerHTML = `
+        <div class="q-header">
+          <div style="flex:1;">
+            <div class="q-meta">
+              <span class="q-num ${q.type}">#${q.num}</span>
+              <span class="badge ${typeClass}">${typeLabel}</span>
+              <span class="badge">${q.topic}</span>
+            </div>
+            <div class="q-text">${q.q}</div>
+          </div>
+          <div class="q-actions-mini">
+            ${ans !== undefined ? `<button class="icon-btn reset-one-btn" data-qid="${q.id}" title="إعادة حل هذا السؤال">↺</button>` : ""}
+            <button class="icon-btn bookmark-btn ${isBookmarked ? "bookmarked" : ""}" data-qid="${q.id}" title="${isBookmarked ? "إزالة من المحفوظة" : "حفظ السؤال للمراجعة"}">
+              ${isBookmarked ? "★" : "☆"}
+            </button>
+          </div>
+        </div>
+        <div class="options-grid ${q.type === "tf" ? "tf-grid" : ""}">
+          ${optionsHtml}
+        </div>
+        ${expHtml}
+      `;
+
+      return card;
+    }
+
+    function render() {
+      updateStats();
+      const filtered = getFilteredQuestions();
+      const container = document.getElementById("questionsContainer");
+      const navBar = document.getElementById("navBar");
+      const keyboardHint = document.getElementById("keyboardHint");
+      container.innerHTML = "";
+
+      if (filtered.length === 0) {
+        navBar.style.display = "none";
+        keyboardHint.style.display = "none";
+        container.innerHTML = `
+          <div class="empty-state">
+            <h3>لا توجد أسئلة مطابقة للفلتر الحالي</h3>
+            <p>جرّب تغيير البحث أو اختيار «الكل» من الفلاتر أعلاه.</p>
+          </div>
+        `;
+        return;
+      }
+
+      if (state.viewMode === "single") {
+        if (state.singleIndex >= filtered.length) state.singleIndex = filtered.length - 1;
+        if (state.singleIndex < 0) state.singleIndex = 0;
+
+        const q = filtered[state.singleIndex];
+        container.appendChild(renderQuestionCard(q));
+
+        navBar.style.display = "flex";
+        keyboardHint.style.display = "block";
+        navBar.innerHTML = `
+          <button class="btn btn-outline" id="prevSingleBtn" ${state.singleIndex === 0 ? "disabled" : ""}>→ السؤال السابق</button>
+          <span style="font-weight:800; color:var(--text-muted);">السؤال ${state.singleIndex + 1} من ${filtered.length}</span>
+          <button class="btn btn-primary" id="nextSingleBtn" ${state.singleIndex >= filtered.length - 1 ? "disabled" : ""}>السؤال التالي ←</button>
+        `;
+
+        document.getElementById("prevSingleBtn").onclick = () => {
+          if (state.singleIndex > 0) { state.singleIndex--; render(); }
+        };
+        document.getElementById("nextSingleBtn").onclick = () => {
+          if (state.singleIndex < filtered.length - 1) { state.singleIndex++; render(); }
+        };
+      } else {
+        keyboardHint.style.display = "none";
+        const perPage = state.perPage;
+        const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
+        if (state.page > totalPages) state.page = totalPages;
+        if (state.page < 1) state.page = 1;
+
+        const start = (state.page - 1) * perPage;
+        const slice = filtered.slice(start, start + perPage);
+
+        const frag = document.createDocumentFragment();
+        slice.forEach(q => frag.appendChild(renderQuestionCard(q)));
+        container.appendChild(frag);
+
+        if (totalPages > 1) {
+          navBar.style.display = "flex";
+          let pagesHtml = `
+            <button class="page-btn" id="prevPageBtn" ${state.page === 1 ? "disabled" : ""}>السابق</button>
+          `;
+          for (let p = 1; p <= totalPages; p++) {
+            if (p === 1 || p === totalPages || Math.abs(p - state.page) <= 2) {
+              pagesHtml += `<button class="page-btn ${p === state.page ? "active" : ""}" data-page="${p}">${p}</button>`;
+            } else if (Math.abs(p - state.page) === 3) {
+              pagesHtml += `<span style="padding:0 4px; color:var(--text-muted);">...</span>`;
+            }
+          }
+          pagesHtml += `
+            <button class="page-btn" id="nextPageBtn" ${state.page === totalPages ? "disabled" : ""}>التالي</button>
+          `;
+
+          navBar.innerHTML = `
+            <span style="font-size:0.88rem; font-weight:700; color:var(--text-muted);">
+              عرض ${start + 1} – ${Math.min(start + perPage, filtered.length)} من ${filtered.length} سؤال
+            </span>
+            <div class="nav-pages">${pagesHtml}</div>
+          `;
+
+          document.getElementById("prevPageBtn").onclick = () => {
+            if (state.page > 1) { state.page--; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+          };
+          document.getElementById("nextPageBtn").onclick = () => {
+            if (state.page < totalPages) { state.page++; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+          };
+          navBar.querySelectorAll("[data-page]").forEach(btn => {
+            btn.onclick = () => {
+              state.page = Number(btn.dataset.page);
+              render();
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            };
+          });
+        } else {
+          navBar.style.display = "none";
+        }
+      }
+    }
+
+    function applyTheme() {
+      document.body.classList.toggle("dark", state.dark);
+      document.getElementById("themeToggle").textContent = state.dark ? "☀️ الوضع النهاري" : "🌙 الوضع الليلي";
+    }
+
+    document.getElementById("questionsContainer").addEventListener("click", (e) => {
+      const optBtn = e.target.closest(".opt-btn");
+      if (optBtn && !optBtn.disabled) {
+        const qid = optBtn.dataset.qid;
+        const optIdx = Number(optBtn.dataset.opt);
+        state.answers[qid] = optIdx;
+        saveState();
+        render();
+        return;
+      }
+
+      const bmBtn = e.target.closest(".bookmark-btn");
+      if (bmBtn) {
+        const qid = bmBtn.dataset.qid;
+        state.bookmarks[qid] = !state.bookmarks[qid];
+        if (!state.bookmarks[qid]) delete state.bookmarks[qid];
+        saveState();
+        render();
+        return;
+      }
+
+      const resetOne = e.target.closest(".reset-one-btn");
+      if (resetOne) {
+        const qid = resetOne.dataset.qid;
+        delete state.answers[qid];
+        saveState();
+        render();
+      }
+    });
+
+    document.getElementById("typeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#typeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.typeFilter = btn.dataset.type;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("quizModeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#quizModeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.quizMode = btn.dataset.mode;
+      if (state.quizMode === "exam") {
+        state.examSubmitted = false;
+      }
+      render();
+    });
+
+    document.getElementById("viewModeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#viewModeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.viewMode = btn.dataset.view;
+      document.getElementById("perPageSelect").style.display = state.viewMode === "list" ? "block" : "none";
+      render();
+    });
+
+    document.getElementById("statusPills").addEventListener("click", (e) => {
+      const pill = e.target.closest(".pill");
+      if (!pill) return;
+      document.querySelectorAll("#statusPills .pill").forEach(p => p.classList.remove("active"));
+      pill.classList.add("active");
+      state.statusFilter = pill.dataset.status;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("topicFilter").addEventListener("change", (e) => {
+      state.topicFilter = e.target.value;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("perPageSelect").addEventListener("change", (e) => {
+      state.perPage = Number(e.target.value);
+      state.page = 1;
+      render();
+    });
+
+    document.getElementById("submitExamBtn").addEventListener("click", () => {
+      state.examSubmitted = !state.examSubmitted;
+      render();
+    });
+
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      state.dark = !state.dark;
+      applyTheme();
+      saveState();
+    });
+
+    document.getElementById("shuffleBtn").addEventListener("click", () => {
+      for (let i = state.order.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [state.order[i], state.order[j]] = [state.order[j], state.order[i]];
+      }
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("retryWrongBtn").addEventListener("click", () => {
+      const wrongIds = QUESTIONS
+        .filter(q => isGraded(q.id) && state.answers[q.id] !== q.answer)
+        .map(q => q.id);
+      if (wrongIds.length === 0) return;
+
+      wrongIds.forEach(id => delete state.answers[id]);
+      saveState();
+
+      state.statusFilter = "unanswered";
+      document.querySelectorAll("#statusPills .pill").forEach(p => {
+        p.classList.toggle("active", p.dataset.status === "unanswered");
+      });
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      if (!confirm("هل تريد مسح جميع إجاباتك والبدء من جديد؟")) return;
+      state.answers = {};
+      state.examSubmitted = false;
+      state.order = QUESTIONS.map(q => q.id);
+      state.page = 1;
+      state.singleIndex = 0;
+      saveState();
+      render();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (state.viewMode !== "single") return;
+      if (document.activeElement && ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+
+      const filtered = getFilteredQuestions();
+      if (!filtered.length) return;
+      const q = filtered[state.singleIndex];
+
+      if (e.key === "ArrowLeft") {
+        if (state.singleIndex < filtered.length - 1) { state.singleIndex++; render(); }
+      } else if (e.key === "ArrowRight") {
+        if (state.singleIndex > 0) { state.singleIndex--; render(); }
+      } else if (!isGraded(q.id)) {
+        const maxOpts = q.type === "mcq" ? 4 : 2;
+        const num = Number(e.key);
+        if (num >= 1 && num <= maxOpts) {
+          state.answers[q.id] = num - 1;
+          saveState();
+          render();
+        }
+      }
+    });
+
+    loadState();
+    applyTheme();
+    render();
+  </script>
+</body>
+</html>

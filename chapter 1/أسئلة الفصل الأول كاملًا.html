@@ -1,0 +1,2701 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بنك أسئلة التفكير ومهاراته — ٢٠٠ سؤال تفاعلي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --surface-soft: #f8f9fc;
+      --text: #1e2433;
+      --text-muted: #5c667a;
+      --border: #e2e8f0;
+      --primary: #5b3cc4;
+      --primary-hover: #492da8;
+      --primary-soft: #f0ecff;
+      --teal: #0f9d8a;
+      --teal-soft: #e6f7f4;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --success-border: #22c55e;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --danger-border: #ef4444;
+      --warning: #b45309;
+      --warning-bg: #fef3c7;
+      --shadow: 0 4px 20px rgba(30, 36, 51, 0.06);
+      --radius: 16px;
+    }
+
+    body.dark {
+      --bg: #0f1320;
+      --surface: #181e2e;
+      --surface-soft: #1f273b;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #2b354f;
+      --primary: #8b6eff;
+      --primary-hover: #a28bff;
+      --primary-soft: rgba(139, 110, 255, 0.16);
+      --teal: #2dd4bf;
+      --teal-soft: rgba(45, 212, 191, 0.14);
+      --success: #4ade80;
+      --success-bg: rgba(34, 197, 94, 0.16);
+      --success-border: #22c55e;
+      --danger: #f87171;
+      --danger-bg: rgba(239, 68, 68, 0.16);
+      --danger-border: #ef4444;
+      --warning: #fbbf24;
+      --warning-bg: rgba(251, 191, 36, 0.14);
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+      transition: background 0.25s ease, color 0.25s ease;
+      padding-bottom: 60px;
+    }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(135deg, #3b248a 0%, #5b3cc4 55%, #0f9d8a 100%);
+      color: #fff;
+      padding: 28px 20px 34px;
+      box-shadow: 0 8px 30px rgba(59, 36, 138, 0.22);
+    }
+
+    .hero-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hero-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .hero p {
+      opacity: 0.92;
+      font-size: 0.95rem;
+      margin-top: 2px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.88rem;
+      border: 1px solid transparent;
+      border-radius: 11px;
+      padding: 8px 14px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-danger-soft {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border-color: transparent;
+    }
+    .btn-danger-soft:hover {
+      border-color: var(--danger-border);
+    }
+
+    .btn-success {
+      background: var(--teal);
+      color: #fff;
+    }
+    .btn-success:hover {
+      filter: brightness(0.92);
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: -18px auto 0;
+      padding: 0 16px;
+    }
+
+    /* Sticky Stats Dashboard */
+    .stats-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      position: sticky;
+      top: 10px;
+      z-index: 30;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .stat-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 12px;
+      text-align: center;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .stat-value {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-top: 1px;
+    }
+
+    .stat-value.ok { color: var(--success); }
+    .stat-value.bad { color: var(--danger); }
+    .stat-value.accent { color: var(--primary); }
+
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .progress-track {
+      flex: 1;
+      height: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      display: flex;
+    }
+
+    .progress-correct {
+      background: #22c55e;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-wrong {
+      background: #ef4444;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-pending {
+      background: var(--primary);
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-text {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    /* Controls Panel */
+    .controls-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .tabs-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tab-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: var(--surface-soft);
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .tab-btn {
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 7px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(91, 60, 196, 0.25);
+    }
+
+    .mode-switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .filters-row {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr auto;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .input, .select {
+      font-family: inherit;
+      font-size: 0.9rem;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 9px 13px;
+      outline: none;
+      width: 100%;
+      transition: border-color 0.2s ease;
+    }
+
+    .input:focus, .select:focus {
+      border-color: var(--primary);
+    }
+
+    .status-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .pills-left, .pills-right {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .pill {
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .pill.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    /* Exam Banner */
+    .exam-banner {
+      background: var(--warning-bg);
+      color: var(--warning);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    /* Question Card */
+    .questions-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .q-card.is-correct {
+      border-right: 5px solid var(--success-border);
+    }
+
+    .q-card.is-wrong {
+      border-right: 5px solid var(--danger-border);
+    }
+
+    .q-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .q-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 28px;
+      padding: 0 9px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .q-num.mcq { background: var(--primary); }
+    .q-num.tf { background: var(--teal); }
+
+    .badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .badge.type-mcq {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: transparent;
+    }
+
+    .badge.type-tf {
+      background: var(--teal-soft);
+      color: var(--teal);
+      border-color: transparent;
+    }
+
+    .q-text {
+      font-size: 1.07rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .q-actions-mini {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      transition: all 0.18s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .icon-btn.bookmarked {
+      background: var(--warning-bg);
+      color: #d97706;
+      border-color: #f59e0b;
+    }
+
+    /* Options Grid */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .options-grid.tf-grid {
+      grid-template-columns: repeat(2, minmax(120px, 220px));
+    }
+
+    .opt-btn {
+      font-family: inherit;
+      text-align: right;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: all 0.18s ease;
+      line-height: 1.55;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      transform: translateY(-1px);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .opt-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .opt-btn.selected-exam {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .opt-btn.correct {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .opt-btn.correct .opt-letter {
+      background: var(--success-border);
+      color: #fff;
+      border-color: var(--success-border);
+    }
+
+    .opt-btn.wrong {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+      color: var(--danger);
+      font-weight: 700;
+    }
+
+    .opt-btn.wrong .opt-letter {
+      background: var(--danger-border);
+      color: #fff;
+      border-color: var(--danger-border);
+    }
+
+    .opt-status {
+      font-size: 1.05rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Explanation Box */
+    .explanation {
+      margin-top: 14px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      line-height: 1.75;
+      animation: fadeIn 0.22s ease;
+    }
+
+    .explanation.ok {
+      background: var(--success-bg);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: var(--text);
+    }
+
+    .explanation.bad {
+      background: var(--danger-bg);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: var(--text);
+    }
+
+    .exp-title {
+      font-weight: 800;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .explanation.ok .exp-title { color: var(--success); }
+    .explanation.bad .exp-title { color: var(--danger); }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Pagination & Focus Navigation */
+    .nav-bar {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .nav-pages {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .page-btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.85rem;
+      min-width: 36px;
+      height: 36px;
+      padding: 0 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .page-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .page-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 46px 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .empty-state h3 {
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .keyboard-hint {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .filters-row {
+        grid-template-columns: 1fr;
+      }
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+      .options-grid.tf-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .stats-card {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-title-wrap">
+        <div class="hero-icon">🧠</div>
+        <div>
+          <h1>بنك أسئلة الفصل الأول: التفكير ومهاراته</h1>
+          <p>٢٠٠ سؤال تفاعلي (١٠٠ اختيار من متعدد + ١٠٠ صح وغلط) مع التصحيح الفوري وتوضيح كل إجابة</p>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-glass" id="themeToggle" title="تبديل الوضع الليلي والنهاري">🌙 الوضع الليلي</button>
+        <button class="btn btn-glass" id="shuffleBtn" title="خلط ترتيب الأسئلة">🔀 ترتيب عشوائي</button>
+        <button class="btn btn-glass" id="resetBtn" title="مسح جميع الإجابات والبدء من جديد">🔄 بدء من جديد</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Live Stats Dashboard -->
+    <section class="stats-card">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">تم الحل</div>
+          <div class="stat-value accent" id="statAnswered">0 / 200</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات صحيحة ✔</div>
+          <div class="stat-value ok" id="statCorrect">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات خاطئة ✘</div>
+          <div class="stat-value bad" id="statWrong">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">نسبة الدقة</div>
+          <div class="stat-value" id="statAccuracy">0%</div>
+        </div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-track">
+          <div class="progress-correct" id="barCorrect" style="width:0%"></div>
+          <div class="progress-wrong" id="barWrong" style="width:0%"></div>
+          <div class="progress-pending" id="barPending" style="width:0%"></div>
+        </div>
+        <div class="progress-text" id="progressLabel">الإنجاز: 0%</div>
+      </div>
+    </section>
+
+    <!-- Controls Panel -->
+    <section class="controls-card">
+      <div class="tabs-row">
+        <div class="tab-group" id="typeTabs">
+          <button class="tab-btn active" data-type="all">الكل (200)</button>
+          <button class="tab-btn" data-type="mcq">اختيار من متعدد (100)</button>
+          <button class="tab-btn" data-type="tf">صح وغلط (100)</button>
+        </div>
+
+        <div class="mode-switch">
+          <div class="tab-group" id="quizModeTabs">
+            <button class="tab-btn active" data-mode="instant">⚡ تصحيح فوري</button>
+            <button class="tab-btn" data-mode="exam">📝 وضع الاختبار</button>
+          </div>
+          <div class="tab-group" id="viewModeTabs">
+            <button class="tab-btn active" data-view="list">📋 قائمة</button>
+            <button class="tab-btn" data-view="single">🎯 سؤال بسؤال</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filters-row">
+        <input type="text" id="searchInput" class="input" placeholder="🔍 ابحث في الأسئلة أو التوضيحات (مثال: ديكارت، التجريد، كوهلر)..." />
+        <select id="topicFilter" class="select">
+          <option value="all">📚 كل موضوعات الفصل</option>
+          <option value="ماهية التفكير">١. ماهية التفكير</option>
+          <option value="الخصائص والمستويات">٢. الخصائص والمستويات</option>
+          <option value="المزايا والأدوات">٣. المزايا والأدوات</option>
+          <option value="الضرورة والبواعث">٤. الضرورة والبواعث</option>
+          <option value="المعوقات">٥. معوقات التفكير السليم</option>
+          <option value="المعلم والبيئة">٦. المعلم والبيئة</option>
+          <option value="أنماط التفكير">٧. أنماط التفكير وأشكاله</option>
+        </select>
+        <select id="perPageSelect" class="select" style="width:auto; min-width: 140px;">
+          <option value="10">10 أسئلة / صفحة</option>
+          <option value="20" selected>20 سؤالاً / صفحة</option>
+          <option value="50">50 سؤالاً / صفحة</option>
+          <option value="200">عرض الكل</option>
+        </select>
+      </div>
+
+      <div class="status-pills">
+        <div class="pills-left" id="statusPills">
+          <button class="pill active" data-status="all">الكل</button>
+          <button class="pill" data-status="unanswered">لم يُحل بعد</button>
+          <button class="pill" data-status="correct">الصحيحة ✔</button>
+          <button class="pill" data-status="wrong">الخاطئة ✘</button>
+          <button class="pill" data-status="bookmarked">المحفوظة ⭐ (<span id="bookmarkCount">0</span>)</button>
+        </div>
+        <div class="pills-right">
+          <button class="btn btn-danger-soft" id="retryWrongBtn" style="display:none;">🔁 إعادة حل الأخطاء فقط</button>
+        </div>
+      </div>
+
+      <div class="exam-banner" id="examBanner" style="display:none;">
+        <span id="examBannerText">📝 أنت الآن في وضع الاختبار: اختر إجاباتك أولاً دون ظهور النتيجة، ثم اضغط على زر التصحيح.</span>
+        <button class="btn btn-success" id="submitExamBtn">✅ إنهاء وتصحيح الاختبار</button>
+      </div>
+    </section>
+
+    <!-- Questions Area -->
+    <section id="questionsContainer" class="questions-list"></section>
+
+    <!-- Pagination / Single Navigation -->
+    <section id="navBar" class="nav-bar" style="display:none;"></section>
+    <div id="keyboardHint" class="keyboard-hint" style="display:none;">
+      اختصارات لوحة المفاتيح في وضع السؤال الواحد: الأسهم يمين/يسار للتنقل بين الأسئلة، والأرقام 1-4 لاختيار الإجابة.
+    </div>
+  </main>
+
+  <script>
+    const QUESTIONS = [
+      // ==================== ١٠٠ سؤال اختيار من متعدد ====================
+      {
+        id: "mcq-1", num: 1, type: "mcq", topic: "ماهية التفكير",
+        q: "يمثل التفكير من أشكال السلوك الإنساني:",
+        options: ["أقل الأشكال أهمية", "أعقد الأشكال", "شكلاً غريزياً", "أبسط الأشكال"],
+        answer: 1,
+        explanation: "يُعد التفكير أعقد أشكال السلوك الإنساني ويقع في أعلى مراتب النشاط العقلي، وهو نعمة إلهية خصّ الله بها البشر دون غيرهم."
+      },
+      {
+        id: "mcq-2", num: 2, type: "mcq", topic: "ماهية التفكير",
+        q: "التفكير هو نتاج:",
+        options: ["القلب", "الدماغ", "العادات", "الحواس فقط"],
+        answer: 1,
+        explanation: "التفكير نشاط أو سلوك ذهني يصدر عن الدماغ استجابةً لمثيرات تستقبلها الحواس الخمس وغيرها، فهو نتاج الدماغ."
+      },
+      {
+        id: "mcq-3", num: 3, type: "mcq", topic: "ماهية التفكير",
+        q: "الاتجاه الذي يرى التفكير استجابة لمثيرات محددة هو:",
+        options: ["البرجماتي", "المعرفي", "الرواقي", "السلوكي الشرطي"],
+        answer: 3,
+        explanation: "يرى الاتجاه السلوكي الشرطي أن التفكير استجابة محددة لمثيرات محددة، ويستمر بسبب التعزيز الذي يلي تلك الاستجابة."
+      },
+      {
+        id: "mcq-4", num: 4, type: "mcq", topic: "ماهية التفكير",
+        q: "ما يحدد استمرار الفكر عند الاتجاه السلوكي الشرطي هو:",
+        options: ["التعزيز الذي يليه", "الذكاء", "الوراثة", "البنى المعرفية"],
+        answer: 0,
+        explanation: "وفقاً للاتجاه السلوكي الشرطي، فإن التعزيز الذي يلي الاستجابة هو ما يحدد استمرار الفكر وتكراره."
+      },
+      {
+        id: "mcq-5", num: 5, type: "mcq", topic: "ماهية التفكير",
+        q: "الاتجاه الذي يرى التفكير عملية إجرائية يبادر بها الفرد هو:",
+        options: ["السلوكي الشرطي", "المعرفي", "السلوكي الإجرائي", "البرجماتي"],
+        answer: 2,
+        explanation: "يرى الاتجاه السلوكي الإجرائي أن التفكير عملية ذهنية إجرائية يبادر بها الفرد فيجد استجابة (كحل مشكلة أو إجابة سؤال)، ويكررها التعزيز الخارجي ثم يصبح ذاتياً."
+      },
+      {
+        id: "mcq-6", num: 6, type: "mcq", topic: "ماهية التفكير",
+        q: "الاتجاه الذي يركز على البنى المعرفية التي طورها الفرد هو:",
+        options: ["السلوكي الشرطي", "المعرفي", "البرجماتي", "السلوكي الإجرائي"],
+        answer: 1,
+        explanation: "يرى الاتجاه المعرفي أن الأفراد مختلفون، وأن مستوى العمل الذهني يتحدد بالبنى المعرفية والخبرات ومستوى العمليات الذهنية والاستراتيجيات والزمن."
+      },
+      {
+        id: "mcq-7", num: 7, type: "mcq", topic: "ماهية التفكير",
+        q: "يرى دي بونو (De Bono) أن التفكير:",
+        options: ["استجابة شرطية فقط", "مهارة عملية يمارس بها الفرد ذكاءه بالاعتماد على الخبرة", "صفة وراثية ثابتة", "نوع من أحلام اليقظة"],
+        answer: 1,
+        explanation: "يعرّف دي بونو التفكير بأنه مهارة عملية يمارس بها الفرد ذكاءه اعتماداً على الخبرة، أو اكتشاف متبصر للخبرة للوصول إلى هدف."
+      },
+      {
+        id: "mcq-8", num: 8, type: "mcq", topic: "ماهية التفكير",
+        q: "يرى ديوي (Dewey) أن التفكير:",
+        options: ["عملية لا إرادية", "الأداة الصالحة لمعالجة المشاكل والتغلب عليها", "استرجاع للمعلومات فقط", "خيال لا فائدة منه"],
+        answer: 1,
+        explanation: "يرى جون ديوي أن التفكير هو الأداة الصالحة لمعالجة المشكلات والتغلب عليها."
+      },
+      {
+        id: "mcq-9", num: 9, type: "mcq", topic: "ماهية التفكير",
+        q: "يرى ماير (Mayer) أن التفكير قد يحدث عندما:",
+        options: ["يحفظ دون فهم", "ينام الفرد", "يقوم الفرد بحل مشكلة تصادفه", "يقلد الآخرين"],
+        answer: 2,
+        explanation: "يرى ماير أن التفكير قد يحدث عندما يقوم الفرد بحل مشكلة تصادفه."
+      },
+      {
+        id: "mcq-10", num: 10, type: "mcq", topic: "ماهية التفكير",
+        q: "الاتجاه الذي يرى أن قيمة الأفكار في نتائجها النافعة هو:",
+        options: ["السلوكي الشرطي", "البرجماتي", "المعرفي", "الرواقي"],
+        answer: 1,
+        explanation: "يرى الاتجاه البرجماتي أن الفكرة التي لا تُطبّق مجرد وهم، وأن قيمة الأفكار تكمن في نتائجها العملية النافعة."
+      },
+      {
+        id: "mcq-11", num: 11, type: "mcq", topic: "ماهية التفكير",
+        q: "من أدوات التفكير التي ذكرت في تعريفه:",
+        options: ["النوم", "الأدوية", "الصور الذهنية والألفاظ والأرقام", "الغرائز"],
+        answer: 2,
+        explanation: "أدوات التفكير تشمل: الصور الذهنية، المعاني، الألفاظ، الأرقام، الذكريات، الإشارات والتعبيرات، الخرائط، العلامات الموسيقية، والصيغ الرياضية."
+      },
+      {
+        id: "mcq-12", num: 12, type: "mcq", topic: "ماهية التفكير",
+        q: "يتصف الفصام بوجود:",
+        options: ["أوهام وهلاوس", "دقة في الملاحظة", "مرونة في التفكير", "ذكاء مرتفع دائماً"],
+        answer: 0,
+        explanation: "قد يضطرب التفكير كما يحدث في مرض الفصام أو المرض العقلي المصحوب بأوهام وهلاوس."
+      },
+      {
+        id: "mcq-13", num: 13, type: "mcq", topic: "ماهية التفكير",
+        q: "التفكير الذي يعتمد على الأفكار الجاهزة والعادات هو:",
+        options: ["التفكير الناقد", "التفكير النمطي", "التفكير العلمي", "التفكير الإبداعي"],
+        answer: 1,
+        explanation: "التفكير النمطي يعتمد على أفكار جاهزة مصدرها العادات والتقاليد والموروثات الثقافية أو الدينية دون فحص أسبابها."
+      },
+      {
+        id: "mcq-14", num: 14, type: "mcq", topic: "ماهية التفكير",
+        q: "التفكير النمطي يتسم بـ:",
+        options: ["الأصالة", "الجمود الفكري", "الطلاقة", "المرونة"],
+        answer: 1,
+        explanation: "يتسم التفكير النمطي بالجمود الفكري (الصلابة)، أي إبقاء الحالات الجديدة على وضعها السابق وعدم تغيير الحل."
+      },
+      {
+        id: "mcq-15", num: 15, type: "mcq", topic: "ماهية التفكير",
+        q: "عكس الجمود في التفكير هو:",
+        options: ["مرونة التفكير", "تقليد الآخرين", "نمطية التفكير", "صلابة التفكير"],
+        answer: 0,
+        explanation: "الجمود والصلابة يعنيان النمطية وعدم التغيير، وعكسهما تماماً هو مرونة التفكير والقدرة على إيجاد بدائل جديدة."
+      },
+      {
+        id: "mcq-16", num: 16, type: "mcq", topic: "الخصائص والمستويات",
+        q: "من خصائص التفكير أنه:",
+        options: ["بلا غاية", "سلوك غير مرئي أو ملموس", "صفة مشتركة بين كل المخلوقات", "سلوك يمكن لمسه"],
+        answer: 1,
+        explanation: "من خصائص التفكير السبع أنه نشاط ذهني غير مرئي أو ملموس يحدث داخل الدماغ، وله غاية، وهو صفة خاصة بالبشر."
+      },
+      {
+        id: "mcq-17", num: 17, type: "mcq", topic: "الخصائص والمستويات",
+        q: "يستدل على التفكير من:",
+        options: ["لون البشرة", "طول الفرد", "السلوك الظاهر", "وزن الدماغ"],
+        answer: 2,
+        explanation: "بما أن التفكير عملية ذهنية غير مرئية داخل الدماغ، فإننا نستدل عليه من خلال السلوك الظاهر والنتائج المكتوبة أو المنطوقة."
+      },
+      {
+        id: "mcq-18", num: 18, type: "mcq", topic: "الخصائص والمستويات",
+        q: "غاية التفكير هي:",
+        options: ["مساعدة الفرد على فهم الموقف والتعامل معه", "تجنب كل قرار", "تقليد الآخرين", "إضاعة الوقت"],
+        answer: 0,
+        explanation: "التفكير نشاط قصدي وموجه له غاية واضحة، وهي مساعدة الفرد على فهم الموقف أو الخبرة والتعامل معه بفاعلية."
+      },
+      {
+        id: "mcq-19", num: 19, type: "mcq", topic: "الخصائص والمستويات",
+        q: "مستويا التفكير من حيث الصعوبة والتجريد هما:",
+        options: ["أساسي ومركب", "علمي وخرافي", "فعال ومنتج", "أيمن وأيسر"],
+        answer: 0,
+        explanation: "ينقسم التفكير من حيث درجة الصعوبة والتجريد إلى مستويين: التفكير الأساسي والتفكير المركب."
+      },
+      {
+        id: "mcq-20", num: 20, type: "mcq", topic: "الخصائص والمستويات",
+        q: "من مهارات التفكير الأساسي:",
+        options: ["إصدار حكم بمعايير متعددة", "تقديم حلول مركبة", "تأسيس معنى للموقف", "الملاحظة والمقارنة والتصنيف"],
+        answer: 3,
+        explanation: "يشمل التفكير الأساسي المعرفة وطرق اكتسابها وتذكرها، ومهارات الملاحظة والمقارنة والتصنيف، أما باقي الخيارات فمن خصائص التفكير المركب."
+      },
+      {
+        id: "mcq-21", num: 21, type: "mcq", topic: "الخصائص والمستويات",
+        q: "من خصائص التفكير المركب:",
+        options: ["له حل واحد محفوظ", "يحدد خط سيره دون تحليل المشكلة", "لا يحتاج إلى مجهود", "يشتمل على حلول مركبة أو متعددة"],
+        answer: 3,
+        explanation: "التفكير المركب يحتاج مجهوداً، ولا يتحدد خط سيره بمعزل عن تحليل المشكلة، ويمتاز بحلول مركبة أو متعددة وإصدار أحكام بمعايير متعددة."
+      },
+      {
+        id: "mcq-22", num: 22, type: "mcq", topic: "الخصائص والمستويات",
+        q: "التفكير الذي يدور حول أشياء محسوسة ومشخصة هو المستوى:",
+        options: ["التصويري", "المبادئ", "الحسي", "المجرد"],
+        answer: 2,
+        explanation: "المستوى الحسي هو المستوى الأول (تفكير الأطفال)، ويدور حول الأشياء المحسوسة والمشخصة ولا يصل إلى الأفكار العامة."
+      },
+      {
+        id: "mcq-23", num: 23, type: "mcq", topic: "الخصائص والمستويات",
+        q: "المستوى التصويري يظهر عند الأطفال من خلال:",
+        options: ["الجدل الفلسفي", "القوانين العلمية", "المعادلات الرياضية", "الألعاب الإيهامية"],
+        answer: 3,
+        explanation: "المستوى التصويري أكثر شيوعاً عند الأطفال ويظهر في الألعاب الإيهامية وأحلام اليقظة، وقد يستخدمه الراشدون أحياناً لحل بعض المشكلات."
+      },
+      {
+        id: "mcq-24", num: 24, type: "mcq", topic: "الخصائص والمستويات",
+        q: "المستوى المجرد يعتمد على:",
+        options: ["اللمس فقط", "التقليد", "معاني الأشياء وما يقابلها من ألفاظ وأرقام", "الأشياء المجسمة"],
+        answer: 2,
+        explanation: "المستوى المجرد أرقى من المستوى التصويري، ويعتمد على معاني الأشياء وما يقابلها من ألفاظ وأرقام بدلاً من المحسوسات."
+      },
+      {
+        id: "mcq-25", num: 25, type: "mcq", topic: "الخصائص والمستويات",
+        q: "يتقدم التفكير المجرد بتقدم:",
+        options: ["وزن الفرد", "طول الفرد", "اللغة عند الفرد", "عدد أصدقائه"],
+        answer: 2,
+        explanation: "لأن التفكير المجرد يعتمد على الألفاظ والمعاني والرموز، فإنه ينمو ويتقدم بتقدم اللغة عند الفرد."
+      },
+      {
+        id: "mcq-26", num: 26, type: "mcq", topic: "الخصائص والمستويات",
+        q: "التفكير الذي يتبع منهجية سليمة ومعلومات دقيقة وكافية هو:",
+        options: ["الفاعل", "المتسرع", "الخرافي", "غير الفاعل"],
+        answer: 0,
+        explanation: "التفكير الفاعل يعتمد على منهجية سليمة ومعلومات دقيقة وكافية ومصادر موثوقة ويحتاج إلى تدريب."
+      },
+      {
+        id: "mcq-27", num: 27, type: "mcq", topic: "الخصائص والمستويات",
+        q: "من سمات التفكير غير الفاعل:",
+        options: ["الموضوعية", "التمهل في إصدار الأحكام", "إصدار أحكام متسرعة", "البحث عن البدائل"],
+        answer: 2,
+        explanation: "التفكير غير الفاعل غير منهجي، ويقوم على افتراضات باطلة واستنتاجات غير مبررة وأحكام متسرعة وتضليل وتطرف."
+      },
+      {
+        id: "mcq-28", num: 28, type: "mcq", topic: "الخصائص والمستويات",
+        q: "من قابليات التفكير الفاعل:",
+        options: ["الاستعداد لتعديل المواقف والقرارات عند الحاجة", "التمسك بالرأي دائماً", "الذاتية", "فرض الرأي"],
+        answer: 0,
+        explanation: "يتسم التفكير الفاعل بالموضوعية والحياد والاستعداد لتعديل المواقف والقرارات عند ظهور معطيات أو أدلة جديدة."
+      },
+      {
+        id: "mcq-29", num: 29, type: "mcq", topic: "المزايا والأدوات",
+        q: "من مزايا التفكير أنه يعين الإنسان على:",
+        options: ["التنبؤ بالمستقبل والاستعداد له", "الوقوع في الأخطار", "الاستغناء عن الآخرين", "إلغاء خبرات الماضي"],
+        answer: 0,
+        explanation: "من مزايا التفكير استخدام الرموز في استعراض الماضي والانتفاع به، والتنبؤ بالمستقبل والاستعداد له، والتبصر في العواقب."
+      },
+      {
+        id: "mcq-30", num: 30, type: "mcq", topic: "المزايا والأدوات",
+        q: "من أدوات التفكير:",
+        options: ["التطرف", "الغرور", "الاسترجاع", "التحيز"],
+        answer: 2,
+        explanation: "أدوات التفكير الأربع هي: الاسترجاع، الأفكار العامة والمعاني الكلية، التجريد، واللغة. أما التطرف والغرور والتحيز فمن معوقات التفكير."
+      },
+      {
+        id: "mcq-31", num: 31, type: "mcq", topic: "المزايا والأدوات",
+        q: "الصور الذهنية التي تتخيل بها رائحة الوردة هي صورة:",
+        options: ["بصرية", "شمية", "سمعية", "لمسية"],
+        answer: 1,
+        explanation: "تخيّل شذى الوردة ورائحتها يُصنف ضمن الصور الذهنية الشمية المرتبطة بحاسة الشم."
+      },
+      {
+        id: "mcq-32", num: 32, type: "mcq", topic: "المزايا والأدوات",
+        q: "تخيل طعم الموزة صورة:",
+        options: ["لمسية", "ذوقية", "بصرية", "شمية"],
+        answer: 1,
+        explanation: "تخيّل طعم الموزة يُعد صورة ذهنية ذوقية مرتبطة بحاسة التذوق."
+      },
+      {
+        id: "mcq-33", num: 33, type: "mcq", topic: "المزايا والأدوات",
+        q: "تخيل ملمس جلد القط صورة:",
+        options: ["سمعية", "شمية", "لمسية", "ذوقية"],
+        answer: 2,
+        explanation: "تصور ملمس جلد القط يُعد صورة ذهنية لمسية مرتبطة بحاسة اللمس."
+      },
+      {
+        id: "mcq-34", num: 34, type: "mcq", topic: "المزايا والأدوات",
+        q: "تخيل نفسك تنحني لالتقاط شيء صورة:",
+        options: ["بصرية فقط", "ذوقية", "سمعية", "حسية حركية"],
+        answer: 3,
+        explanation: "تصور انحنائك وحركة جسمك لالتقاط شيء هو مثال على الصورة الذهنية الحسية الحركية."
+      },
+      {
+        id: "mcq-35", num: 35, type: "mcq", topic: "المزايا والأدوات",
+        q: "سماع صوت صديقك الغائب في ذهنك صورة:",
+        options: ["سمعية", "لمسية", "بصرية", "شمية"],
+        answer: 0,
+        explanation: "استحضار صوت صديقك الغائب في ذهنك هو صورة ذهنية سمعية مرتبطة بحاسة السمع."
+      },
+      {
+        id: "mcq-36", num: 36, type: "mcq", topic: "المزايا والأدوات",
+        q: "الحديث الداخلي الذي يجريه الفرد مع نفسه يسمى:",
+        options: ["التجريد", "الاستبصار", "الكلام الباطن", "التعميم"],
+        answer: 2,
+        explanation: "الكلام الباطن هو حديث داخلي يأمر فيه الفرد نفسه وينقدها وينصحها، ويظهر كتغذية راجعة إيجابية أو سلبية وأثناء القراءة الصامتة والكتابة."
+      },
+      {
+        id: "mcq-37", num: 37, type: "mcq", topic: "المزايا والأدوات",
+        q: "المعنى السيكولوجي هو معنى:",
+        options: ["يتفق عليه الجميع", "خالٍ من الصور الحسية", "ذاتي مثقل بالمشاعر والذكريات", "موضوعي محدد"],
+        answer: 2,
+        explanation: "المعنى السيكولوجي معنى ذاتي خاص بكل فرد ومثقل بالصور والمشاعر والذكريات، عكس المعنى المنطقي الموضوعي."
+      },
+      {
+        id: "mcq-38", num: 38, type: "mcq", topic: "المزايا والأدوات",
+        q: "المعنى المنطقي هو:",
+        options: ["مليء بالذكريات", "يختلف حسب المزاج", "ذاتي خاص", "موضوعي محدد"],
+        answer: 3,
+        explanation: "المعنى المنطقي هو المعنى الموضوعي المحدد والمتفق عليه علمياً والذي يحاول المعلم تحديده وتوضيحه."
+      },
+      {
+        id: "mcq-39", num: 39, type: "mcq", topic: "المزايا والأدوات",
+        q: "يعتمد الأطفال في اكتساب المعاني على عمليتي:",
+        options: ["التنبؤ والتحليل", "التعميم والتمييز", "الاستنباط والتجريب", "النقد والتقويم"],
+        answer: 1,
+        explanation: "يكتسب الأطفال المعاني بالتعميم أولاً (يسمي كل حيوان ذي فراء قطاً)، ثم يتعلم التمييز تدريجياً بين الفئات."
+      },
+      {
+        id: "mcq-40", num: 40, type: "mcq", topic: "المزايا والأدوات",
+        q: "عزل صفة مشتركة عن باقي الصفات يسمى:",
+        options: ["الكلام الباطن", "التجريد", "التعميم", "الاسترجاع"],
+        answer: 1,
+        explanation: "التجريد (Abstract) هو عزل صفة مشتركة عن باقي الصفات (مثل صفة «شقراء» في فتاة)، ولا يتم إلا باللغة والرموز."
+      },
+      {
+        id: "mcq-41", num: 41, type: "mcq", topic: "المزايا والأدوات",
+        q: "تبدأ عملية اكتساب المعاني بـ:",
+        options: ["المفردات المحسوسة", "النظريات", "الأفكار المجردة", "القوانين"],
+        answer: 0,
+        explanation: "تبدأ عملية التجريد واكتساب المعاني بالمفردات المحسوسة وتنتهي بالأفكار العامة والمجردة (من طعم الحلو إلى معنى العذوبة)."
+      },
+      {
+        id: "mcq-42", num: 42, type: "mcq", topic: "المزايا والأدوات",
+        q: "ترجمان الفكر ووسيلة التفاهم بين البشر هي:",
+        options: ["العاطفة", "الذاكرة", "الحواس", "اللغة"],
+        answer: 3,
+        explanation: "اللغة هي الأداة الرابعة للتفكير، وهي ترجمان الفكر ووسيلة التفاهم ونقل التراث، وتحفظ المعاني وتسهل تذكرها."
+      },
+      {
+        id: "mcq-43", num: 43, type: "mcq", topic: "المزايا والأدوات",
+        q: "اللغة قد تحجب الفكر الواضح عندما تكون:",
+        options: ["دقيقة", "بسيطة", "مبهمة وغامضة", "محددة"],
+        answer: 2,
+        explanation: "على الرغم من أهمية اللغة في حفظ المعاني، فإنها قد تحجب الفكر وتعوقه إذا كانت مبهمة أو غامضة أو ملتوية أو جوفاء."
+      },
+      {
+        id: "mcq-44", num: 44, type: "mcq", topic: "الضرورة والبواعث",
+        q: "صاحب مقولة «أنا أفكر فأنا موجود» هو:",
+        options: ["ديكارت", "ديوي", "سقراط", "دي بونو"],
+        answer: 0,
+        explanation: "الفيلسوف ديكارت هو صاحب المقولة الشهيرة «أنا أفكر فأنا موجود»، وهو من شبّه العقل بسفط تفاح فيه الصالح والرديء."
+      },
+      {
+        id: "mcq-45", num: 45, type: "mcq", topic: "الضرورة والبواعث",
+        q: "الذي لُقّب بقابلة العقول هو:",
+        options: ["ماير", "ديكارت", "كوهلر", "سقراط"],
+        answer: 3,
+        explanation: "لُقّب سقراط بـ«قابلة العقول» لأنه علّم الناس كيف يفكرون ويستخرجون المعرفة من عقولهم، ودفع حياته ثمناً لتفكيره."
+      },
+      {
+        id: "mcq-46", num: 46, type: "mcq", topic: "الضرورة والبواعث",
+        q: "من لا يجاري تقدم العصر يصاب بـ:",
+        options: ["خداع الحواس", "صدمة المستقبل", "التفكير الشامل", "الفصام حتماً"],
+        answer: 1,
+        explanation: "عصرنا هو عصر الفكر أو القلق الفكري، ومن لا يجاريه بالتعلم والتفكير يصاب بصدمة المستقبل والإحباط."
+      },
+      {
+        id: "mcq-47", num: 47, type: "mcq", topic: "الضرورة والبواعث",
+        q: "الفلاسفة الرواقيون رأوا أن التفكير السلبي قد يكون:",
+        options: ["سبب سعادته", "بلا أثر", "دليل عبقرية", "سبب شقاء الإنسان"],
+        answer: 3,
+        explanation: "رأى الرواقيون أن التفكير السلبي قد يكون سبب الشقاء، ودعوا إلى أن يعيش الإنسان بالعقل في وئام مع الطبيعة."
+      },
+      {
+        id: "mcq-48", num: 48, type: "mcq", topic: "الضرورة والبواعث",
+        q: "تعليم الفرد كيف يحصل على المعلومة:",
+        options: ["يجعله اعتمادياً", "غير مفيد", "أقل أهمية من حفظها", "أهم من تعليمه المعلومة نفسها"],
+        answer: 3,
+        explanation: "من ضروريات التفكير أن تعليم طريقة الحصول على المعلومة أهم من المعلومة نفسها، لأن المعارف تتجدد باستمرار."
+      },
+      {
+        id: "mcq-49", num: 49, type: "mcq", topic: "الضرورة والبواعث",
+        q: "من يتعلم المعلومة دون طريقة الحصول عليها يبقى:",
+        options: ["اعتمادياً على غيره", "مبدعاً", "ناقداً", "مستقلاً"],
+        answer: 0,
+        explanation: "من يتلقى المعلومة جاهزة دون تعلم مهارة البحث والحصول عليها يظل اعتمادياً على غيره ومحبطاً أمام المتغيرات."
+      },
+      {
+        id: "mcq-50", num: 50, type: "mcq", topic: "الضرورة والبواعث",
+        q: "من بواعث التفكير:",
+        options: ["التكبر", "خداع الحواس", "الدهشة والاستغراب", "التطرف"],
+        answer: 2,
+        explanation: "بواعث التفكير السبعة هي: الدهشة والاستغراب، وجود مشكلة، اتخاذ القرار، الفضول، الحاجة للاختراع والتحدي، الطبيعة البشرية، والمتعة."
+      },
+      {
+        id: "mcq-51", num: 51, type: "mcq", topic: "الضرورة والبواعث",
+        q: "تجربة القرد والموزة ارتبطت بالعالم:",
+        options: ["راسل", "كوهلر", "بارون", "سولسو"],
+        answer: 1,
+        explanation: "ارتبطت تجربة القرد الذي ركّب عصوين وصعد على الكرسي للوصول إلى الموزة بالعالم كوهلر."
+      },
+      {
+        id: "mcq-52", num: 52, type: "mcq", topic: "الضرورة والبواعث",
+        q: "محاولة القرد الوصول للموزة مثال على باعث:",
+        options: ["المتعة", "خداع الحواس", "وجود مشكلة", "الطبيعة البشرية"],
+        answer: 2,
+        explanation: "تمثل تجربة قرد كوهلر باعث «وجود مشكلة»، إذ دفعه بُعد الموزة إلى التفكير وتركيب العصوين والصعود للوصول إليها."
+      },
+      {
+        id: "mcq-53", num: 53, type: "mcq", topic: "الضرورة والبواعث",
+        q: "المثل «الحاجة أم الاختراع» يرتبط بباعث:",
+        options: ["الفضول", "اتخاذ القرار", "الحاجة إلى الاختراع والشعور بالتحدي", "المتعة"],
+        answer: 2,
+        explanation: "المثل «الحاجة أم الاختراع» يجسد باعث الحاجة إلى الاختراع والتحدي كدافع قوي للتفكير والابتكار."
+      },
+      {
+        id: "mcq-54", num: 54, type: "mcq", topic: "الضرورة والبواعث",
+        q: "قصة القطة والمصيدة توضح باعث:",
+        options: ["المتعة", "اتخاذ القرار", "الدهشة", "الفضول"],
+        answer: 3,
+        explanation: "المثل «حب الاستطلاع قتل القطة» التي أطبقت عليها المصيدة هو مثال على باعث الفضول."
+      },
+      {
+        id: "mcq-55", num: 55, type: "mcq", topic: "الضرورة والبواعث",
+        q: "قرار الطالب الالتحاق بالجامعة مثال على باعث:",
+        options: ["اتخاذ القرار", "الدهشة", "المتعة", "الفضول"],
+        answer: 0,
+        explanation: "القرارات المصيرية مثل الالتحاق بالجامعة أو الزواج تمثل باعث «اتخاذ القرار»."
+      },
+      {
+        id: "mcq-56", num: 56, type: "mcq", topic: "المعوقات",
+        q: "تهويل الموقف والمبالغة فيه من:",
+        options: ["معوقات التفكير السليم", "بواعث التفكير", "أدوات التفكير", "خصائص التفكير العلمي"],
+        answer: 0,
+        explanation: "تضخيم الموقف والتهويل من معوقات التفكير السليم لأنه يسبب انفعالاً وخوفاً يمنع الفهم السليم."
+      },
+      {
+        id: "mcq-57", num: 57, type: "mcq", topic: "المعوقات",
+        q: "رؤية العصا مكسورة في الماء مثال على:",
+        options: ["خداع الحواس", "التحيز", "القياس الخاطئ", "التطرف"],
+        answer: 0,
+        explanation: "تبدو العصا مكسورة في الماء بسبب انكسار الضوء، وهو مثال مشهور على معوق خداع الحواس."
+      },
+      {
+        id: "mcq-58", num: 58, type: "mcq", topic: "المعوقات",
+        q: "دراسة الطب تقليداً لنجاح شخص آخر دون مراعاة تغير الظروف مثال على:",
+        options: ["السلم الزمني", "خداع الحواس", "التجريد", "القياس الخاطئ"],
+        answer: 3,
+        explanation: "القياس الخاطئ هو تقليد تجربة ناجحة لشخص آخر (كدراسة الطب) دون مراعاة تغير سوق العمل أو اختلاف الظروف."
+      },
+      {
+        id: "mcq-59", num: 59, type: "mcq", topic: "المعوقات",
+        q: "تعميم كثرة الأعطال على كل السيارات اليابانية بسبب سيارة واحدة مغالطة:",
+        options: ["حسية", "تمثيل", "استنباط", "استقراء"],
+        answer: 3,
+        explanation: "الحكم على كل السيارات اليابانية بأنها معطلة بسبب سيارة واحدة فقط هو مثال على مغالطة الاستقراء المتسرع."
+      },
+      {
+        id: "mcq-60", num: 60, type: "mcq", topic: "المعوقات",
+        q: "خوف الملدوغ من الحبل مثال على مغالطة:",
+        options: ["التمثيل", "الاستنباط", "التعميم الإحصائي", "الاستقراء"],
+        answer: 0,
+        explanation: "خوف الملدوغ من الحبل تشبيهاً له بالحية يُعد مثالاً على مغالطة التمثيل."
+      },
+      {
+        id: "mcq-61", num: 61, type: "mcq", topic: "المعوقات",
+        q: "الاعتقاد بأن ما أراه أنا وحدي هو الصحيح هو:",
+        options: ["السلم الزمني", "خداع الحواس", "التجريد", "التمركز حول الذات"],
+        answer: 3,
+        explanation: "التمركز حول الذات يعني أن يظن الفرد أن ما يراه ويعرفه وحده هو الصحيح، وهو من معوقات التفكير السليم."
+      },
+      {
+        id: "mcq-62", num: 62, type: "mcq", topic: "المعوقات",
+        q: "رؤية الأمور أبيض أو أسود بلا وسط:",
+        options: ["التطرف", "المرونة", "التفكير الشامل", "التجريد"],
+        answer: 0,
+        explanation: "التطرف هو رؤية الأمور بأقصى حدين (أبيض أو أسود بلا وسط)، وسببه غالباً نقص المعرفة والخبرة."
+      },
+      {
+        id: "mcq-63", num: 63, type: "mcq", topic: "المعوقات",
+        q: "قصر نظرة المفكر على فترة زمنية محدودة يسمى معوق:",
+        options: ["النظرة الأولى", "القياس الخاطئ", "التكبر", "السلم الزمني"],
+        answer: 3,
+        explanation: "السلم الزمني يعني حصر التفكير في فترة زمنية محدودة دون رؤية تسلسل الأحداث وامتدادها."
+      },
+      {
+        id: "mcq-64", num: 64, type: "mcq", topic: "المعوقات",
+        q: "تأكيد الفكرة فور ظهورها دون تمحيصها هو معوق:",
+        options: ["البحث عن المناقض", "السلم الزمني", "التطرف", "النظرة الأولى والحكم الأولي"],
+        answer: 3,
+        explanation: "النظرة الأولى والحكم الأولي هو التسرع في تأكيد الفكرة وتبنيها فور ظهورها دون فحص أو تمحيص."
+      },
+      {
+        id: "mcq-65", num: 65, type: "mcq", topic: "المعوقات",
+        q: "من الأفكار الخاطئة المتعلمة في الطفولة:",
+        options: ["قد توجد أكثر من إجابة", "الخطأ فرصة للتعلم", "لكل رأي احترامه", "يجب أن أكون محبوباً من جميع الناس"],
+        answer: 3,
+        explanation: "من أمثلة التعلم الخاطئ في الطفولة بدور الأسرة ترسيخ أفكار غير واقعية مثل: «يجب أن يحبني الجميع» و«لكل مشكلة حل شامل»."
+      },
+      {
+        id: "mcq-66", num: 66, type: "mcq", topic: "المعلم والبيئة",
+        q: "حجر الزاوية في تعليم مهارات التفكير هو:",
+        options: ["المبنى", "الامتحان", "المعلم", "الكتاب"],
+        answer: 2,
+        explanation: "يُعد المعلم «حجر الزاوية» في تعليم مهارات التفكير، وله ١٣ دوراً محورياً في تنمية تفكير الطلاب."
+      },
+      {
+        id: "mcq-67", num: 67, type: "mcq", topic: "المعلم والبيئة",
+        q: "احترام المعلم للفروق الفردية لأن الطلاب:",
+        options: ["ليسوا سواء في قدراتهم", "لا يفكرون", "متطابقون تماماً", "متساوون في كل شيء"],
+        answer: 0,
+        explanation: "الطلاب ليسوا متطابقين (ليسوا نملاً)، فبينهم القوي والمتوسط والضعيف والمعاق، مما يوجب احترام الفروق الفردية."
+      },
+      {
+        id: "mcq-68", num: 68, type: "mcq", topic: "المعلم والبيئة",
+        q: "التعليم النشط يعني:",
+        options: ["اجترار أفكار محددة", "إتاحة ممارسة الملاحظة والتفسير وحل المشكلات", "حفظ المادة فقط", "الاستماع الصامت فقط"],
+        answer: 1,
+        explanation: "التعليم النشط يعني إشراك الطلاب عملياً في الملاحظة والمقارنة والتصنيف والتفسير وفحص الفرضيات وحل المشكلات وتوليد الأفكار."
+      },
+      {
+        id: "mcq-69", num: 69, type: "mcq", topic: "المعلم والبيئة",
+        q: "إعطاء المعلم وقتاً كافياً للتفكير يساعد الطالب على:",
+        options: ["تقليد زميله", "تمحيص أفكاره وتحليلها وتنظيمها", "نسيان الفكرة", "إضاعة الوقت دائماً"],
+        answer: 1,
+        explanation: "منح وقت كافٍ للتفكير («المؤقت المناسب») يتيح للطالب فرصة التأمل وتمحيص أفكاره وتحليلها وتنظيمها."
+      },
+      {
+        id: "mcq-70", num: 70, type: "mcq", topic: "المعلم والبيئة",
+        q: "التغذية الراجعة الإيجابية يجب ألا تكون:",
+        options: ["مبينة للخطأ", "هجوماً على قدرات الطالب أو شخصيته", "مستمرة", "مشجعة"],
+        answer: 1,
+        explanation: "التغذية الراجعة الإيجابية يجب أن تكون مستمرة ومشجعة ولا تمس كرامة الطالب أو تهاجم قدراته وشخصيته."
+      },
+      {
+        id: "mcq-71", num: 71, type: "mcq", topic: "المعلم والبيئة",
+        q: "من العبارات المناسبة من المعلم:",
+        options: ["من قال لك ذلك؟", "إجابتك تافهة", "ما المعيار الذي اعتمدت عليه؟", "فكرتك خاطئة"],
+        answer: 2,
+        explanation: "يستخدم المعلم تعبيرات محفزة للتفكير مثل: «أعطِ مثالاً، ما المعيار؟ ما الشبه والاختلاف؟»، ويبتعد عن العبارات القمعية."
+      },
+      {
+        id: "mcq-72", num: 72, type: "mcq", topic: "المعلم والبيئة",
+        q: "أكثر الناس حاجة إلى التعزيز المتواصل هم:",
+        options: ["المعلمون", "طلاب الجامعة", "الباحثون", "الأطفال الصغار"],
+        answer: 3,
+        explanation: "التعزيز المناسب يكون مستمراً (متواصلاً) للأطفال الصغار، وانتقائياً في الصفوف الدراسية الأعلى."
+      },
+      {
+        id: "mcq-73", num: 73, type: "mcq", topic: "المعلم والبيئة",
+        q: "التعزيز الانتقائي يعني تعزيز:",
+        options: ["إجابات المتفوقين فقط", "الإجابات التي يراها المعلم مناسبة", "لا شيء", "كل إجابة"],
+        answer: 1,
+        explanation: "في الصفوف الأعلى يُستخدم التعزيز الانتقائي، أي تعزيز الإجابات المناسبة التي يراها المعلم مستحقة للتشجيع."
+      },
+      {
+        id: "mcq-74", num: 74, type: "mcq", topic: "المعلم والبيئة",
+        q: "المقارنة الصحيحة لعلامة الطالب تكون مع:",
+        options: ["علامة أعلى طالب", "علاماته السابقة", "علامة المعلم", "علامة زميله"],
+        answer: 1,
+        explanation: "لا يقارن المعلم طالباً بزملائه، بل يقارنه بنفسه وبعلاماته السابقة لقياس مدى تقدمه الشخصي."
+      },
+      {
+        id: "mcq-75", num: 75, type: "mcq", topic: "المعلم والبيئة",
+        q: "من المبادئ الديمقراطية في المناخ الجامعي:",
+        options: ["العمل بروح الفريق", "رفض الأغلبية", "قمع الأفكار", "فرض الرأي"],
+        answer: 0,
+        explanation: "مبادئ المناخ الجامعي تشمل: احترام التنوع، قبول الرأي البناء والآخر، حرية التعبير، العمل بروح الفريق، الواجبات والحقوق، واحترام رأي الأغلبية."
+      },
+      {
+        id: "mcq-76", num: 76, type: "mcq", topic: "أنماط التفكير",
+        q: "نمط التفكير هو:",
+        options: ["مرض عقلي", "امتحان للذكاء", "صفة جسدية", "مجموعة أداءات تميز الفرد في استقبال الخبرات"],
+        answer: 3,
+        explanation: "نمط التفكير هو مجموعة أداءات تميز الفرد وتدل على كيفية استقباله للخبرات وتخزينها واستعمالها للتكيف."
+      },
+      {
+        id: "mcq-77", num: 77, type: "mcq", topic: "أنماط التفكير",
+        q: "ليس من أنواع التفكير عند ماير:",
+        options: ["التفكير الخرافي التسلطي", "التفكير الاستنباطي", "المحاولة والخطأ", "التفكير الاستقرائي"],
+        answer: 0,
+        explanation: "أنماط ماير حسب العمليات المؤدية للنتيجة هي: المحاولة والخطأ، وإعادة بناء الموقف (حل المشكلات)، والاستقرائي، والاستنباطي."
+      },
+      {
+        id: "mcq-78", num: 78, type: "mcq", topic: "أنماط التفكير",
+        q: "من الأزواج المتناظرة:",
+        options: ["الناقد والمنطقي", "التباعدي والتقاربي", "التأملي والسياسي", "العلمي والشامل"],
+        answer: 1,
+        explanation: "من الأزواج المتناظرة: تباعدي/تقاربي، استقرائي/استنباطي، أيسر/أيمن الدماغ، إبداعي/ناقد، محسوس/مجرد، وواقعي/تخيلي."
+      },
+      {
+        id: "mcq-79", num: 79, type: "mcq", topic: "أنماط التفكير",
+        q: "التفكير الخرافي والميتافيزيقي يصنف ضمن:",
+        options: ["التفكير المركب", "التفكير الفعال", "الأسلوب غير العلمي في حل المشكلات", "الأسلوب العلمي"],
+        answer: 2,
+        explanation: "حسب معيار الموضوعية، ينقسم التفكير إلى أسلوب غير علمي (خرافي وميتافيزيقي) وعلمي موضوعي نسبي (شامل، حدسي، استدلالي، إبداعي)."
+      },
+      {
+        id: "mcq-80", num: 80, type: "mcq", topic: "أنماط التفكير",
+        q: "من سمات التفكير العلمي:",
+        options: ["الانفعالية", "الجمود", "التراكمية", "المزاجية"],
+        answer: 2,
+        explanation: "من أبرز سمات التفكير العلمي: التراكمية، التنظيم، البحث عن الأسباب، الشمولية واليقين، والدقة والتجريد."
+      },
+      {
+        id: "mcq-81", num: 81, type: "mcq", topic: "أنماط التفكير",
+        q: "إضافة الجديد إلى القديم في العلم هي:",
+        options: ["التجريد", "التراكمية", "اليقين", "التنظيم"],
+        answer: 1,
+        explanation: "التراكمية تعني إضافة المعرفة الجديدة إلى القديمة بشكل متطور ونسبي لتنمو المعرفة العلمية."
+      },
+      {
+        id: "mcq-82", num: 82, type: "mcq", topic: "أنماط التفكير",
+        q: "يبدأ التنظيم في التفكير العلمي بـ:",
+        options: ["النظرية النهائية", "النتائج", "الملاحظة المقصودة المنظمة", "التخمين العشوائي"],
+        answer: 2,
+        explanation: "تسلسل التنظيم في التفكير العلمي: ملاحظة منظمة مقصودة ← فروض ← تجريب ← قوانين ← نظرية."
+      },
+      {
+        id: "mcq-83", num: 83, type: "mcq", topic: "أنماط التفكير",
+        q: "التعبير عن الحقائق برموز كمية واضحة هو:",
+        options: ["الدقة والتجريد", "البحث", "الشمولية", "التراكمية"],
+        answer: 0,
+        explanation: "الدقة والتجريد في التفكير العلمي تعني صياغة الحقائق والعلاقات برموز كمية ورياضية واضحة ودقيقة."
+      },
+      {
+        id: "mcq-84", num: 84, type: "mcq", topic: "أنماط التفكير",
+        q: "اليقين العلمي:",
+        options: ["قائم على العاطفة", "غير ثابت لأن العلم لا يعترف بحقائق نهائية", "مطلق لا يتغير", "بلا أدلة"],
+        answer: 1,
+        explanation: "اليقين العلمي يقوم على الأدلة والبراهين لكنه غير نهائي، لأن المعرفة العلمية متطورة وقابلة للتعديل والمراجعة."
+      },
+      {
+        id: "mcq-85", num: 85, type: "mcq", topic: "أنماط التفكير",
+        q: "من صفات ممارس التفكير العلمي:",
+        options: ["تجاهل الأدلة", "التعصب لنظريته", "رفض المقارنة", "معرفة النظريات البديلة"],
+        answer: 3,
+        explanation: "صاحب التفكير العلمي يعي نظريته ويعرف النظريات البديلة وأدلة كلٍّ منها والفروق بينها."
+      },
+      {
+        id: "mcq-86", num: 86, type: "mcq", topic: "أنماط التفكير",
+        q: "التفكير المنطقي يهدف إلى:",
+        options: ["طاعة الأوامر", "إثبات الرأي دون دليل", "تفسير الظواهر بالخيال", "الوصول لأدلة تثبت أو تنفي الفروض"],
+        answer: 3,
+        explanation: "التفكير المنطقي يبيّن الأسباب والعلل ويبحث عن أدلة وبراهين تثبت الفروض أو تنفيها."
+      },
+      {
+        id: "mcq-87", num: 87, type: "mcq", topic: "أنماط التفكير",
+        q: "التفكير المنطقي يبدأ:",
+        options: ["بالمحسوس ثم المجرد", "بالنتيجة دون سبب", "بالمجرد ثم المحسوس", "بالخرافة"],
+        answer: 0,
+        explanation: "يبدأ التفكير المنطقي بالمحسوسات ثم يتدرج إلى المجردات، ويتطور بالذكاء والنضج والبيئة والعمر."
+      },
+      {
+        id: "mcq-88", num: 88, type: "mcq", topic: "أنماط التفكير",
+        q: "من مهارات التفكير الناقد:",
+        options: ["التبعية لتفكير الآخرين", "قبول كل ما يقال", "التسرع", "تحديد مصداقية مصادر المعلومات"],
+        answer: 3,
+        explanation: "من مهارات التفكير الناقد: الاستقلال في التفكير، فحص مصداقية المصادر، قواعد المنطق، فرز الحجج، والمرونة."
+      },
+      {
+        id: "mcq-89", num: 89, type: "mcq", topic: "أنماط التفكير",
+        q: "من سمات المفكر الناقد:",
+        options: ["لا يجادل فيما لا يعرف", "لا يسأل", "يرفض الأفكار الجديدة", "يخلط العاطفة بالمنطق"],
+        answer: 0,
+        explanation: "المفكر الناقد متفتح، لا يجادل فيما يجهل، يسأل، يفصل العاطفة عن المنطق، ويتأمل ويكتشف البدائل."
+      },
+      {
+        id: "mcq-90", num: 90, type: "mcq", topic: "أنماط التفكير",
+        q: "التفكير الذي يتصف بالطلاقة والمرونة والأصالة هو:",
+        options: ["الخرافي", "النمطي", "التسلطي", "الإبداعي"],
+        answer: 3,
+        explanation: "التفكير الإبداعي ينتج أفكاراً تتصف بالجدة والأصالة والطلاقة والمرونة والحساسية للمشكلات، وهو بعيد عن الجمود."
+      },
+      {
+        id: "mcq-91", num: 91, type: "mcq", topic: "أنماط التفكير",
+        q: "ربط أفكار الفرد بروابط غير حقيقية هو التفكير:",
+        options: ["الناقد", "العلمي", "الخرافي", "الاستدلالي"],
+        answer: 2,
+        explanation: "التفكير الخرافي يربط بين أحداث عشوائية بروابط غير حقيقية وعلاقات سببية وهمية ويفسرها بأسباب فوق طبيعية."
+      },
+      {
+        id: "mcq-92", num: 92, type: "mcq", topic: "أنماط التفكير",
+        q: "عبارة «نفذ ثم ناقش» تعبر عن التفكير:",
+        options: ["الشامل", "التوفيقي", "التسلطي", "الاستبصاري"],
+        answer: 2,
+        explanation: "التفكير التسلطي مغلق ومتطرف ومنتشر بين العسكريين بشعار «نفذ ثم ناقش»، ويقضي على النقد والإبداع."
+      },
+      {
+        id: "mcq-93", num: 93, type: "mcq", topic: "أنماط التفكير",
+        q: "الوصول إلى طريقة وسط تجمع بين أسلوبك وأسلوب الآخرين هو التفكير:",
+        options: ["المساير أو التوفيقي", "الخرافي", "النمطي", "التسلطي"],
+        answer: 0,
+        explanation: "التفكير المساير أو التوفيقي تفكير مرن يتقبل الآخرين ويعدل أفكاره للوصول إلى طريقة وسط (أخذ وعطاء)."
+      },
+      {
+        id: "mcq-94", num: 94, type: "mcq", topic: "أنماط التفكير",
+        q: "استنتاج صحة حكم من أحكام أخرى هو التفكير:",
+        options: ["الاستدلالي", "التصوري", "الخرافي", "الترابطي"],
+        answer: 0,
+        explanation: "التفكير الاستدلالي هو استنتاج صحة حكم معين اعتماداً على أحكام ومقدمات أخرى."
+      },
+      {
+        id: "mcq-95", num: 95, type: "mcq", topic: "أنماط التفكير",
+        q: "الوصول إلى الحل فجأة بعد تفكير جاد هو التفكير:",
+        options: ["الترابطي", "الاستبصاري", "التسلطي", "التصوري"],
+        answer: 1,
+        explanation: "التفكير الاستبصاري يعني الوصول إلى الحل فجأة بعد تفكير جاد وإدراك العناصر والعلاقات القائمة بينها."
+      },
+      {
+        id: "mcq-96", num: 96, type: "mcq", topic: "أنماط التفكير",
+        q: "الربط بين المثيرات والاستجابات بالتكرار والمحاولة هو التفكير:",
+        options: ["الناقد", "الاستبصاري", "الترابطي", "التوفيقي"],
+        answer: 2,
+        explanation: "التفكير الترابطي يقوم على ربط المثيرات بالاستجابات نتيجة التكرار والمحاولة والتعلم."
+      },
+      {
+        id: "mcq-97", num: 97, type: "mcq", topic: "أنماط التفكير",
+        q: "التفكير التصوري يعتمد على:",
+        options: ["الأوامر", "الخرافة", "الانفعال", "وسائط رمزية لتكوين المفاهيم"],
+        answer: 3,
+        explanation: "التفكير التصوري يعتمد على وسائط رمزية لتكوين المفاهيم ويرتبط بعملية التجريد."
+      },
+      {
+        id: "mcq-98", num: 98, type: "mcq", topic: "أنماط التفكير",
+        q: "التفكير الشامل يعتمد على:",
+        options: ["الحدس الخرافي", "التقليد", "الاستنباط والاستقراء لحل المشكلة", "المصادفة"],
+        answer: 2,
+        explanation: "التفكير الشامل تفكير موجه لأهداف محددة ويعتمد على الاستنباط والاستقراء لحل المشكلة."
+      },
+      {
+        id: "mcq-99", num: 99, type: "mcq", topic: "أنماط التفكير",
+        q: "من خصائص التفكير العلمي الشمولية، ويقصد بها:",
+        options: ["اعتماده على رأي الباحث", "تجاهل الأسباب", "اقتصاره على حالة واحدة", "انطباقه على جميع أفراد الظاهرة المدروسة"],
+        answer: 3,
+        explanation: "الشمولية في التفكير العلمي تعني أن القوانين العلمية تعم وتنطبق على جميع أفراد الظاهرة المدروسة."
+      },
+      {
+        id: "mcq-100", num: 100, type: "mcq", topic: "المعلم والبيئة",
+        q: "من عوامل نجاح عملية التفكير التي ذكرها الفصل:",
+        options: ["التهديد بالعلامة", "المعلم والبيئة", "الحفظ والتلقين", "الحظ والمصادفة"],
+        answer: 1,
+        explanation: "عوامل نجاح تعليم التفكير تشمل: المعلم، والبيئة، ومناسبة الأنشطة التعليمية لمهارات التفكير، واستراتيجية تعليمها."
+      },
+
+      // ==================== ١٠٠ سؤال صح وغلط ====================
+      {
+        id: "tf-1", num: 1, type: "tf", topic: "ماهية التفكير",
+        q: "التفكير نعمة إلهية وهبها الخالق للبشر دون غيرهم من المخلوقات.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ فالتفكير نعمة إلهية خصّ الله بها الإنسان وميّزه بها عن سائر المخلوقات."
+      },
+      {
+        id: "tf-2", num: 2, type: "tf", topic: "ماهية التفكير",
+        q: "التفكير من أبسط أشكال السلوك الإنساني.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ بل التفكير هو أعقد أشكال السلوك الإنساني ويقع في أعلى مراتب النشاط العقلي."
+      },
+      {
+        id: "tf-3", num: 3, type: "tf", topic: "ماهية التفكير",
+        q: "تعددت تعريفات التفكير بسبب تعقيده واختلاف اتجاهات الناظرين إليه.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تعددت تعريفات التفكير لتعقيد طبيعته وتنوع المدارس والاتجاهات الفكرية للباحثين."
+      },
+      {
+        id: "tf-4", num: 4, type: "tf", topic: "ماهية التفكير",
+        q: "يرى الاتجاه المعرفي أن جميع الأفراد متساوون في مستويات نشاطهم الذهني.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ يرى الاتجاه المعرفي أن الأفراد مختلفون، ومستوى عملهم الذهني يتحدد ببناهم المعرفية وخبراتهم واستراتيجياتهم."
+      },
+      {
+        id: "tf-5", num: 5, type: "tf", topic: "ماهية التفكير",
+        q: "يرى سولسو (Solso) أن التفكير يشمل التخيل والتعليل وإصدار الأحكام وحل المشكلات.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ عرّف سولسو التفكير بأنه عمليات عقلية معرفية استجابةً للمعلومات الجديدة تشمل التخيل والتعليل والأحكام وحل المشكلات."
+      },
+      {
+        id: "tf-6", num: 6, type: "tf", topic: "ماهية التفكير",
+        q: "لا يساعد التفكير على التكيف مع الواقع.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ من أهم وظائف التفكير مساعدة الإنسان على التكيف مع الواقع وتطوير المجتمعات."
+      },
+      {
+        id: "tf-7", num: 7, type: "tf", topic: "ماهية التفكير",
+        q: "التفكير يشمل التذكر والتخيل وأحلام اليقظة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يشمل التفكير التذكر والتخيل وأحلام اليقظة والفهم والتعليل والمقارنة والاستنباط والاستقراء والتمييز والحكم."
+      },
+      {
+        id: "tf-8", num: 8, type: "tf", topic: "ماهية التفكير",
+        q: "عن طريق التفكير ينتقل الفرد من المعلوم إلى المجهول.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يوظف الفرد ما لديه من معارف معلومة للانتقال بها نحو اكتشاف المجهول وحل المشكلات."
+      },
+      {
+        id: "tf-9", num: 9, type: "tf", topic: "ماهية التفكير",
+        q: "لا يستطيع الفرد الوصول لحل أي مشكلة بالتفكير إلا إذا نفذها عملياً.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ يذكر الكتاب رأياً مقابل البرجماتية يفيد بإمكانية وصول الفرد إلى حلول بالتفكير الذهني دون تنفيذها عملياً."
+      },
+      {
+        id: "tf-10", num: 10, type: "tf", topic: "ماهية التفكير",
+        q: "يرى المذهب البرجماتي أن الفكرة التي لا تطبق مجرد وهم.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ بحسب الاتجاه البرجماتي، الفكرة التي لا تُطبَّق مجرد وهم وقيمة الأفكار تقاس بنتائجها النافعة."
+      },
+      {
+        id: "tf-11", num: 11, type: "tf", topic: "ماهية التفكير",
+        q: "التفكير عملية تتوقف أثناء حياة الإنسان لفترات طويلة ثم تعود.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ التفكير عملية مستمرة لا تتوقف طوال حياة الإنسان إلا بالموت."
+      },
+      {
+        id: "tf-12", num: 12, type: "tf", topic: "ماهية التفكير",
+        q: "التفكير نشاط غير مرئي وما نراه هو نتائجه.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التفكير نشاط ذهني غير مرئي داخل الدماغ، وما نراه هو نتائجه المكتوبة أو المنطوقة أو سلوكه الظاهر."
+      },
+      {
+        id: "tf-13", num: 13, type: "tf", topic: "ماهية التفكير",
+        q: "التفكير النمطي يقوم على الغوص في المبررات والأسباب.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ التفكير النمطي يقوم على التقليد والتكرار للأفكار الجاهزة دون الغوص في أسبابها ومبرراتها."
+      },
+      {
+        id: "tf-14", num: 14, type: "tf", topic: "ماهية التفكير",
+        q: "الجمود الفكري يعني عدم القدرة على تغيير الحل أو تبديله.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الجمود (الصلابة) يعني إبقاء الحالات الجديدة على وضعها السابق وعدم تغيير الحل."
+      },
+      {
+        id: "tf-15", num: 15, type: "tf", topic: "الخصائص والمستويات",
+        q: "التفكير صفة خاصة ببني البشر.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من خصائص التفكير أنه صفة خاصة بالإنسان دون سائر المخلوقات."
+      },
+      {
+        id: "tf-16", num: 16, type: "tf", topic: "الخصائص والمستويات",
+        q: "التفكير سلوك يمكن لمسه ورؤيته مباشرة.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ التفكير غير مرئي وغير ملموس ويُستدل عليه من السلوك الظاهر فقط."
+      },
+      {
+        id: "tf-17", num: 17, type: "tf", topic: "الخصائص والمستويات",
+        q: "يشتمل التفكير على مجموعة من العمليات المعرفية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التفكير سلسلة من النشاطات الذهنية ويشتمل على مجموعة من العمليات المعرفية."
+      },
+      {
+        id: "tf-18", num: 18, type: "tf", topic: "الخصائص والمستويات",
+        q: "يجب إتقان التفكير الأساسي قبل الانتقال لمستويات التفكير المركب.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التفكير الأساسي (كالمعرفة والملاحظة والمقارنة والتصنيف) يمثل أساساً لا بد من إتقانه قبل التفكير المركب."
+      },
+      {
+        id: "tf-19", num: 19, type: "tf", topic: "الخصائص والمستويات",
+        q: "التفكير المركب لا يحتاج إلى مجهود.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ التفكير المركب يحتاج مجهوداً ذهنياً كبيراً ويستخدم معايير متعددة."
+      },
+      {
+        id: "tf-20", num: 20, type: "tf", topic: "الخصائص والمستويات",
+        q: "التفكير المركب يتضمن إصدار حكم أو تقديم رأي.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من خصائص التفكير المركب إصدار حكم أو رأي وتأسيس معنى للموقف."
+      },
+      {
+        id: "tf-21", num: 21, type: "tf", topic: "الخصائص والمستويات",
+        q: "المستوى الحسي يصل إلى الأفكار العامة والمعاني الكلية.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ المستوى الحسي (تفكير الأطفال) يدور حول المحسوسات ولا يصل إلى الأفكار العامة."
+      },
+      {
+        id: "tf-22", num: 22, type: "tf", topic: "الخصائص والمستويات",
+        q: "المستوى التصويري أكثر شيوعاً عند الكبار منه عند الأطفال.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ المستوى التصويري أكثر شيوعاً عند الأطفال (الألعاب الإيهامية وأحلام اليقظة)، وإن كان الراشدون يستخدمونه أحياناً."
+      },
+      {
+        id: "tf-23", num: 23, type: "tf", topic: "الخصائص والمستويات",
+        q: "المستوى المجرد أرقى من المستوى التصويري.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المستوى المجرد أرقى من التصويري لاعتماده على المعاني والألفاظ والأرقام."
+      },
+      {
+        id: "tf-24", num: 24, type: "tf", topic: "الخصائص والمستويات",
+        q: "القواعد والمبادئ تساعدنا على فهم قوانين الطبيعة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ مستوى القواعد والمبادئ يتضمن مبادئ ومفاهيم تساعد على فهم قوانين الطبيعة والحياة."
+      },
+      {
+        id: "tf-25", num: 25, type: "tf", topic: "الخصائص والمستويات",
+        q: "اتخاذ قرار صائب في كل مرة أمر ممكن وسهل لأي فرد.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ فكرة الكمال في التفكير غير واقعية، ويستحيل أن يتخذ الفرد قراراً صائباً في كل مرة."
+      },
+      {
+        id: "tf-26", num: 26, type: "tf", topic: "الخصائص والمستويات",
+        q: "التفكير الفاعل يحتاج إلى تدريب.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التفكير الفاعل يحتاج إلى تدريب مستمر ومنهجية سليمة ومصادر موثوقة."
+      },
+      {
+        id: "tf-27", num: 27, type: "tf", topic: "الخصائص والمستويات",
+        q: "التفكير غير الفاعل منهجي ومبني على افتراضات صحيحة.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ التفكير غير الفاعل غير منهجي، ومبني على افتراضات باطلة أو متناقضة واستنتاجات غير مبررة."
+      },
+      {
+        id: "tf-28", num: 28, type: "tf", topic: "الخصائص والمستويات",
+        q: "التفكير الفاعل يلتزم بالموضوعية وليس الذاتية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من خصائص التفكير الفاعل الالتزام بالموضوعية والحياد والاستعداد لتعديل الموقف."
+      },
+      {
+        id: "tf-29", num: 29, type: "tf", topic: "المزايا والأدوات",
+        q: "استطاع الإنسان بالتفكير أن يتعلم من خبرات من عاشوا في غير زمانه.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من مزايا التفكير أنه مكّن الإنسان من الاستفادة من خبرات من عاشوا في غير زمانه ومكانه."
+      },
+      {
+        id: "tf-30", num: 30, type: "tf", topic: "المزايا والأدوات",
+        q: "لا علاقة للتفكير بتوفير وقت الإنسان وجهده.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ من أبرز مزايا التفكير أنه وفّر الوقت والجهد وحمى الإنسان من الأخطار."
+      },
+      {
+        id: "tf-31", num: 31, type: "tf", topic: "المزايا والأدوات",
+        q: "يمكن التفكير دون استرجاع أي شيء مما تعلمناه.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ الاسترجاع شرط أساسي للتفكير وحل المشكلات ولا يمكن التفكير دون الاستناد لخبرات سابقة."
+      },
+      {
+        id: "tf-32", num: 32, type: "tf", topic: "المزايا والأدوات",
+        q: "الاسترجاع قد يتطلب إعادة تنظيم ما تعلمناه وتحليله.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الاسترجاع ليس مجرد استدعاء، بل إعادة تنظيم وتحليل وتوظيف لما تعلمناه."
+      },
+      {
+        id: "tf-33", num: 33, type: "tf", topic: "المزايا والأدوات",
+        q: "الكلام الباطن قد يأخذ شكل التغذية الراجعة الإيجابية أو السلبية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يظهر الكلام الباطن في المواقف المهمة كتغذية راجعة إيجابية أو سلبية، يأمر فيها الفرد نفسه وينقدها وينصحها."
+      },
+      {
+        id: "tf-34", num: 34, type: "tf", topic: "المزايا والأدوات",
+        q: "التصور العقلي يأخذ شكل التفكير الرياضي والفلسفي لأفكار غير مصوغة في ألفاظ.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التصور العقلي هو تفكير رياضي وفلسفي في معانٍ غير مصوغة في ألفاظ."
+      },
+      {
+        id: "tf-35", num: 35, type: "tf", topic: "المزايا والأدوات",
+        q: "الصورة الذهنية للوردة بعد إغماض العين صورة سمعية.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ رؤية الوردة وأنت مغمض عينيك هي صورة ذهنية بصرية وليست سمعية."
+      },
+      {
+        id: "tf-36", num: 36, type: "tf", topic: "المزايا والأدوات",
+        q: "الأفكار العامة تمكننا من التفكير في مستوى أعلى من الإدراك الحسي.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الأفكار العامة والمعاني الكلية تنقلنا لمستوى أعلى من الإدراك الحسي المباشر."
+      },
+      {
+        id: "tf-37", num: 37, type: "tf", topic: "المزايا والأدوات",
+        q: "المعاني واحدة عند الجميع ولا تختلف بالسن أو الثقافة.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ المعاني تختلف باختلاف السن والثقافة والذكاء والاتصال، مما قد يسبب سوء فهم."
+      },
+      {
+        id: "tf-38", num: 38, type: "tf", topic: "المزايا والأدوات",
+        q: "المعنى المنطقي معنى ذاتي خاص بصاحبه.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ المعنى المنطقي موضوعي ومحدد، بينما المعنى الذاتي الخاص بصاحبه هو المعنى السيكولوجي."
+      },
+      {
+        id: "tf-39", num: 39, type: "tf", topic: "المزايا والأدوات",
+        q: "الإدراك الحسي هو تصور المفردات الجزئية المتأثرة بالمنبهات مباشرة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الإدراك الحسي يتصور الجزئيات المتأثرة بالمنبهات مباشرة، بينما الإدراك العقلي يتصور المعاني العامة."
+      },
+      {
+        id: "tf-40", num: 40, type: "tf", topic: "المزايا والأدوات",
+        q: "الطفل قد يعمم اسم القط على كل حيوان له فراء.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يكتسب الأطفال المعاني بالتعميم أولاً ثم التمييز تدريجياً."
+      },
+      {
+        id: "tf-41", num: 41, type: "tf", topic: "المزايا والأدوات",
+        q: "التجريد يتم من خلال اللغة والرموز.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ لا يتم التجريد إلا باللغة والرموز ويتطور بتطورها."
+      },
+      {
+        id: "tf-42", num: 42, type: "tf", topic: "المزايا والأدوات",
+        q: "التجريد يزيد كمية الكلام المطلوب للتعبير.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ بل التجريد يختصر الكلام، حيث تغني كلمة مجردة واحدة عن جملة كاملة."
+      },
+      {
+        id: "tf-43", num: 43, type: "tf", topic: "المزايا والأدوات",
+        q: "اللغة تحفظ المعاني من الضياع وتسهل تذكرها.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ اللغة قوالب تُصب فيها المعاني فتحفظها وتسهل تذكرها وتمييزها."
+      },
+      {
+        id: "tf-44", num: 44, type: "tf", topic: "المزايا والأدوات",
+        q: "كل المعاني لا تتكون عند الطفل إلا بعد أن يتكلم.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ توجد معانٍ بسيطة تتكون عند الطفل قبل الكلام مثل معنى الألم."
+      },
+      {
+        id: "tf-45", num: 45, type: "tf", topic: "الضرورة والبواعث",
+        q: "المرضى العقليون لا يفكرون إطلاقاً.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ حتى المرضى العقليون يفكرون ولكن بطريقة مشوشة."
+      },
+      {
+        id: "tf-46", num: 46, type: "tf", topic: "الضرورة والبواعث",
+        q: "يختلف الأفراد في طريقة تفكيرهم حسب ثقافتهم وخبراتهم وقيمهم.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الكل يفكر، ولكل فرد طريقته حسب ثقافته ونظام معتقداته وخبراته واتجاهاته وقيمه وعاداته."
+      },
+      {
+        id: "tf-47", num: 47, type: "tf", topic: "الضرورة والبواعث",
+        q: "حشو عقول الطلاب بالمعلومات أصبح كافياً في هذا العصر.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ الأهم في هذا العصر هو توظيف المعلومات وتعليم مهارات التفكير وليس حشو العقول."
+      },
+      {
+        id: "tf-48", num: 48, type: "tf", topic: "الضرورة والبواعث",
+        q: "دعا الإسلام إلى استخدام العقل والتفكر في خلق السماوات والأرض.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ دعا الإسلام للتفكر في خلق الله لاكتشاف المجهول والإيمان به وعبادته."
+      },
+      {
+        id: "tf-49", num: 49, type: "tf", topic: "الضرورة والبواعث",
+        q: "التفكير ضروري للنجاح الدراسي وتحقيق الذات.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من ضروريات التفكير تحقيق النجاح الدراسي والحياتي وتحقيق الذات والعلاقات الجيدة."
+      },
+      {
+        id: "tf-50", num: 50, type: "tf", topic: "الضرورة والبواعث",
+        q: "التفكير لا دور له في تحقيق الحاجات البيولوجية.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ للتفكير دور مباشر في تحقيق الحاجات البيولوجية والمعرفية والأمن والاحترام."
+      },
+      {
+        id: "tf-51", num: 51, type: "tf", topic: "الضرورة والبواعث",
+        q: "يساعد التفكير على تطوير المناهج لتناسب المراحل العمرية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من ضروريات التفكير تطوير التعليم والمناهج لتناسب المراحل العمرية للطلاب."
+      },
+      {
+        id: "tf-52", num: 52, type: "tf", topic: "الضرورة والبواعث",
+        q: "استخدام العقاب هو الأسلوب الحديث لتحسين التحصيل.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ تطوير التعليم يتطلب تدريب المعلمين على أساليب حديثة وإثارة دافعية الطالب بدلاً من العقاب."
+      },
+      {
+        id: "tf-53", num: 53, type: "tf", topic: "الضرورة والبواعث",
+        q: "يولد الإنسان مزوداً بدماغ مؤهل للنمو والتفكير.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ فالإنسان مفكر بطبعه (باعث الطبيعة البشرية) ومزود بدماغ مؤهل للنمو والتفكير."
+      },
+      {
+        id: "tf-54", num: 54, type: "tf", topic: "الضرورة والبواعث",
+        q: "المتعة ليست من بواعث التفكير.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ المتعة (كمتعة القراءة والأفكار) هي أحد بواعث التفكير السبعة."
+      },
+      {
+        id: "tf-55", num: 55, type: "tf", topic: "الضرورة والبواعث",
+        q: "الفضول واستكشاف المجهول من أسباب التفكير.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الفضول وحب الاستطلاع واكتشاف المجهول من أهم بواعث التفكير."
+      },
+      {
+        id: "tf-56", num: 56, type: "tf", topic: "الضرورة والبواعث",
+        q: "وجود مشكلة يعد من معوقات التفكير لا من بواعثه.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ وجود مشكلة يُعد من بواعث التفكير ومحفزاته وليس من معوقاته."
+      },
+      {
+        id: "tf-57", num: 57, type: "tf", topic: "المعوقات",
+        q: "الانفعال الشديد الناتج عن تهويل الموقف يعكر التفكير.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تضخيم الموقف والتهويل يسبب انفعالاً وخوفاً شديداً يمنع الفهم ويعوق التفكير."
+      },
+      {
+        id: "tf-58", num: 58, type: "tf", topic: "المعوقات",
+        q: "الحواس تقدم دائماً معرفة صحيحة.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ الحواس قد تخدعنا أحياناً مثل رؤية العصا مكسورة في الماء."
+      },
+      {
+        id: "tf-59", num: 59, type: "tf", topic: "المعوقات",
+        q: "تعاطي المخدرات يسبب هلاوس وأوهاماً تعيق التفكير.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الإفراط في الكحول والمخدرات يسبب هلاوس وأوهاماً تعطل الدماغ وتعيق التفكير."
+      },
+      {
+        id: "tf-60", num: 60, type: "tf", topic: "المعوقات",
+        q: "المرض العقلي قد يسبب انفصالاً عن الواقع.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المرض النفسي والعقلي يؤدي أحياناً إلى الانفصال عن الواقع والعزلة والاكتئاب."
+      },
+      {
+        id: "tf-61", num: 61, type: "tf", topic: "المعوقات",
+        q: "النظرة الذاتية تتفق دائماً مع النظرة الموضوعية.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ النظرة الذاتية قد تخالف النظرة الموضوعية ولذلك تُعد من معوقات التفكير السليم."
+      },
+      {
+        id: "tf-62", num: 62, type: "tf", topic: "المعوقات",
+        q: "فسّر الإنسان البدائي البرق والرعد بأسباب خرافية كغضب الآلهة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ بسبب تدني الذكاء والتعليم، فسّر الإنسان البدائي البرق والبراكين بغضب الآلهة."
+      },
+      {
+        id: "tf-63", num: 63, type: "tf", topic: "المعوقات",
+        q: "لا دور للأسرة في تعلم طرق التفكير الخاطئة.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ للأسرة دور كبير في التعلم الخاطئ في الطفولة كترسيخ أفكار غير واقعية."
+      },
+      {
+        id: "tf-64", num: 64, type: "tf", topic: "المعوقات",
+        q: "إصابات الدماغ من الأسباب البيولوجية المعيقة للتفكير.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الإعاقات وخلل الدماغ (الجروح، التلف، الارتجاج، الإعاقة العقلية) تعوق التفكير."
+      },
+      {
+        id: "tf-65", num: 65, type: "tf", topic: "المعوقات",
+        q: "التحيز يحول دون استيعاب خصائص الموقف ومكوناته.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التحيز من معوقات التفكير السليم لأنه يمنع استيعاب خصائص الموقف بموضوعية."
+      },
+      {
+        id: "tf-66", num: 66, type: "tf", topic: "المعوقات",
+        q: "التكبر يساعد الفرد على فهم وجهات نظر الآخرين.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ التكبر والغرور يولّدان التعصب للرأي ورفض البدائل وعدم تقبل آراء الآخرين."
+      },
+      {
+        id: "tf-67", num: 67, type: "tf", topic: "المعوقات",
+        q: "تعمد البحث عن الفكرة المناقضة دائماً يساعد على التفكير السليم.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ تعمد البحث عن المخالف يُعد من معوقات التفكير لأنه يعبر عن عدوانية وتشويه لأفكار الآخرين الصحيحة."
+      },
+      {
+        id: "tf-68", num: 68, type: "tf", topic: "المعوقات",
+        q: "يرجع التطرف إلى نقص معرفة المفكر وخبرته.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التطرف (أبيض أو أسود بلا وسط) ينتج غالباً عن نقص المعرفة والخبرة."
+      },
+      {
+        id: "tf-69", num: 69, type: "tf", topic: "المعلم والبيئة",
+        q: "استماع المعلم للطلاب يرفع من مفهومهم عن ذواتهم.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ استماع المعلم لآراء الطلاب يرفع مفهوم الذات لديهم ويحولهم من متلقين سلبيين إلى مشاركين."
+      },
+      {
+        id: "tf-70", num: 70, type: "tf", topic: "المعلم والبيئة",
+        q: "انشغال الطلاب بالبحث عن الإجابة الصحيحة فقط ينمي الأصالة والإبداع.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ الاقتصار على الإجابة الصحيحة الوحيدة يقتل الأصالة والإبداع والنقد البناء."
+      },
+      {
+        id: "tf-71", num: 71, type: "tf", topic: "المعلم والبيئة",
+        q: "حرية المناقشة تشمل حق الطالب في مخالفة رأي المعلم.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يشجع المعلم حرية المناقشة والتعبير حتى لو خالفت رأي المعلم نفسه."
+      },
+      {
+        id: "tf-72", num: 72, type: "tf", topic: "المعلم والبيئة",
+        q: "على المعلم قمع الأفكار التي لا تتفق مع أفكاره.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ يجب على المعلم تقبّل أفكار الطلاب دون قمع أو تقزيم، فهو المرشد والأب والصديق."
+      },
+      {
+        id: "tf-73", num: 73, type: "tf", topic: "المعلم والبيئة",
+        q: "على المعلم استعجال الطالب للحصول على رأيه.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ يجب إعطاء الطالب وقتاً كافياً للتفكير («المؤقت المناسب») وعدم استعجاله."
+      },
+      {
+        id: "tf-74", num: 74, type: "tf", topic: "المعلم والبيئة",
+        q: "على المعلم اختيار أنشطة تناسب قدرات الطلاب وتتحدّاها أحياناً.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يختار المعلم أنشطة تتحدى قدرات الطلاب وتنمي ثقتهم دون أن تحطمهم."
+      },
+      {
+        id: "tf-75", num: 75, type: "tf", topic: "المعلم والبيئة",
+        q: "وصف الطالب بالبليد يحفزه على تعلم التفكير.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ يجب تجنب التصنيف أو الأحكام القيمية الجارحة (مثل بليد أو غبي) لأنها تحبط الطالب."
+      },
+      {
+        id: "tf-76", num: 76, type: "tf", topic: "المعلم والبيئة",
+        q: "معرفة الطالب لنتائج أعماله باستمرار تساعده على تجنب الخطأ.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التغذية الراجعة المستمرة ومعرفة النتائج وإعادة الأوراق تساعد الطالب على التعلم من أخطائه وتجنبها."
+      },
+      {
+        id: "tf-77", num: 77, type: "tf", topic: "المعلم والبيئة",
+        q: "على المعلم تجنب استخدام ألفاظ غير محددة عند طلب الإجابة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يراعي المعلم عند تثمين الأفكار الدقة والوضوح وألا يستخدم ألفاظاً غامضة أو غير محددة."
+      },
+      {
+        id: "tf-78", num: 78, type: "tf", topic: "المعلم والبيئة",
+        q: "على المعلم التهديد بالعلامة لزيادة النشاط الفكري.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ يجب ألا يهدد المعلم بالعلامة وألا يكثر من الامتحانات أو يحمل دفتر العلامات للصف للتخويف."
+      },
+      {
+        id: "tf-79", num: 79, type: "tf", topic: "المعلم والبيئة",
+        q: "علامة الطالب ليست كل شيء في حياته.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التعليم الحقيقي يبني إنساناً قادراً على الحياة والتفكير والتكيف، وليست العلامة كل شيء."
+      },
+      {
+        id: "tf-80", num: 80, type: "tf", topic: "المعلم والبيئة",
+        q: "على المعلم أن يطلب من الطلاب تقييم الامتحان.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من ممارسات المعلم الإيجابية إعادة أوراق الامتحان وطلب تقييم الطلاب للامتحان نفسه."
+      },
+      {
+        id: "tf-81", num: 81, type: "tf", topic: "المعلم والبيئة",
+        q: "المناخ الجامعي لا يؤثر على اتجاهات الطلاب.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ المناخ الجامعي «بوتقة» تنصهر فيها مكونات العملية التربوية ويؤثر على اتجاهات الطلاب والمعلمين وأولياء الأمور."
+      },
+      {
+        id: "tf-82", num: 82, type: "tf", topic: "المعلم والبيئة",
+        q: "من مبادئ المناخ الديمقراطي احترام رأي الأغلبية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من مبادئ المناخ الجامعي الديمقراطي احترام التنوع وحرية التعبير وروح الفريق واحترام رأي الأغلبية."
+      },
+      {
+        id: "tf-83", num: 83, type: "tf", topic: "أنماط التفكير",
+        q: "يتأثر نمط التفكير بسمات الفرد الشخصية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يتأثر نمط التفكير بشخصية الفرد وأهدافه واهتماماته وتنشئته وخبراته وقدراته."
+      },
+      {
+        id: "tf-84", num: 84, type: "tf", topic: "أنماط التفكير",
+        q: "التفكير الإبداعي والتفكير الناقد من الأزواج المتناظرة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ إبداعي/ناقد من الأزواج المتناظرة إلى جانب تباعدي/تقاربي واستقرائي/استنباطي وغيرها."
+      },
+      {
+        id: "tf-85", num: 85, type: "tf", topic: "أنماط التفكير",
+        q: "التفكير العلمي يعتمد على الملاحظة والفروض والتجريب.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يعتمد التفكير العلمي على خطوات منظمة تشمل الملاحظة والفروض والتجريب والاستقراء والاستنتاج."
+      },
+      {
+        id: "tf-86", num: 86, type: "tf", topic: "أنماط التفكير",
+        q: "المعرفة العلمية ثابتة لا تتغير ولا تتطور.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ المعرفة العلمية تراكمية ومتطورة ونسبية، واليقين العلمي غير نهائي."
+      },
+      {
+        id: "tf-87", num: 87, type: "tf", topic: "أنماط التفكير",
+        q: "لا يهتم التفكير العلمي بالتنبؤ بالظواهر.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ التفكير العلمي يفسر الظواهر بأسبابها ويتنبأ بحدوثها ويكشف القوانين."
+      },
+      {
+        id: "tf-88", num: 88, type: "tf", topic: "أنماط التفكير",
+        q: "للتنشئة الأسرية دور في ترسيخ التفكير المنطقي.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تلعب الأسرة دوراً أساسياً في ترسيخ التفكير المنطقي لدى الفرد."
+      },
+      {
+        id: "tf-89", num: 89, type: "tf", topic: "أنماط التفكير",
+        q: "التفكير المنطقي لا يتأثر بثقافة الفرد ولا بذكائه.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ يتأثر التفكير المنطقي بثقافة الفرد وذكائه ونضجه وبيئته وينمو مع العمر."
+      },
+      {
+        id: "tf-90", num: 90, type: "tf", topic: "أنماط التفكير",
+        q: "التفكير الناقد عملية تقويمية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التفكير الناقد عملية تقويمية تهدف لاتخاذ قرار مدروس بقبول أو رفض موقف بحياد وموضوعية."
+      },
+      {
+        id: "tf-91", num: 91, type: "tf", topic: "أنماط التفكير",
+        q: "يعتمد التفكير الناقد على العاطفة والأفكار السابقة.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ التفكير الناقد يستخلص النتائج بموضوعية بعيداً عن العاطفة والأفكار السابقة، ويفصل العاطفة عن المنطق."
+      },
+      {
+        id: "tf-92", num: 92, type: "tf", topic: "أنماط التفكير",
+        q: "المفكر الناقد يحدد متى يحتاج إلى معلومات إضافية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من سمات المفكر الناقد الدقة ومعرفة متى يحتاج إلى معلومات إضافية قبل الحكم."
+      },
+      {
+        id: "tf-93", num: 93, type: "tf", topic: "أنماط التفكير",
+        q: "التفكير الإبداعي يتصف بتنوع الإجابات المنتجة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التفكير الإبداعي فريد ومتنوع الإجابات ويتسم بالطلاقة والمرونة والأصالة والجدة."
+      },
+      {
+        id: "tf-94", num: 94, type: "tf", topic: "أنماط التفكير",
+        q: "التفكير الخرافي يتفق مع التفكير العلمي.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ التفكير الخرافي يناقض التفكير العلمي تماماً، فهو جامد وسطحي ومزاجي ويربط الأحداث بروابط وهمية."
+      },
+      {
+        id: "tf-95", num: 95, type: "tf", topic: "أنماط التفكير",
+        q: "التفكير التسلطي تفكير منفتح يقبل النقد.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ التفكير التسلطي مغلق ومتطرف يرفض الأدلة المخالفة ويقضي على النقد والإبداع."
+      },
+      {
+        id: "tf-96", num: 96, type: "tf", topic: "أنماط التفكير",
+        q: "صاحب التفكير التوفيقي يتقبل أفكار الآخرين ويعدل من أفكاره.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التفكير المساير أو التوفيقي مرن ويتقبل الآخرين ويعدل أفكاره للوصول إلى حل وسط."
+      },
+      {
+        id: "tf-97", num: 97, type: "tf", topic: "أنماط التفكير",
+        q: "التفكير الاستبصاري يصل فيه الفرد إلى الحل فجأة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التفكير الاستبصاري هو الوصول إلى الحل فجأة بعد تفكير جاد وإدراك العناصر والعلاقات."
+      },
+      {
+        id: "tf-98", num: 98, type: "tf", topic: "المعلم والبيئة",
+        q: "للمعلم والبيئة دور في نجاح عملية التفكير.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المعلم والبيئة من أهم عوامل نجاح تعليم وتنمية عملية التفكير."
+      },
+      {
+        id: "tf-99", num: 99, type: "tf", topic: "أنماط التفكير",
+        q: "التفكير الترابطي يأتي نتيجة التكرار والمحاولة والتعلم.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يقوم التفكير الترابطي على ربط المثيرات بالاستجابات نتيجة التكرار والمحاولة والتعلم."
+      },
+      {
+        id: "tf-100", num: 100, type: "tf", topic: "أنماط التفكير",
+        q: "التفكير الاستدلالي لا علاقة له باستنتاج الأحكام.",
+        answer: 1,
+        explanation: "العبارة خاطئة؛ فالتفكير الاستدلالي هو استنتاج صحة حكم من أحكام أخرى."
+      }
+    ];
+
+    const STORAGE_KEY = "thinking_skills_quiz_v1";
+    const MCQ_LETTERS = ["أ", "ب", "ج", "د"];
+    const TF_OPTIONS = ["صح ✔", "غلط ✘"];
+
+    // State
+    let state = {
+      answers: {},       // { [id]: selectedIndex }
+      bookmarks: {},     // { [id]: true }
+      quizMode: "instant", // "instant" | "exam"
+      examSubmitted: false,
+      viewMode: "list",  // "list" | "single"
+      typeFilter: "all", // "all" | "mcq" | "tf"
+      topicFilter: "all",
+      statusFilter: "all", // "all" | "unanswered" | "correct" | "wrong" | "bookmarked"
+      search: "",
+      perPage: 20,
+      page: 1,
+      singleIndex: 0,
+      order: QUESTIONS.map(q => q.id),
+      dark: false
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const saved = JSON.parse(raw);
+        if (saved.answers) state.answers = saved.answers;
+        if (saved.bookmarks) state.bookmarks = saved.bookmarks;
+        if (typeof saved.dark === "boolean") state.dark = saved.dark;
+      } catch (e) {
+        console.warn("Could not load saved state", e);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          answers: state.answers,
+          bookmarks: state.bookmarks,
+          dark: state.dark
+        }));
+      } catch (e) {
+        console.warn("Could not save state", e);
+      }
+    }
+
+    function normalizeArabic(str) {
+      return (str || "")
+        .replace(/[أإآ]/g, "ا")
+        .replace(/ة/g, "ه")
+        .replace(/ى/g, "ي")
+        .replace(/[\u064B-\u065F]/g, "")
+        .toLowerCase()
+        .trim();
+    }
+
+    const questionMap = Object.fromEntries(QUESTIONS.map(q => [q.id, q]));
+
+    function isGraded(qId) {
+      if (state.answers[qId] === undefined) return false;
+      if (state.quizMode === "instant") return true;
+      return state.examSubmitted;
+    }
+
+    function getFilteredQuestions() {
+      const searchNorm = normalizeArabic(state.search);
+      return state.order
+        .map(id => questionMap[id])
+        .filter(q => {
+          if (state.typeFilter !== "all" && q.type !== state.typeFilter) return false;
+          if (state.topicFilter !== "all" && q.topic !== state.topicFilter) return false;
+
+          const ans = state.answers[q.id];
+          const graded = isGraded(q.id);
+          if (state.statusFilter === "unanswered" && ans !== undefined) return false;
+          if (state.statusFilter === "correct" && (!graded || ans !== q.answer)) return false;
+          if (state.statusFilter === "wrong" && (!graded || ans === q.answer)) return false;
+          if (state.statusFilter === "bookmarked" && !state.bookmarks[q.id]) return false;
+
+          if (searchNorm) {
+            const haystack = normalizeArabic(
+              q.q + " " + (q.options ? q.options.join(" ") : "") + " " + q.explanation + " " + q.topic
+            );
+            if (!haystack.includes(searchNorm)) return false;
+          }
+          return true;
+        });
+    }
+
+    function updateStats() {
+      const total = QUESTIONS.length;
+      let answered = 0;
+      let correct = 0;
+      let wrong = 0;
+      let pending = 0;
+
+      for (const q of QUESTIONS) {
+        const ans = state.answers[q.id];
+        if (ans !== undefined) {
+          answered++;
+          if (isGraded(q.id)) {
+            if (ans === q.answer) correct++;
+            else wrong++;
+          } else {
+            pending++;
+          }
+        }
+      }
+
+      const gradedCount = correct + wrong;
+      const acc = gradedCount > 0 ? Math.round((correct / gradedCount) * 100) : 0;
+      const pctDone = Math.round((answered / total) * 100);
+
+      document.getElementById("statAnswered").textContent = `${answered} / ${total}`;
+      document.getElementById("statCorrect").textContent = correct;
+      document.getElementById("statWrong").textContent = wrong;
+      document.getElementById("statAccuracy").textContent = `${acc}%`;
+      document.getElementById("progressLabel").textContent = `الإنجاز: ${pctDone}%`;
+
+      document.getElementById("barCorrect").style.width = `${(correct / total) * 100}%`;
+      document.getElementById("barWrong").style.width = `${(wrong / total) * 100}%`;
+      document.getElementById("barPending").style.width = `${(pending / total) * 100}%`;
+
+      const bmCount = Object.values(state.bookmarks).filter(Boolean).length;
+      document.getElementById("bookmarkCount").textContent = bmCount;
+
+      const retryBtn = document.getElementById("retryWrongBtn");
+      retryBtn.style.display = wrong > 0 ? "inline-flex" : "none";
+
+      // Exam banner
+      const examBanner = document.getElementById("examBanner");
+      const examBannerText = document.getElementById("examBannerText");
+      const submitExamBtn = document.getElementById("submitExamBtn");
+      if (state.quizMode === "exam") {
+        examBanner.style.display = "flex";
+        if (state.examSubmitted) {
+          examBannerText.textContent = `🎓 تم تصحيح الاختبار! نتيجتك: ${correct} صح و ${wrong} غلط من أصل ${answered} سؤال تم حله (الدقة ${acc}%).`;
+          submitExamBtn.textContent = "📝 متابعة الاختبار وإخفاء النتائج";
+        } else {
+          examBannerText.textContent = `📝 وضع الاختبار نشط: قمت بحل ${answered} سؤال حتى الآن. اضغط للتصحيح وعرض التوضيحات.`;
+          submitExamBtn.textContent = "✅ إنهاء وتصحيح الاختبار";
+        }
+      } else {
+        examBanner.style.display = "none";
+      }
+    }
+
+    function renderQuestionCard(q) {
+      const ans = state.answers[q.id];
+      const graded = isGraded(q.id);
+      const isCorrect = graded && ans === q.answer;
+      const isWrong = graded && ans !== q.answer;
+      const isBookmarked = !!state.bookmarks[q.id];
+
+      const card = document.createElement("article");
+      card.className = "q-card" + (isCorrect ? " is-correct" : isWrong ? " is-wrong" : "");
+      card.dataset.qid = q.id;
+
+      const typeLabel = q.type === "mcq" ? "اختيار من متعدد" : "صح وغلط";
+      const typeClass = q.type === "mcq" ? "type-mcq" : "type-tf";
+      const options = q.type === "mcq" ? q.options : TF_OPTIONS;
+
+      let optionsHtml = "";
+      options.forEach((optText, idx) => {
+        let cls = "opt-btn";
+        let statusIcon = "";
+
+        if (graded) {
+          if (idx === q.answer) {
+            cls += " correct";
+            statusIcon = "✔";
+          } else if (idx === ans) {
+            cls += " wrong";
+            statusIcon = "✘";
+          }
+        } else if (ans === idx) {
+          cls += " selected-exam";
+          statusIcon = "●";
+        }
+
+        const letterHtml = q.type === "mcq"
+          ? `<span class="opt-letter">${MCQ_LETTERS[idx]}</span>`
+          : "";
+
+        optionsHtml += `
+          <button class="${cls}" data-qid="${q.id}" data-opt="${idx}" ${graded ? "disabled" : ""}>
+            <span class="opt-left">
+              ${letterHtml}
+              <span>${optText}</span>
+            </span>
+            <span class="opt-status">${statusIcon}</span>
+          </button>
+        `;
+      });
+
+      let expHtml = "";
+      if (graded) {
+        const correctText = q.type === "mcq"
+          ? `${MCQ_LETTERS[q.answer]}) ${q.options[q.answer]}`
+          : TF_OPTIONS[q.answer];
+        expHtml = `
+          <div class="explanation ${isCorrect ? "ok" : "bad"}">
+            <div class="exp-title">
+              ${isCorrect ? "✔ إجابة صحيحة! أحسنت" : `✘ إجابة خاطئة — الإجابة الصحيحة هي: ${correctText}`}
+            </div>
+            <div><strong>التوضيح:</strong> ${q.explanation}</div>
+          </div>
+        `;
+      }
+
+      card.innerHTML = `
+        <div class="q-header">
+          <div style="flex:1;">
+            <div class="q-meta">
+              <span class="q-num ${q.type}">#${q.num}</span>
+              <span class="badge ${typeClass}">${typeLabel}</span>
+              <span class="badge">${q.topic}</span>
+            </div>
+            <div class="q-text">${q.q}</div>
+          </div>
+          <div class="q-actions-mini">
+            ${ans !== undefined ? `<button class="icon-btn reset-one-btn" data-qid="${q.id}" title="إعادة حل هذا السؤال">↺</button>` : ""}
+            <button class="icon-btn bookmark-btn ${isBookmarked ? "bookmarked" : ""}" data-qid="${q.id}" title="${isBookmarked ? "إزالة من المحفوظة" : "حفظ السؤال للمراجعة"}">
+              ${isBookmarked ? "★" : "☆"}
+            </button>
+          </div>
+        </div>
+        <div class="options-grid ${q.type === "tf" ? "tf-grid" : ""}">
+          ${optionsHtml}
+        </div>
+        ${expHtml}
+      `;
+
+      return card;
+    }
+
+    function render() {
+      updateStats();
+      const filtered = getFilteredQuestions();
+      const container = document.getElementById("questionsContainer");
+      const navBar = document.getElementById("navBar");
+      const keyboardHint = document.getElementById("keyboardHint");
+      container.innerHTML = "";
+
+      if (filtered.length === 0) {
+        navBar.style.display = "none";
+        keyboardHint.style.display = "none";
+        container.innerHTML = `
+          <div class="empty-state">
+            <h3>لا توجد أسئلة مطابقة للفلتر الحالي</h3>
+            <p>جرّب تغيير البحث أو اختيار «الكل» من الفلاتر أعلاه.</p>
+          </div>
+        `;
+        return;
+      }
+
+      if (state.viewMode === "single") {
+        if (state.singleIndex >= filtered.length) state.singleIndex = filtered.length - 1;
+        if (state.singleIndex < 0) state.singleIndex = 0;
+
+        const q = filtered[state.singleIndex];
+        container.appendChild(renderQuestionCard(q));
+
+        navBar.style.display = "flex";
+        keyboardHint.style.display = "block";
+        navBar.innerHTML = `
+          <button class="btn btn-outline" id="prevSingleBtn" ${state.singleIndex === 0 ? "disabled" : ""}>→ السؤال السابق</button>
+          <span style="font-weight:800; color:var(--text-muted);">السؤال ${state.singleIndex + 1} من ${filtered.length}</span>
+          <button class="btn btn-primary" id="nextSingleBtn" ${state.singleIndex >= filtered.length - 1 ? "disabled" : ""}>السؤال التالي ←</button>
+        `;
+
+        document.getElementById("prevSingleBtn").onclick = () => {
+          if (state.singleIndex > 0) { state.singleIndex--; render(); }
+        };
+        document.getElementById("nextSingleBtn").onclick = () => {
+          if (state.singleIndex < filtered.length - 1) { state.singleIndex++; render(); }
+        };
+      } else {
+        keyboardHint.style.display = "none";
+        const perPage = state.perPage;
+        const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
+        if (state.page > totalPages) state.page = totalPages;
+        if (state.page < 1) state.page = 1;
+
+        const start = (state.page - 1) * perPage;
+        const slice = filtered.slice(start, start + perPage);
+
+        const frag = document.createDocumentFragment();
+        slice.forEach(q => frag.appendChild(renderQuestionCard(q)));
+        container.appendChild(frag);
+
+        if (totalPages > 1) {
+          navBar.style.display = "flex";
+          let pagesHtml = `
+            <button class="page-btn" id="prevPageBtn" ${state.page === 1 ? "disabled" : ""}>السابق</button>
+          `;
+          for (let p = 1; p <= totalPages; p++) {
+            if (p === 1 || p === totalPages || Math.abs(p - state.page) <= 2) {
+              pagesHtml += `<button class="page-btn ${p === state.page ? "active" : ""}" data-page="${p}">${p}</button>`;
+            } else if (Math.abs(p - state.page) === 3) {
+              pagesHtml += `<span style="padding:0 4px; color:var(--text-muted);">...</span>`;
+            }
+          }
+          pagesHtml += `
+            <button class="page-btn" id="nextPageBtn" ${state.page === totalPages ? "disabled" : ""}>التالي</button>
+          `;
+
+          navBar.innerHTML = `
+            <span style="font-size:0.88rem; font-weight:700; color:var(--text-muted);">
+              عرض ${start + 1} – ${Math.min(start + perPage, filtered.length)} من ${filtered.length} سؤال
+            </span>
+            <div class="nav-pages">${pagesHtml}</div>
+          `;
+
+          document.getElementById("prevPageBtn").onclick = () => {
+            if (state.page > 1) { state.page--; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+          };
+          document.getElementById("nextPageBtn").onclick = () => {
+            if (state.page < totalPages) { state.page++; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+          };
+          navBar.querySelectorAll("[data-page]").forEach(btn => {
+            btn.onclick = () => {
+              state.page = Number(btn.dataset.page);
+              render();
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            };
+          });
+        } else {
+          navBar.style.display = "none";
+        }
+      }
+    }
+
+    function applyTheme() {
+      document.body.classList.toggle("dark", state.dark);
+      document.getElementById("themeToggle").textContent = state.dark ? "☀️ الوضع النهاري" : "🌙 الوضع الليلي";
+    }
+
+    // Event Delegation on Questions Container
+    document.getElementById("questionsContainer").addEventListener("click", (e) => {
+      const optBtn = e.target.closest(".opt-btn");
+      if (optBtn && !optBtn.disabled) {
+        const qid = optBtn.dataset.qid;
+        const optIdx = Number(optBtn.dataset.opt);
+        state.answers[qid] = optIdx;
+        saveState();
+        render();
+        return;
+      }
+
+      const bmBtn = e.target.closest(".bookmark-btn");
+      if (bmBtn) {
+        const qid = bmBtn.dataset.qid;
+        state.bookmarks[qid] = !state.bookmarks[qid];
+        if (!state.bookmarks[qid]) delete state.bookmarks[qid];
+        saveState();
+        render();
+        return;
+      }
+
+      const resetOne = e.target.closest(".reset-one-btn");
+      if (resetOne) {
+        const qid = resetOne.dataset.qid;
+        delete state.answers[qid];
+        saveState();
+        render();
+      }
+    });
+
+    // Type Tabs
+    document.getElementById("typeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#typeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.typeFilter = btn.dataset.type;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    // Quiz Mode Tabs
+    document.getElementById("quizModeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#quizModeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.quizMode = btn.dataset.mode;
+      if (state.quizMode === "exam") {
+        state.examSubmitted = false;
+      }
+      render();
+    });
+
+    // View Mode Tabs
+    document.getElementById("viewModeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#viewModeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.viewMode = btn.dataset.view;
+      document.getElementById("perPageSelect").style.display = state.viewMode === "list" ? "block" : "none";
+      render();
+    });
+
+    // Status Pills
+    document.getElementById("statusPills").addEventListener("click", (e) => {
+      const pill = e.target.closest(".pill");
+      if (!pill) return;
+      document.querySelectorAll("#statusPills .pill").forEach(p => p.classList.remove("active"));
+      pill.classList.add("active");
+      state.statusFilter = pill.dataset.status;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    // Search & Topic & PerPage
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("topicFilter").addEventListener("change", (e) => {
+      state.topicFilter = e.target.value;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("perPageSelect").addEventListener("change", (e) => {
+      state.perPage = Number(e.target.value);
+      state.page = 1;
+      render();
+    });
+
+    // Exam Submit Toggle
+    document.getElementById("submitExamBtn").addEventListener("click", () => {
+      state.examSubmitted = !state.examSubmitted;
+      render();
+    });
+
+    // Theme Toggle
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      state.dark = !state.dark;
+      applyTheme();
+      saveState();
+    });
+
+    // Shuffle
+    document.getElementById("shuffleBtn").addEventListener("click", () => {
+      for (let i = state.order.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [state.order[i], state.order[j]] = [state.order[j], state.order[i]];
+      }
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    // Retry Wrong Only
+    document.getElementById("retryWrongBtn").addEventListener("click", () => {
+      const wrongIds = QUESTIONS
+        .filter(q => isGraded(q.id) && state.answers[q.id] !== q.answer)
+        .map(q => q.id);
+      if (wrongIds.length === 0) return;
+
+      wrongIds.forEach(id => delete state.answers[id]);
+      saveState();
+
+      // Switch filter to unanswered so user sees them cleanly
+      state.statusFilter = "unanswered";
+      document.querySelectorAll("#statusPills .pill").forEach(p => {
+        p.classList.toggle("active", p.dataset.status === "unanswered");
+      });
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    // Reset All
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      if (!confirm("هل تريد مسح جميع إجاباتك والبدء من جديد؟")) return;
+      state.answers = {};
+      state.examSubmitted = false;
+      state.order = QUESTIONS.map(q => q.id);
+      state.page = 1;
+      state.singleIndex = 0;
+      saveState();
+      render();
+    });
+
+    // Keyboard shortcuts in Single Question mode
+    document.addEventListener("keydown", (e) => {
+      if (state.viewMode !== "single") return;
+      if (document.activeElement && ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+
+      const filtered = getFilteredQuestions();
+      if (!filtered.length) return;
+      const q = filtered[state.singleIndex];
+
+      if (e.key === "ArrowLeft") {
+        if (state.singleIndex < filtered.length - 1) { state.singleIndex++; render(); }
+      } else if (e.key === "ArrowRight") {
+        if (state.singleIndex > 0) { state.singleIndex--; render(); }
+      } else if (!isGraded(q.id)) {
+        const maxOpts = q.type === "mcq" ? 4 : 2;
+        const num = Number(e.key);
+        if (num >= 1 && num <= maxOpts) {
+          state.answers[q.id] = num - 1;
+          saveState();
+          render();
+        }
+      }
+    });
+
+    // Init
+    loadState();
+    applyTheme();
+    render();
+  </script>
+</body>
+</html>

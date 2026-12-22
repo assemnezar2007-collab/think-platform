@@ -1,0 +1,1610 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أسئلة الدفعات السابقة (داتا) — ١١٠ سؤال تفاعلي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --surface: #ffffff;
+      --surface-soft: #f7f9fd;
+      --text: #1b2436;
+      --text-muted: #5a667d;
+      --border: #dfe6f2;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --primary-soft: #e8f0fe;
+      --teal: #0f766e;
+      --teal-soft: #e6f6f4;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --success-border: #22c55e;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --danger-border: #ef4444;
+      --warning: #b45309;
+      --warning-bg: #fef3c7;
+      --shadow: 0 4px 20px rgba(27, 36, 54, 0.06);
+      --radius: 16px;
+    }
+
+    body.dark {
+      --bg: #0c1220;
+      --surface: #151e30;
+      --surface-soft: #1d2840;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #293856;
+      --primary: #60a5fa;
+      --primary-hover: #93c5fd;
+      --primary-soft: rgba(96, 165, 250, 0.16);
+      --teal: #2dd4bf;
+      --teal-soft: rgba(45, 212, 191, 0.14);
+      --amber: #fbbf24;
+      --amber-soft: rgba(251, 191, 36, 0.14);
+      --success: #4ade80;
+      --success-bg: rgba(34, 197, 94, 0.16);
+      --success-border: #22c55e;
+      --danger: #f87171;
+      --danger-bg: rgba(239, 68, 68, 0.16);
+      --danger-border: #ef4444;
+      --warning: #fbbf24;
+      --warning-bg: rgba(251, 191, 36, 0.14);
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+      transition: background 0.25s ease, color 0.25s ease;
+      padding-bottom: 60px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 55%, #0f766e 100%);
+      color: #fff;
+      padding: 28px 20px 34px;
+      box-shadow: 0 8px 30px rgba(29, 78, 216, 0.22);
+    }
+
+    .hero-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hero-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .hero p {
+      opacity: 0.93;
+      font-size: 0.95rem;
+      margin-top: 2px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.88rem;
+      border: 1px solid transparent;
+      border-radius: 11px;
+      padding: 8px 14px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+    body.dark .btn-primary {
+      color: #0b1320;
+    }
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-danger-soft {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border-color: transparent;
+    }
+    .btn-danger-soft:hover {
+      border-color: var(--danger-border);
+    }
+
+    .btn-success {
+      background: #16a34a;
+      color: #fff;
+    }
+    .btn-success:hover {
+      filter: brightness(0.92);
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: -18px auto 0;
+      padding: 0 16px;
+    }
+
+    .stats-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      position: sticky;
+      top: 10px;
+      z-index: 30;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .stat-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 12px;
+      text-align: center;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .stat-value {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-top: 1px;
+    }
+
+    .stat-value.ok { color: var(--success); }
+    .stat-value.bad { color: var(--danger); }
+    .stat-value.accent { color: var(--primary); }
+
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .progress-track {
+      flex: 1;
+      height: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      display: flex;
+    }
+
+    .progress-correct {
+      background: #22c55e;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-wrong {
+      background: #ef4444;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-pending {
+      background: var(--primary);
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-text {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .controls-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .info-note {
+      background: var(--primary-soft);
+      color: var(--text);
+      border: 1px solid rgba(29, 78, 216, 0.22);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.86rem;
+      line-height: 1.65;
+    }
+
+    .tabs-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tab-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: var(--surface-soft);
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .tab-btn {
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 7px 13px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(29, 78, 216, 0.25);
+    }
+    body.dark .tab-btn.active {
+      color: #0b1320;
+    }
+
+    .mode-switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .filters-row {
+      display: grid;
+      grid-template-columns: 1.5fr auto;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .input, .select {
+      font-family: inherit;
+      font-size: 0.9rem;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 9px 13px;
+      outline: none;
+      width: 100%;
+      transition: border-color 0.2s ease;
+    }
+
+    .input:focus, .select:focus {
+      border-color: var(--primary);
+    }
+
+    .status-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .pills-left, .pills-right {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .pill {
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .pill.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .exam-banner {
+      background: var(--warning-bg);
+      color: var(--warning);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .questions-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      transition: border-color 0.2s ease;
+    }
+
+    .q-card.is-correct {
+      border-right: 5px solid var(--success-border);
+    }
+
+    .q-card.is-wrong {
+      border-right: 5px solid var(--danger-border);
+    }
+
+    .q-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .q-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 28px;
+      padding: 0 9px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      background: var(--primary);
+      color: #fff;
+    }
+    body.dark .q-num {
+      color: #0b1320;
+    }
+
+    .badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .badge.repeat {
+      background: var(--amber-soft);
+      color: var(--amber);
+      border-color: transparent;
+    }
+
+    .badge.concept {
+      background: var(--teal-soft);
+      color: var(--teal);
+      border-color: transparent;
+    }
+
+    .q-text {
+      font-size: 1.07rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .q-actions-mini {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      transition: all 0.18s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .icon-btn.bookmarked {
+      background: var(--warning-bg);
+      color: #d97706;
+      border-color: #f59e0b;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .opt-btn {
+      font-family: inherit;
+      text-align: right;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: all 0.18s ease;
+      line-height: 1.55;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      transform: translateY(-1px);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .opt-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .opt-btn.selected-exam {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .opt-btn.correct {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .opt-btn.correct .opt-letter {
+      background: var(--success-border);
+      color: #fff;
+      border-color: var(--success-border);
+    }
+
+    .opt-btn.wrong {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+      color: var(--danger);
+      font-weight: 700;
+    }
+
+    .opt-btn.wrong .opt-letter {
+      background: var(--danger-border);
+      color: #fff;
+      border-color: var(--danger-border);
+    }
+
+    .opt-status {
+      font-size: 1.05rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .explanation {
+      margin-top: 14px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      line-height: 1.75;
+      animation: fadeIn 0.22s ease;
+    }
+
+    .explanation.ok {
+      background: var(--success-bg);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: var(--text);
+    }
+
+    .explanation.bad {
+      background: var(--danger-bg);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: var(--text);
+    }
+
+    .exp-title {
+      font-weight: 800;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .explanation.ok .exp-title { color: var(--success); }
+    .explanation.bad .exp-title { color: var(--danger); }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .nav-bar {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .nav-pages {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .page-btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.85rem;
+      min-width: 36px;
+      height: 36px;
+      padding: 0 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .page-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    body.dark .page-btn.active {
+      color: #0b1320;
+    }
+
+    .page-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 46px 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .empty-state h3 {
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .keyboard-hint {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .filters-row {
+        grid-template-columns: 1fr;
+      }
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+      .stats-card {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-title-wrap">
+        <div class="hero-icon">🗂️</div>
+        <div>
+          <h1>أسئلة الدفعات السابقة (داتا)</h1>
+          <p>أسئلة التفكير الإبداعي كاملة (١١٠ سؤال اختيار من متعدد) مع التصحيح الفوري، والتوضيح، وخيار إزالة التكرار</p>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-glass" id="themeToggle" title="تبديل الوضع الليلي والنهاري">🌙 الوضع الليلي</button>
+        <button class="btn btn-glass" id="shuffleBtn" title="خلط ترتيب الأسئلة">🔀 ترتيب عشوائي</button>
+        <button class="btn btn-glass" id="resetBtn" title="مسح جميع الإجابات والبدء من جديد">🔄 بدء من جديد</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Live Stats Dashboard -->
+    <section class="stats-card">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">تم الحل</div>
+          <div class="stat-value accent" id="statAnswered">0 / 110</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات صحيحة ✔</div>
+          <div class="stat-value ok" id="statCorrect">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات خاطئة ✘</div>
+          <div class="stat-value bad" id="statWrong">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">نسبة الدقة</div>
+          <div class="stat-value" id="statAccuracy">0%</div>
+        </div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-track">
+          <div class="progress-correct" id="barCorrect" style="width:0%"></div>
+          <div class="progress-wrong" id="barWrong" style="width:0%"></div>
+          <div class="progress-pending" id="barPending" style="width:0%"></div>
+        </div>
+        <div class="progress-text" id="progressLabel">الإنجاز: 0%</div>
+      </div>
+    </section>
+
+    <!-- Controls Panel -->
+    <section class="controls-card">
+      <div class="info-note">
+        💡 <strong>ملاحظة ذكية للمذاكرة:</strong> يحتوي ملف الداتا على <strong>١١٠ سؤال</strong>، وتتكرر فيه بعض الأسئلة المهمة بصيغ أو ترتيب اختيارات مختلف. يمكنك حل <strong>كل أسئلة الملف (١١٠)</strong> للتدريب المكثف، أو تفعيل عرض <strong>الأسئلة الفريدة بدون تكرار</strong> لمراجعة الأفكار الأساسية بسرعة مع معرفة عدد مرات تكرار كل سؤال في الداتا!
+      </div>
+
+      <div class="tabs-row">
+        <div class="tab-group" id="scopeTabs">
+          <button class="tab-btn active" data-scope="all">كل أسئلة الملف (110)</button>
+          <button class="tab-btn" data-scope="unique-concept">✨ الأفكار الفريدة بدون تكرار (14)</button>
+          <button class="tab-btn" data-scope="unique-text">📝 الصيغ المختلفة فقط (22)</button>
+        </div>
+
+        <div class="mode-switch">
+          <div class="tab-group" id="quizModeTabs">
+            <button class="tab-btn active" data-mode="instant">⚡ تصحيح فوري</button>
+            <button class="tab-btn" data-mode="exam">📝 وضع الاختبار</button>
+          </div>
+          <div class="tab-group" id="viewModeTabs">
+            <button class="tab-btn active" data-view="list">📋 قائمة</button>
+            <button class="tab-btn" data-view="single">🎯 سؤال بسؤال</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filters-row">
+        <input type="text" id="searchInput" class="input" placeholder="🔍 ابحث في الأسئلة أو التوضيحات (مثال: المجرد، النمطي، الذكاء، التحليلي)..." />
+        <select id="perPageSelect" class="select" style="width:auto; min-width: 150px;">
+          <option value="10">10 أسئلة / صفحة</option>
+          <option value="20" selected>20 سؤالاً / صفحة</option>
+          <option value="50">50 سؤالاً / صفحة</option>
+          <option value="110">عرض الكل</option>
+        </select>
+      </div>
+
+      <div class="status-pills">
+        <div class="pills-left" id="statusPills">
+          <button class="pill active" data-status="all">الكل</button>
+          <button class="pill" data-status="unanswered">لم يُحل بعد</button>
+          <button class="pill" data-status="correct">الصحيحة ✔</button>
+          <button class="pill" data-status="wrong">الخاطئة ✘</button>
+          <button class="pill" data-status="bookmarked">المحفوظة ⭐ (<span id="bookmarkCount">0</span>)</button>
+        </div>
+        <div class="pills-right">
+          <button class="btn btn-danger-soft" id="retryWrongBtn" style="display:none;">🔁 إعادة حل الأخطاء فقط</button>
+        </div>
+      </div>
+
+      <div class="exam-banner" id="examBanner" style="display:none;">
+        <span id="examBannerText">📝 أنت الآن في وضع الاختبار: اختر إجاباتك أولاً دون ظهور النتيجة، ثم اضغط على زر التصحيح.</span>
+        <button class="btn btn-success" id="submitExamBtn">✅ إنهاء وتصحيح الاختبار</button>
+      </div>
+    </section>
+
+    <!-- Questions Area -->
+    <section id="questionsContainer" class="questions-list"></section>
+
+    <!-- Pagination / Single Navigation -->
+    <section id="navBar" class="nav-bar" style="display:none;"></section>
+    <div id="keyboardHint" class="keyboard-hint" style="display:none;">
+      اختصارات لوحة المفاتيح في وضع السؤال الواحد: الأسهم يمين/يسار للتنقل بين الأسئلة، والأرقام 1-4 لاختيار الإجابة.
+    </div>
+  </main>
+
+  <script>
+    const CONCEPTS = {
+      general_thinking: {
+        label: "معنى التفكير العام",
+        explanation: "المعنى العام للتفكير يشمل كل نشاط عقلي أدواته الرموز (كالألفاظ والصور الذهنية والمعاني والأرقام)، بخلاف المعنى الخاص الذي يقتصر على حل المشكلات بالذهن."
+      },
+      experience_skill: {
+        label: "مهارة التفكير والخبرة",
+        explanation: "عرّف إدوارد دي بونو التفكير بأنه مهارة عملية يمارس بها الفرد ذكاءه اعتماداً على الخبرة لتحقيق هدف معين."
+      },
+      stereotypical: {
+        label: "التفكير النمطي",
+        explanation: "التفكير النمطي هو التفكير الجامد الذي يعتمد على الأفكار الجاهزة المستمدة من العادات والتقاليد والموروثات الثقافية دون فحص أو تجديد."
+      },
+      intelligence_relation: {
+        label: "العلاقة بين الذكاء والتفكير",
+        explanation: "الذكاء قدرة عقلية كامنة، أما التفكير فهو المهارة والعملية التي توجّه الذكاء وتستثمره للوصول إلى الهدف وحل المشكلات."
+      },
+      thinking_traits: {
+        label: "سمات التفكير",
+        explanation: "أبرز سمات التفكير أنه نشاط أو سلوك ذهني يصدر عن الدماغ وله غاية (وعلى الرغم من أنه غير ملموس أيضاً، إلا أن نموذج الإجابة المعتمد في الداتا يختار «هو نشاط ذهني صادر عن الدماغ» كإجابة نموذجية)."
+      },
+      basic_level: {
+        label: "المستوى الأول (التفكير الأساسي)",
+        explanation: "المستوى الأول من التفكير هو التفكير الأساسي، ويتطلب اكتساب المعرفة والاستيعاب ومهارات الملاحظة والمقارنة والتصنيف قبل الانتقال للمستوى المركب."
+      },
+      effective_thinking: {
+        label: "التفكير الفعال",
+        explanation: "التفكير الفعال هو التفكير المنظم الذي يتبع أساليب ومنهجية سليمة ومعلومات دقيقة وموضوعية، بخلاف التفكير العشوائي أو غير الفعال."
+      },
+      thinking_benefits: {
+        label: "مزايا التفكير",
+        explanation: "من أهم مزايا التفكير أنه يمكّن الإنسان عبر الرموز من استعراض الماضي والاستفادة من الخبرات السابقة والتنبؤ بالمستقبل والاستعداد له."
+      },
+      thinking_components: {
+        label: "مكونات التفكير",
+        explanation: "تشمل مكونات التفكير الاعتقادات/الاعتمادات والاتجاهات التي تحدد وتوجّه الأفكار (وردت في ملف الداتا بلفظ «الاعتمادات التي تحدد الأفكار» وهي الإجابة المعتمدة في النموذج)."
+      },
+      abstract_thinking: {
+        label: "التفكير المجرد",
+        explanation: "التفكير المجرد أرقى من الحسي والتصويري؛ لأنه يعتمد على معاني الأشياء وما يقابلها من ألفاظ وأرقام ورموز، ويتقدم بتقدم اللغة."
+      },
+      complex_level: {
+        label: "المستوى الثاني (التفكير المركب)",
+        explanation: "المستوى الثاني من التفكير هو التفكير المركب، ويتطلب عدة عمليات عقلية متداخلة ومجهوداً ذهنياً وإصدار أحكام وحلول مركبة."
+      },
+      analytical_thinking: {
+        label: "التفكير التحليلي",
+        explanation: "التفكير التحليلي هو التفكير الذي يتطلب فحص وتحليل المعلومات وتفكيكها إلى عناصرها ومكوناتها لاكتشاف العلاقات والأنماط بينها."
+      },
+      creative_thinking: {
+        label: "التفكير الإبداعي",
+        explanation: "التفكير الإبداعي هو النشاط العقلي الذي ينتج أفكاراً جديدة وأصيلة وغير مألوفة، ويتصف بالطلاقة والمرونة والأصالة بعيداً عن العادات والجمود."
+      },
+      specific_thinking: {
+        label: "معنى التفكير الخاص",
+        explanation: "المعنى الخاص للتفكير يركز على حل المشكلات بالذهن فقط، بينما المعنى العام أوسع ويشمل كل نشاط عقلي أدواته الرموز."
+      }
+    };
+
+    const RAW_QUESTIONS = [
+      // Page 1 (1-9)
+      [1, "general_thinking", "ما هو معنى التفكير العام؟", ["هو حل المشكلات بالذهن فقط", "هو مجرد تذكر المعلومات", "هو نشاط جسدي فقط", "هو كل نشاط عمل أدواته الرموز"], 3],
+      [2, "experience_skill", "ما هي مهارة التفكير التي تعتمد على الخبرة؟", ["هي مهارة غير قابلة للتعلم", "هي مهارة تعتمد على الحظ", "هي مهارة عملية يمارس بها الفرد ذكاءه", "هي مهارة تعتمد على الصدفة"], 2],
+      [3, "stereotypical", "ما هو التفكير النمطي؟", ["هو التفكير الإبداعي", "هو التفكير التحليلي", "هو التفكير النقدي", "هو التفكير الذي يعتمد على العادات والموروثات"], 3],
+      [4, "intelligence_relation", "ما هي العلاقة بين الذكاء والتفكير؟", ["التفكير لا علاقة له بالذكاء", "الذكاء هو مهارة واحدة فقط", "الذكاء هو فقط القدرة على الحفظ", "التفكير هو الذي يوجه الذكاء للوصول إلى الهدف"], 3],
+      [5, "thinking_traits", "ما هي إحدى سمات التفكير؟", ["هو مجرد تذكر المعلومات", "هو نشاط جسدي فقط", "هو نشاط ذهني صادر عن الدماغ", "هو نشاط غير ملموس"], 2],
+      [6, "basic_level", "ما هو المستوى الأول من التفكير؟", ["هو التفكير النقدي", "هو التفكير المعقد", "هو التفكير الأساسي الذي يتطلب المعرفة والاستيعاب", "هو التفكير الإبداعي"], 2],
+      [7, "effective_thinking", "ما هو التفكير الفعال؟", ["هو التفكير غير المنظم", "هو الذي يتبع أساليب ومنهجية سليمة", "هو التفكير العشوائي", "هو التفكير السلبي"], 1],
+      [8, "thinking_benefits", "ما هي إحدى مزايا التفكير؟", ["يقلل من القدرة على اتخاذ القرارات", "يؤدي إلى الفشل", "يؤدي إلى التوتر والقلق", "يساعد الإنسان على استعراض الماضي والاستفادة من الخبرات"], 3],
+      [9, "thinking_components", "ما هي إحدى مكونات التفكير؟", ["الذاكرة فقط", "الحدس فقط", "الاعتمادات التي تحدد الأفكار", "الذكاء فقط"], 2],
+
+      // Page 2 (10-18)
+      [10, "abstract_thinking", "ما هو التفكير المجرد؟", ["يعتمد على الأشياء الملموسة فقط", "يعتمد على معاني الأشياء وما يقابلها من ألفاظ", "يعتمد على العواطف فقط", "يعتمد على التجربة الشخصية فقط"], 1],
+      [11, "stereotypical", "ما هو التفكير النمطي؟", ["هو التفكير الإبداعي", "هو التفكير التحليلي", "هو التفكير النقدي", "هو التفكير الذي يعتمد على العادات والموروثات"], 3],
+      [12, "thinking_traits", "ما هي إحدى سمات التفكير؟", ["هو مجرد تذكر المعلومات", "هو نشاط جسدي فقط", "هو نشاط ذهني صادر عن الدماغ", "هو نشاط غير ملموس"], 2],
+      [13, "complex_level", "ما هو المستوى الثاني من التفكير؟", ["هو التفكير النقدي فقط", "هو التفكير المركب الذي يتطلب عدة عمليات عقلية", "هو التفكير الأساسي الذي يتطلب المعرفة فقط", "هو التفكير العشوائي"], 1],
+      [14, "intelligence_relation", "ما هي العلاقة بين الذكاء والتفكير؟", ["التفكير هو فقط القدرة على الحفظ", "الذكاء هو مهارة واحدة فقط", "الذكاء لا علاقة له بالتفكير", "التفكير هو الذي يوجه الذكاء للوصول إلى الهدف"], 3],
+      [15, "effective_thinking", "ما هو التفكير الفعال؟", ["هو التفكير غير المنظم", "هو الذي يتبع أساليب ومنهجية سليمة", "هو التفكير العشوائي", "هو التفكير السلبي"], 1],
+      [16, "thinking_benefits", "ما هي إحدى مزايا التفكير؟", ["يقلل من القدرة على اتخاذ القرارات", "يؤدي إلى الفشل", "يؤدي إلى التوتر والقلق", "يساعد الإنسان على استعراض الماضي والاستفادة من الخبرات"], 3],
+      [17, "abstract_thinking", "ما هو التفكير المجرد؟", ["يعتمد على معاني الأشياء وما يقابلها من ألفاظ", "يعتمد على الأشياء الملموسة فقط", "يعتمد على التجربة الشخصية فقط", "يعتمد على العواطف فقط"], 0],
+      [18, "thinking_components", "ما هي إحدى مكونات التفكير؟", ["الاعتمادات التي تحدد الأفكار", "الذكاء فقط", "الذاكرة فقط", "الحدس فقط"], 0],
+
+      // Page 3 (19-27)
+      [19, "analytical_thinking", "ما هو التفكير التحليلي؟", ["هو التفكير الذي يعتمد على التجربة الشخصية", "هو التفكير الذي يعتمد على العواطف", "هو التفكير الذي يعتمد على الحظ", "هو التفكير الذي يتطلب تحليل المعلومات"], 3],
+      [20, "creative_thinking", "ما هو التفكير الإبداعي؟", ["هو التفكير الذي ينتج أفكار جديدة", "هو التفكير الذي يعتمد على المعلومات القديمة", "هو التفكير الذي لا يتطلب أي جهد عقلي", "هو التفكير الذي يعتمد على العادات"], 0],
+      [21, "specific_thinking", "ما هو معنى التفكير الخاص؟", ["حل المشكلات بالذهن فقط", "هو كل نشاط عمل أدواته الرموز", "هو مجرد تذكر المعلومات", "هو نشاط جسدي فقط"], 0],
+      [22, "effective_thinking", "ما هي إحدى سمات التفكير الفعال؟", ["يؤدي إلى الفشل", "يعتمد على العواطف فقط", "يتبع أساليب ومنهجية سليمة", "يقلل من القدرة على اتخاذ القرارات"], 2],
+      [23, "abstract_thinking", "ما هو التفكير المجرد؟", ["يعتمد على الأشياء الملموسة فقط", "يعتمد على معاني الأشياء وما يقابلها من ألفاظ", "يعتمد على التجربة الشخصية فقط", "يعتمد على العواطف فقط"], 1],
+      [24, "complex_level", "ما هو التفكير المركب؟", ["هو التفكير الأساسي", "يتطلب عدة عمليات عقلية", "هو التفكير النقدي فقط", "هو التفكير العشوائي"], 1],
+      [25, "intelligence_relation", "ما هي العلاقة بين التفكير والذكاء؟", ["الذكاء يعتمد على الحظ فقط", "الذكاء هو مهارة واحدة فقط", "التفكير لا علاقة له بالذكاء", "التفكير يوجه الذكاء للوصول إلى الهدف"], 3],
+      [26, "stereotypical", "ما هو التفكير النمطي؟", ["يعتمد على العادات والموروثات", "هو التفكير التحليلي", "هو التفكير الإبداعي", "هو التفكير النقدي"], 0],
+      [27, "thinking_components", "ما هي إحدى مكونات التفكير؟", ["الاعتمادات التي تحدد الأفكار", "الذكاء فقط", "الذاكرة فقط", "الحدس فقط"], 0],
+
+      // Page 4 (28-36)
+      [28, "analytical_thinking", "ما هو التفكير التحليلي؟", ["يعتمد على التجربة الشخصية", "يعتمد على العواطف", "يعتمد على الحظ", "يتطلب تحليل المعلومات"], 3],
+      [29, "thinking_benefits", "ما هي مزايا التفكير؟", ["يؤدي إلى الفشل", "يقلل من القدرة على اتخاذ القرارات", "يساعد الإنسان على استعراض الماضي والاستفادة من الخبرات", "يؤدي إلى التوتر والقلق"], 2],
+      [30, "basic_level", "ما هو مستوى التفكير الأساسي؟", ["يتطلب التفكير النقدي", "يتطلب التفكير المركب", "يتطلب التفكير الإبداعي", "يتطلب المعرفة والاستيعاب"], 3],
+      [31, "abstract_thinking", "ما هو التفكير المجرد؟", ["يعتمد على العواطف فقط", "يعتمد على معاني الأشياء وما يقابلها من ألفاظ", "يعتمد على التجربة الشخصية فقط", "يعتمد على الأشياء الملموسة فقط"], 1],
+      [32, "effective_thinking", "ما هي إحدى سمات التفكير الفعال؟", ["يؤدي إلى الفشل", "يقلل من القدرة على اتخاذ القرارات", "يتبع أساليب ومنهجية سليمة", "يعتمد على العواطف فقط"], 2],
+      [33, "complex_level", "ما هو التفكير المركب؟", ["هو التفكير العشوائي", "يتطلب عدة عمليات عقلية", "هو التفكير النقدي فقط", "هو التفكير الأساسي"], 1],
+      [34, "intelligence_relation", "ما هي العلاقة بين التفكير والذكاء؟", ["الذكاء هو مهارة واحدة فقط", "التفكير يوجه الذكاء للوصول إلى الهدف", "التفكير لا علاقة له بالذكاء", "الذكاء يعتمد على الحظ فقط"], 1],
+      [35, "analytical_thinking", "ما هو التفكير التحليلي؟", ["يعتمد على الحظ", "يعتمد على التجربة الشخصية", "يعتمد على العواطف", "يتطلب تحليل المعلومات"], 3],
+      [36, "creative_thinking", "ما هو التفكير الإبداعي؟", ["هو التفكير الذي لا يتطلب أي جهد عقلي", "هو التفكير الذي ينتج أفكار جديدة", "هو التفكير الذي يعتمد على العادات", "هو التفكير الذي يعتمد على المعلومات القديمة"], 1],
+
+      // Page 5 (37-45)
+      [37, "effective_thinking", "ما هو التفكير الفعال؟", ["هو التفكير العشوائي", "هو التفكير السلبي", "هو الذي يتبع أساليب ومنهجية سليمة", "هو التفكير غير المنظم"], 2],
+      [38, "thinking_benefits", "ما هي إحدى مزايا التفكير؟", ["يقلل من القدرة على اتخاذ القرارات", "يؤدي إلى الفشل", "يساعد الإنسان على استعراض الماضي والاستفادة من الخبرات", "يؤدي إلى التوتر والقلق"], 2],
+      [39, "thinking_components", "ما هي مكونات التفكير؟", ["الذكاء فقط", "الذاكرة فقط", "الحدس فقط", "الاعتمادات التي تحدد الأفكار"], 3],
+      [40, "stereotypical", "ما هو التفكير النمطي؟", ["هو التفكير التحليلي", "هو التفكير النقدي", "يعتمد على العادات والموروثات", "هو التفكير الإبداعي"], 2],
+      [41, "abstract_thinking", "ما هو التفكير المجرد؟", ["يعتمد على معاني الأشياء وما يقابلها من ألفاظ", "يعتمد على العواطف فقط", "يعتمد على التجربة الشخصية فقط", "يعتمد على الأشياء الملموسة فقط"], 0],
+      [42, "effective_thinking", "ما هي إحدى سمات التفكير الفعال؟", ["يقلل من القدرة على اتخاذ القرارات", "يعتمد على العواطف فقط", "يؤدي إلى الفشل", "يتبع أساليب ومنهجية سليمة"], 3],
+      [43, "complex_level", "ما هو التفكير المركب؟", ["يتطلب عدة عمليات عقلية", "هو التفكير العشوائي", "هو التفكير الأساسي", "هو التفكير النقدي فقط"], 0],
+      [44, "intelligence_relation", "ما هي العلاقة بين التفكير والذكاء؟", ["الذكاء هو مهارة واحدة فقط", "التفكير يوجه الذكاء للوصول إلى الهدف", "التفكير لا علاقة له بالذكاء", "الذكاء يعتمد على الحظ فقط"], 1],
+      [45, "analytical_thinking", "ما هو التفكير التحليلي؟", ["يتطلب تحليل المعلومات", "يعتمد على العواطف", "يعتمد على التجربة الشخصية", "يعتمد على الحظ"], 0],
+
+      // Page 6 (46-54)
+      [46, "thinking_benefits", "ما هي مزايا التفكير؟", ["يقلل من القدرة على اتخاذ القرارات", "يؤدي إلى التوتر والقلق", "يؤدي إلى الفشل", "يساعد الإنسان على استعراض الماضي والاستفادة من الخبرات"], 3],
+      [47, "creative_thinking", "ما هو التفكير الإبداعي؟", ["هو التفكير الذي ينتج أفكار جديدة", "هو التفكير الذي لا يتطلب أي جهد عقلي", "هو التفكير الذي يعتمد على العادات", "هو التفكير الذي يعتمد على المعلومات القديمة"], 0],
+      [48, "effective_thinking", "ما هو التفكير الفعال؟", ["هو الذي يتبع أساليب ومنهجية سليمة", "هو التفكير السلبي", "هو التفكير العشوائي", "هو التفكير غير المنظم"], 0],
+      [49, "thinking_components", "ما هي إحدى مكونات التفكير؟", ["الذاكرة فقط", "الاعتمادات التي تحدد الأفكار", "الحدس فقط", "الذكاء فقط"], 1],
+      [50, "stereotypical", "ما هو التفكير النمطي؟", ["هو التفكير النقدي", "هو التفكير التحليلي", "يعتمد على العادات والموروثات", "هو التفكير الإبداعي"], 2],
+      [51, "specific_thinking", "ما هو معنى التفكير الخاص؟", ["هو مجرد تذكر المعلومات", "هو نشاط جسدي فقط", "هو كل نشاط عمل أدواته الرموز", "حل المشكلات بالذهن فقط"], 3],
+      [52, "effective_thinking", "ما هي إحدى سمات التفكير الفعال؟", ["يقلل من القدرة على اتخاذ القرارات", "يعتمد على العواطف فقط", "يؤدي إلى الفشل", "يتبع أساليب ومنهجية سليمة"], 3],
+      [53, "abstract_thinking", "ما هو التفكير المجرد؟", ["يعتمد على معاني الأشياء وما يقابلها من ألفاظ", "يعتمد على التجربة الشخصية فقط", "يعتمد على العواطف فقط", "يعتمد على الأشياء الملموسة فقط"], 0],
+      [54, "complex_level", "ما هو التفكير المركب؟", ["هو التفكير النقدي فقط", "هو التفكير العشوائي", "يتطلب عدة عمليات عقلية", "هو التفكير الأساسي"], 2],
+
+      // Page 7 (55-63)
+      [55, "intelligence_relation", "ما هي العلاقة بين التفكير والذكاء؟", ["التفكير يوجه الذكاء للوصول إلى الهدف", "الذكاء يعتمد على الحظ فقط", "الذكاء هو مهارة واحدة فقط", "التفكير لا علاقة له بالذكاء"], 0],
+      [56, "analytical_thinking", "ما هو التفكير التحليلي؟", ["يتطلب تحليل المعلومات", "يعتمد على التجربة الشخصية", "يعتمد على العواطف", "يعتمد على الحظ"], 0],
+      [57, "thinking_benefits", "ما هي مزايا التفكير؟", ["يساعد الإنسان على استعراض الماضي والاستفادة من الخبرات", "يؤدي إلى التوتر والقلق", "يؤدي إلى الفشل", "يقلل من القدرة على اتخاذ القرارات"], 0],
+      [58, "thinking_components", "ما هي إحدى مكونات التفكير؟", ["الاعتمادات التي تحدد الأفكار", "الحدس فقط", "الذكاء فقط", "الذاكرة فقط"], 0],
+      [59, "stereotypical", "ما هو التفكير النمطي؟", ["هو التفكير التحليلي", "هو التفكير الإبداعي", "يعتمد على العادات والموروثات", "هو التفكير النقدي"], 2],
+      [60, "creative_thinking", "ما هو التفكير الإبداعي؟", ["هو التفكير الذي ينتج أفكار جديدة", "هو التفكير الذي يعتمد على المعلومات القديمة", "هو التفكير الذي يعتمد على العادات", "هو التفكير الذي لا يتطلب أي جهد عقلي"], 0],
+      [61, "specific_thinking", "ما هو معنى التفكير الخاص؟", ["حل المشكلات بالذهن فقط", "هو كل نشاط عمل أدواته الرموز", "هو مجرد تذكر المعلومات", "هو نشاط جسدي فقط"], 0],
+      [62, "effective_thinking", "ما هي إحدى سمات التفكير الفعال؟", ["يؤدي إلى الفشل", "يتبع أساليب ومنهجية سليمة", "يعتمد على العواطف فقط", "يقلل من القدرة على اتخاذ القرارات"], 1],
+      [63, "complex_level", "ما هو التفكير المركب؟", ["هو التفكير النقدي فقط", "يتطلب عدة عمليات عقلية", "هو التفكير العشوائي", "هو التفكير الأساسي"], 1],
+
+      // Page 8 (64-72)
+      [64, "abstract_thinking", "ما هو التفكير المجرد؟", ["يعتمد على العواطف فقط", "يعتمد على معاني الأشياء وما يقابلها من ألفاظ", "يعتمد على الأشياء الملموسة فقط", "يعتمد على التجربة الشخصية فقط"], 1],
+      [65, "intelligence_relation", "ما هي العلاقة بين التفكير والذكاء؟", ["الذكاء هو مهارة واحدة فقط", "الذكاء يعتمد على الحظ فقط", "التفكير يوجه الذكاء للوصول إلى الهدف", "التفكير لا علاقة له بالذكاء"], 2],
+      [66, "analytical_thinking", "ما هو التفكير التحليلي؟", ["يعتمد على العواطف", "يتطلب تحليل المعلومات", "يعتمد على التجربة الشخصية", "يعتمد على الحظ"], 1],
+      [67, "thinking_benefits", "ما هي مزايا التفكير؟", ["يؤدي إلى التوتر والقلق", "يقلل من القدرة على اتخاذ القرارات", "يساعد الإنسان على استعراض الماضي والاستفادة من الخبرات", "يؤدي إلى الفشل"], 2],
+      [68, "thinking_components", "ما هي إحدى مكونات التفكير؟", ["الذاكرة فقط", "الحدس فقط", "الاعتمادات التي تحدد الأفكار", "الذكاء فقط"], 2],
+      [69, "stereotypical", "ما هو التفكير النمطي؟", ["هو التفكير التحليلي", "يعتمد على العادات والموروثات", "هو التفكير النقدي", "هو التفكير الإبداعي"], 1],
+      [70, "creative_thinking", "ما هو التفكير الإبداعي؟", ["هو التفكير الذي يعتمد على المعلومات القديمة", "هو التفكير الذي يعتمد على العادات", "هو التفكير الذي ينتج أفكار جديدة", "هو التفكير الذي لا يتطلب أي جهد عقلي"], 2],
+      [71, "specific_thinking", "ما هو معنى التفكير الخاص؟", ["هو نشاط جسدي فقط", "حل المشكلات بالذهن فقط", "هو كل نشاط عمل أدواته الرموز", "هو مجرد تذكر المعلومات"], 1],
+      [72, "effective_thinking", "ما هي إحدى سمات التفكير الفعال؟", ["يؤدي إلى الفشل", "يعتمد على العواطف فقط", "يتبع أساليب ومنهجية سليمة", "يقلل من القدرة على اتخاذ القرارات"], 2],
+
+      // Page 9 (73-81)
+      [73, "abstract_thinking", "ما هو التفكير المجرد؟", ["يعتمد على الأشياء الملموسة فقط", "يعتمد على معاني الأشياء وما يقابلها من ألفاظ", "يعتمد على العواطف فقط", "يعتمد على التجربة الشخصية فقط"], 1],
+      [74, "complex_level", "ما هو التفكير المركب؟", ["هو التفكير النقدي فقط", "هو التفكير العشوائي", "هو التفكير الأساسي", "يتطلب عدة عمليات عقلية"], 3],
+      [75, "intelligence_relation", "ما هي العلاقة بين التفكير والذكاء؟", ["الذكاء هو مهارة واحدة فقط", "الذكاء يعتمد على الحظ فقط", "التفكير لا علاقة له بالذكاء", "التفكير يوجه الذكاء للوصول إلى الهدف"], 3],
+      [76, "analytical_thinking", "ما هو التفكير التحليلي؟", ["يعتمد على الحظ", "يتطلب تحليل المعلومات", "يعتمد على العواطف", "يعتمد على التجربة الشخصية"], 1],
+      [77, "thinking_benefits", "ما هي مزايا التفكير؟", ["يؤدي إلى التوتر والقلق", "يساعد الإنسان على استعراض الماضي والاستفادة من الخبرات", "يقلل من القدرة على اتخاذ القرارات", "يؤدي إلى الفشل"], 1],
+      [78, "thinking_components", "ما هي إحدى مكونات التفكير؟", ["الحدس فقط", "الذكاء فقط", "الاعتمادات التي تحدد الأفكار", "الذاكرة فقط"], 2],
+      [79, "stereotypical", "ما هو التفكير النمطي؟", ["هو التفكير النقدي", "هو التفكير التحليلي", "يعتمد على العادات والموروثات", "هو التفكير الإبداعي"], 2],
+      [80, "creative_thinking", "ما هو التفكير الإبداعي؟", ["هو التفكير الذي يعتمد على المعلومات القديمة", "هو التفكير الذي ينتج أفكار جديدة", "هو التفكير الذي لا يتطلب أي جهد عقلي", "هو التفكير الذي يعتمد على العادات"], 1],
+      [81, "abstract_thinking", "ما هو التفكير المجرد؟", ["يعتمد على العواطف فقط", "يعتمد على معاني الأشياء وما يقابلها من ألفاظ", "يعتمد على الأشياء الملموسة فقط", "يعتمد على التجربة الشخصية فقط"], 1],
+
+      // Page 10 (82-90)
+      [82, "stereotypical", "ما هي إحدى سمات التفكير النمطي؟", ["يتطلب تحليل المعلومات", "يعتمد على العادات والموروثات", "يتطلب التفكير النقدي", "يعتمد على التجربة الشخصية"], 1],
+      [83, "effective_thinking", "ما هو التفكير الفعال؟", ["هو الذي يتبع أساليب ومنهجية سليمة", "هو التفكير السلبي", "هو التفكير العشوائي", "هو التفكير غير المنظم"], 0],
+      [84, "intelligence_relation", "ما هي العلاقة بين التفكير والذكاء؟", ["التفكير لا علاقة له بالذكاء", "التفكير يوجه الذكاء للوصول إلى الهدف", "الذكاء هو مهارة واحدة فقط", "الذكاء يعتمد على الحظ فقط"], 1],
+      [85, "complex_level", "ما هو التفكير المركب؟", ["هو التفكير النقدي فقط", "هو التفكير الأساسي", "هو التفكير العشوائي", "يتطلب عدة عمليات عقلية"], 3],
+      [86, "thinking_benefits", "ما هي إحدى مزايا التفكير؟", ["يقلل من القدرة على اتخاذ القرارات", "يساعد الإنسان على استعراض الماضي والاستفادة من الخبرات", "يؤدي إلى الفشل", "يؤدي إلى التوتر والقلق"], 1],
+      [87, "analytical_thinking", "ما هو التفكير التحليلي؟", ["يعتمد على العواطف", "يتطلب تحليل المعلومات", "يعتمد على التجربة الشخصية", "يعتمد على الحظ"], 1],
+      [88, "creative_thinking", "ما هو التفكير الإبداعي؟", ["هو التفكير الذي يعتمد على المعلومات القديمة", "هو التفكير الذي ينتج أفكار جديدة", "هو التفكير الذي يعتمد على العادات", "هو التفكير الذي لا يتطلب أي جهد عقلي"], 1],
+      [89, "thinking_components", "ما هي إحدى مكونات التفكير؟", ["الاعتمادات التي تحدد الأفكار", "الذكاء فقط", "الحدس فقط", "الذاكرة فقط"], 0],
+      [90, "stereotypical", "ما هو التفكير النمطي؟", ["يعتمد على العادات والموروثات", "هو التفكير النقدي", "هو التفكير الإبداعي", "هو التفكير التحليلي"], 0],
+
+      // Page 11 (91-99)
+      [91, "effective_thinking", "ما هي إحدى سمات التفكير الفعال؟", ["يؤدي إلى الفشل", "يتبع أساليب ومنهجية سليمة", "يقلل من القدرة على اتخاذ القرارات", "يعتمد على العواطف فقط"], 1],
+      [92, "abstract_thinking", "ما هو التفكير المجرد؟", ["يعتمد على الأشياء الملموسة فقط", "يعتمد على التجربة الشخصية فقط", "يعتمد على معاني الأشياء وما يقابلها من ألفاظ", "يعتمد على العواطف فقط"], 2],
+      [93, "complex_level", "ما هو التفكير المركب؟", ["هو التفكير الأساسي", "يتطلب عدة عمليات عقلية", "هو التفكير العشوائي", "هو التفكير النقدي فقط"], 1],
+      [94, "intelligence_relation", "ما هي العلاقة بين التفكير والذكاء؟", ["الذكاء يعتمد على الحظ فقط", "التفكير لا علاقة له بالذكاء", "التفكير يوجه الذكاء للوصول إلى الهدف", "الذكاء هو مهارة واحدة فقط"], 2],
+      [95, "analytical_thinking", "ما هو التفكير التحليلي؟", ["يعتمد على العواطف", "يعتمد على الحظ", "يعتمد على التجربة الشخصية", "يتطلب تحليل المعلومات"], 3],
+      [96, "thinking_benefits", "ما هي مزايا التفكير؟", ["يؤدي إلى الفشل", "يؤدي إلى التوتر والقلق", "يقلل من القدرة على اتخاذ القرارات", "يساعد الإنسان على استعراض الماضي والاستفادة من الخبرات"], 3],
+      [97, "thinking_components", "ما هي إحدى مكونات التفكير؟", ["الحدس فقط", "الذاكرة فقط", "الذكاء فقط", "الاعتمادات التي تحدد الأفكار"], 3],
+      [98, "stereotypical", "ما هو التفكير النمطي؟", ["يعتمد على العادات والموروثات", "هو التفكير الإبداعي", "هو التفكير التحليلي", "هو التفكير النقدي"], 0],
+      [99, "creative_thinking", "ما هو التفكير الإبداعي؟", ["هو التفكير الذي ينتج أفكار جديدة", "هو التفكير الذي يعتمد على العادات", "هو التفكير الذي لا يتطلب أي جهد عقلي", "هو التفكير الذي يعتمد على المعلومات القديمة"], 0],
+
+      // Page 12 (100-108)
+      [100, "specific_thinking", "ما هو معنى التفكير الخاص؟", ["هو كل نشاط عمل أدواته الرموز", "هو مجرد تذكر المعلومات", "حل المشكلات بالذهن فقط", "هو نشاط جسدي فقط"], 2],
+      [101, "effective_thinking", "ما هو التفكير الفعال؟", ["هو التفكير غير المنظم", "هو الذي يتبع أساليب ومنهجية سليمة", "هو التفكير العشوائي", "هو التفكير السلبي"], 1],
+      [102, "abstract_thinking", "ما هي إحدى سمات التفكير المجرد؟", ["يعتمد على العواطف فقط", "يعتمد على الأشياء الملموسة فقط", "يعتمد على معاني الأشياء وما يقابلها من ألفاظ", "يعتمد على التجربة الشخصية فقط"], 2],
+      [103, "complex_level", "ما هو التفكير المركب؟", ["يتطلب عدة عمليات عقلية", "هو التفكير الأساسي", "هو التفكير العشوائي", "هو التفكير النقدي فقط"], 0],
+      [104, "intelligence_relation", "ما هي العلاقة بين التفكير والذكاء؟", ["الذكاء هو مهارة واحدة فقط", "الذكاء يعتمد على الحظ فقط", "التفكير لا علاقة له بالذكاء", "التفكير يوجه الذكاء للوصول إلى الهدف"], 3],
+      [105, "stereotypical", "ما هو التفكير النمطي؟", ["هو التفكير التحليلي", "يعتمد على العادات والموروثات", "هو التفكير النقدي", "هو التفكير الإبداعي"], 1],
+      [106, "thinking_benefits", "ما هي إحدى مزايا التفكير؟", ["يؤدي إلى التوتر والقلق", "يؤدي إلى الفشل", "يقلل من القدرة على اتخاذ القرارات", "يساعد الإنسان على استعراض الماضي والاستفادة من الخبرات"], 3],
+      [107, "thinking_components", "ما هي إحدى مكونات التفكير؟", ["الذاكرة فقط", "الذكاء فقط", "الحدس فقط", "الاعتمادات التي تحدد الأفكار"], 3],
+      [108, "analytical_thinking", "ما هو التفكير التحليلي؟", ["يعتمد على العواطف", "يتطلب تحليل المعلومات", "يعتمد على الحظ", "يعتمد على التجربة الشخصية"], 1],
+
+      // Page 13 (109-110)
+      [109, "creative_thinking", "ما هو التفكير الإبداعي؟", ["هو التفكير الذي لا يتطلب أي جهد عقلي", "هو التفكير الذي يعتمد على العادات", "هو التفكير الذي يعتمد على المعلومات القديمة", "هو التفكير الذي ينتج أفكار جديدة"], 3],
+      [110, "abstract_thinking", "ما هو التفكير المجرد؟", ["يعتمد على الأشياء الملموسة فقط", "يعتمد على التجربة الشخصية فقط", "يعتمد على العواطف فقط", "يعتمد على معاني الأشياء وما يقابلها من ألفاظ"], 3]
+    ];
+
+    // Build full question objects with repeat counts
+    const conceptCounts = {};
+    RAW_QUESTIONS.forEach(([, concept]) => {
+      conceptCounts[concept] = (conceptCounts[concept] || 0) + 1;
+    });
+
+    const QUESTIONS = RAW_QUESTIONS.map(([num, concept, q, options, answer]) => ({
+      id: `data-${num}`,
+      num,
+      concept,
+      conceptLabel: CONCEPTS[concept].label,
+      repeatCount: conceptCounts[concept],
+      q,
+      options,
+      answer,
+      explanation: CONCEPTS[concept].explanation
+    }));
+
+    // Precompute deduplicated ID sets
+    const uniqueConceptIds = new Set();
+    const seenConcepts = new Set();
+    const uniqueTextIds = new Set();
+    const seenTexts = new Set();
+
+    QUESTIONS.forEach(item => {
+      if (!seenConcepts.has(item.concept)) {
+        seenConcepts.add(item.concept);
+        uniqueConceptIds.add(item.id);
+      }
+      if (!seenTexts.has(item.q)) {
+        seenTexts.add(item.q);
+        uniqueTextIds.add(item.id);
+      }
+    });
+
+    // Update exact tab counts dynamically
+    document.querySelector('[data-scope="all"]').textContent = `كل أسئلة الملف (${QUESTIONS.length})`;
+    document.querySelector('[data-scope="unique-concept"]').textContent = `✨ الأفكار الفريدة بدون تكرار (${uniqueConceptIds.size})`;
+    document.querySelector('[data-scope="unique-text"]').textContent = `📝 الصيغ المختلفة فقط (${uniqueTextIds.size})`;
+
+    const STORAGE_KEY = "previous_batches_data_quiz_v1";
+    const MCQ_LETTERS = ["أ", "ب", "ج", "د"];
+
+    let state = {
+      answers: {},
+      bookmarks: {},
+      scope: "all",       // "all" | "unique-concept" | "unique-text"
+      quizMode: "instant",
+      examSubmitted: false,
+      viewMode: "list",
+      statusFilter: "all",
+      search: "",
+      perPage: 20,
+      page: 1,
+      singleIndex: 0,
+      order: QUESTIONS.map(q => q.id),
+      dark: false
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const saved = JSON.parse(raw);
+        if (saved.answers) state.answers = saved.answers;
+        if (saved.bookmarks) state.bookmarks = saved.bookmarks;
+        if (typeof saved.dark === "boolean") state.dark = saved.dark;
+      } catch (e) {
+        console.warn("Could not load saved state", e);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          answers: state.answers,
+          bookmarks: state.bookmarks,
+          dark: state.dark
+        }));
+      } catch (e) {
+        console.warn("Could not save state", e);
+      }
+    }
+
+    function normalizeArabic(str) {
+      return (str || "")
+        .replace(/[أإآ]/g, "ا")
+        .replace(/ة/g, "ه")
+        .replace(/ى/g, "ي")
+        .replace(/[\u064B-\u065F]/g, "")
+        .toLowerCase()
+        .trim();
+    }
+
+    const questionMap = Object.fromEntries(QUESTIONS.map(q => [q.id, q]));
+
+    function isGraded(qId) {
+      if (state.answers[qId] === undefined) return false;
+      if (state.quizMode === "instant") return true;
+      return state.examSubmitted;
+    }
+
+    function getScopedQuestions() {
+      return state.order
+        .map(id => questionMap[id])
+        .filter(q => {
+          if (state.scope === "unique-concept") return uniqueConceptIds.has(q.id);
+          if (state.scope === "unique-text") return uniqueTextIds.has(q.id);
+          return true;
+        });
+    }
+
+    function getFilteredQuestions() {
+      const searchNorm = normalizeArabic(state.search);
+      return getScopedQuestions().filter(q => {
+        const ans = state.answers[q.id];
+        const graded = isGraded(q.id);
+        if (state.statusFilter === "unanswered" && ans !== undefined) return false;
+        if (state.statusFilter === "correct" && (!graded || ans !== q.answer)) return false;
+        if (state.statusFilter === "wrong" && (!graded || ans === q.answer)) return false;
+        if (state.statusFilter === "bookmarked" && !state.bookmarks[q.id]) return false;
+
+        if (searchNorm) {
+          const haystack = normalizeArabic(
+            q.q + " " + q.options.join(" ") + " " + q.explanation + " " + q.conceptLabel
+          );
+          if (!haystack.includes(searchNorm)) return false;
+        }
+        return true;
+      });
+    }
+
+    function updateStats() {
+      const scoped = getScopedQuestions();
+      const total = scoped.length;
+      let answered = 0;
+      let correct = 0;
+      let wrong = 0;
+      let pending = 0;
+
+      for (const q of scoped) {
+        const ans = state.answers[q.id];
+        if (ans !== undefined) {
+          answered++;
+          if (isGraded(q.id)) {
+            if (ans === q.answer) correct++;
+            else wrong++;
+          } else {
+            pending++;
+          }
+        }
+      }
+
+      const gradedCount = correct + wrong;
+      const acc = gradedCount > 0 ? Math.round((correct / gradedCount) * 100) : 0;
+      const pctDone = total > 0 ? Math.round((answered / total) * 100) : 0;
+
+      document.getElementById("statAnswered").textContent = `${answered} / ${total}`;
+      document.getElementById("statCorrect").textContent = correct;
+      document.getElementById("statWrong").textContent = wrong;
+      document.getElementById("statAccuracy").textContent = `${acc}%`;
+      document.getElementById("progressLabel").textContent = `الإنجاز: ${pctDone}%`;
+
+      document.getElementById("barCorrect").style.width = total ? `${(correct / total) * 100}%` : "0%";
+      document.getElementById("barWrong").style.width = total ? `${(wrong / total) * 100}%` : "0%";
+      document.getElementById("barPending").style.width = total ? `${(pending / total) * 100}%` : "0%";
+
+      const bmCount = scoped.filter(q => state.bookmarks[q.id]).length;
+      document.getElementById("bookmarkCount").textContent = bmCount;
+
+      const retryBtn = document.getElementById("retryWrongBtn");
+      retryBtn.style.display = wrong > 0 ? "inline-flex" : "none";
+
+      const examBanner = document.getElementById("examBanner");
+      const examBannerText = document.getElementById("examBannerText");
+      const submitExamBtn = document.getElementById("submitExamBtn");
+      if (state.quizMode === "exam") {
+        examBanner.style.display = "flex";
+        if (state.examSubmitted) {
+          examBannerText.textContent = `🎓 تم تصحيح الاختبار! نتيجتك: ${correct} صح و ${wrong} غلط من أصل ${answered} سؤال تم حله (الدقة ${acc}%).`;
+          submitExamBtn.textContent = "📝 متابعة الاختبار وإخفاء النتائج";
+        } else {
+          examBannerText.textContent = `📝 وضع الاختبار نشط: قمت بحل ${answered} سؤال حتى الآن. اضغط للتصحيح وعرض التوضيحات.`;
+          submitExamBtn.textContent = "✅ إنهاء وتصحيح الاختبار";
+        }
+      } else {
+        examBanner.style.display = "none";
+      }
+    }
+
+    function renderQuestionCard(q) {
+      const ans = state.answers[q.id];
+      const graded = isGraded(q.id);
+      const isCorrect = graded && ans === q.answer;
+      const isWrong = graded && ans !== q.answer;
+      const isBookmarked = !!state.bookmarks[q.id];
+
+      const card = document.createElement("article");
+      card.className = "q-card" + (isCorrect ? " is-correct" : isWrong ? " is-wrong" : "");
+      card.dataset.qid = q.id;
+
+      let optionsHtml = "";
+      q.options.forEach((optText, idx) => {
+        let cls = "opt-btn";
+        let statusIcon = "";
+
+        if (graded) {
+          if (idx === q.answer) {
+            cls += " correct";
+            statusIcon = "✔";
+          } else if (idx === ans) {
+            cls += " wrong";
+            statusIcon = "✘";
+          }
+        } else if (ans === idx) {
+          cls += " selected-exam";
+          statusIcon = "●";
+        }
+
+        optionsHtml += `
+          <button class="${cls}" data-qid="${q.id}" data-opt="${idx}" ${graded ? "disabled" : ""}>
+            <span class="opt-left">
+              <span class="opt-letter">${MCQ_LETTERS[idx]}</span>
+              <span>${optText}</span>
+            </span>
+            <span class="opt-status">${statusIcon}</span>
+          </button>
+        `;
+      });
+
+      let expHtml = "";
+      if (graded) {
+        const correctText = `${MCQ_LETTERS[q.answer]}) ${q.options[q.answer]}`;
+        expHtml = `
+          <div class="explanation ${isCorrect ? "ok" : "bad"}">
+            <div class="exp-title">
+              ${isCorrect ? "✔ إجابة صحيحة! أحسنت" : `✘ إجابة خاطئة — الإجابة الصحيحة هي: ${correctText}`}
+            </div>
+            <div><strong>التوضيح:</strong> ${q.explanation}</div>
+          </div>
+        `;
+      }
+
+      const repeatBadge = q.repeatCount > 1
+        ? `<span class="badge repeat">🔥 تكررت الفكرة ${q.repeatCount} مرات في الداتا</span>`
+        : `<span class="badge">ورد مرة واحدة</span>`;
+
+      card.innerHTML = `
+        <div class="q-header">
+          <div style="flex:1;">
+            <div class="q-meta">
+              <span class="q-num">#${q.num}</span>
+              <span class="badge concept">${q.conceptLabel}</span>
+              ${repeatBadge}
+            </div>
+            <div class="q-text">${q.q}</div>
+          </div>
+          <div class="q-actions-mini">
+            ${ans !== undefined ? `<button class="icon-btn reset-one-btn" data-qid="${q.id}" title="إعادة حل هذا السؤال">↺</button>` : ""}
+            <button class="icon-btn bookmark-btn ${isBookmarked ? "bookmarked" : ""}" data-qid="${q.id}" title="${isBookmarked ? "إزالة من المحفوظة" : "حفظ السؤال للمراجعة"}">
+              ${isBookmarked ? "★" : "☆"}
+            </button>
+          </div>
+        </div>
+        <div class="options-grid">
+          ${optionsHtml}
+        </div>
+        ${expHtml}
+      `;
+
+      return card;
+    }
+
+    function render() {
+      updateStats();
+      const filtered = getFilteredQuestions();
+      const container = document.getElementById("questionsContainer");
+      const navBar = document.getElementById("navBar");
+      const keyboardHint = document.getElementById("keyboardHint");
+      container.innerHTML = "";
+
+      if (filtered.length === 0) {
+        navBar.style.display = "none";
+        keyboardHint.style.display = "none";
+        container.innerHTML = `
+          <div class="empty-state">
+            <h3>لا توجد أسئلة مطابقة للفلتر الحالي</h3>
+            <p>جرّب تغيير البحث أو اختيار «الكل» من الفلاتر أعلاه.</p>
+          </div>
+        `;
+        return;
+      }
+
+      if (state.viewMode === "single") {
+        if (state.singleIndex >= filtered.length) state.singleIndex = filtered.length - 1;
+        if (state.singleIndex < 0) state.singleIndex = 0;
+
+        const q = filtered[state.singleIndex];
+        container.appendChild(renderQuestionCard(q));
+
+        navBar.style.display = "flex";
+        keyboardHint.style.display = "block";
+        navBar.innerHTML = `
+          <button class="btn btn-outline" id="prevSingleBtn" ${state.singleIndex === 0 ? "disabled" : ""}>→ السؤال السابق</button>
+          <span style="font-weight:800; color:var(--text-muted);">السؤال ${state.singleIndex + 1} من ${filtered.length}</span>
+          <button class="btn btn-primary" id="nextSingleBtn" ${state.singleIndex >= filtered.length - 1 ? "disabled" : ""}>السؤال التالي ←</button>
+        `;
+
+        document.getElementById("prevSingleBtn").onclick = () => {
+          if (state.singleIndex > 0) { state.singleIndex--; render(); }
+        };
+        document.getElementById("nextSingleBtn").onclick = () => {
+          if (state.singleIndex < filtered.length - 1) { state.singleIndex++; render(); }
+        };
+      } else {
+        keyboardHint.style.display = "none";
+        const perPage = state.perPage;
+        const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
+        if (state.page > totalPages) state.page = totalPages;
+        if (state.page < 1) state.page = 1;
+
+        const start = (state.page - 1) * perPage;
+        const slice = filtered.slice(start, start + perPage);
+
+        const frag = document.createDocumentFragment();
+        slice.forEach(q => frag.appendChild(renderQuestionCard(q)));
+        container.appendChild(frag);
+
+        if (totalPages > 1) {
+          navBar.style.display = "flex";
+          let pagesHtml = `
+            <button class="page-btn" id="prevPageBtn" ${state.page === 1 ? "disabled" : ""}>السابق</button>
+          `;
+          for (let p = 1; p <= totalPages; p++) {
+            if (p === 1 || p === totalPages || Math.abs(p - state.page) <= 2) {
+              pagesHtml += `<button class="page-btn ${p === state.page ? "active" : ""}" data-page="${p}">${p}</button>`;
+            } else if (Math.abs(p - state.page) === 3) {
+              pagesHtml += `<span style="padding:0 4px; color:var(--text-muted);">...</span>`;
+            }
+          }
+          pagesHtml += `
+            <button class="page-btn" id="nextPageBtn" ${state.page === totalPages ? "disabled" : ""}>التالي</button>
+          `;
+
+          navBar.innerHTML = `
+            <span style="font-size:0.88rem; font-weight:700; color:var(--text-muted);">
+              عرض ${start + 1} – ${Math.min(start + perPage, filtered.length)} من ${filtered.length} سؤال
+            </span>
+            <div class="nav-pages">${pagesHtml}</div>
+          `;
+
+          document.getElementById("prevPageBtn").onclick = () => {
+            if (state.page > 1) { state.page--; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+          };
+          document.getElementById("nextPageBtn").onclick = () => {
+            if (state.page < totalPages) { state.page++; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+          };
+          navBar.querySelectorAll("[data-page]").forEach(btn => {
+            btn.onclick = () => {
+              state.page = Number(btn.dataset.page);
+              render();
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            };
+          });
+        } else {
+          navBar.style.display = "none";
+        }
+      }
+    }
+
+    function applyTheme() {
+      document.body.classList.toggle("dark", state.dark);
+      document.getElementById("themeToggle").textContent = state.dark ? "☀️ الوضع النهاري" : "🌙 الوضع الليلي";
+    }
+
+    document.getElementById("questionsContainer").addEventListener("click", (e) => {
+      const optBtn = e.target.closest(".opt-btn");
+      if (optBtn && !optBtn.disabled) {
+        const qid = optBtn.dataset.qid;
+        const optIdx = Number(optBtn.dataset.opt);
+        state.answers[qid] = optIdx;
+        saveState();
+        render();
+        return;
+      }
+
+      const bmBtn = e.target.closest(".bookmark-btn");
+      if (bmBtn) {
+        const qid = bmBtn.dataset.qid;
+        state.bookmarks[qid] = !state.bookmarks[qid];
+        if (!state.bookmarks[qid]) delete state.bookmarks[qid];
+        saveState();
+        render();
+        return;
+      }
+
+      const resetOne = e.target.closest(".reset-one-btn");
+      if (resetOne) {
+        const qid = resetOne.dataset.qid;
+        delete state.answers[qid];
+        saveState();
+        render();
+      }
+    });
+
+    document.getElementById("scopeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#scopeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.scope = btn.dataset.scope;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("quizModeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#quizModeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.quizMode = btn.dataset.mode;
+      if (state.quizMode === "exam") {
+        state.examSubmitted = false;
+      }
+      render();
+    });
+
+    document.getElementById("viewModeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#viewModeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.viewMode = btn.dataset.view;
+      document.getElementById("perPageSelect").style.display = state.viewMode === "list" ? "block" : "none";
+      render();
+    });
+
+    document.getElementById("statusPills").addEventListener("click", (e) => {
+      const pill = e.target.closest(".pill");
+      if (!pill) return;
+      document.querySelectorAll("#statusPills .pill").forEach(p => p.classList.remove("active"));
+      pill.classList.add("active");
+      state.statusFilter = pill.dataset.status;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("perPageSelect").addEventListener("change", (e) => {
+      state.perPage = Number(e.target.value);
+      state.page = 1;
+      render();
+    });
+
+    document.getElementById("submitExamBtn").addEventListener("click", () => {
+      state.examSubmitted = !state.examSubmitted;
+      render();
+    });
+
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      state.dark = !state.dark;
+      applyTheme();
+      saveState();
+    });
+
+    document.getElementById("shuffleBtn").addEventListener("click", () => {
+      for (let i = state.order.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [state.order[i], state.order[j]] = [state.order[j], state.order[i]];
+      }
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("retryWrongBtn").addEventListener("click", () => {
+      const scoped = getScopedQuestions();
+      const wrongIds = scoped
+        .filter(q => isGraded(q.id) && state.answers[q.id] !== q.answer)
+        .map(q => q.id);
+      if (wrongIds.length === 0) return;
+
+      wrongIds.forEach(id => delete state.answers[id]);
+      saveState();
+
+      state.statusFilter = "unanswered";
+      document.querySelectorAll("#statusPills .pill").forEach(p => {
+        p.classList.toggle("active", p.dataset.status === "unanswered");
+      });
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      if (!confirm("هل تريد مسح جميع إجاباتك والبدء من جديد؟")) return;
+      state.answers = {};
+      state.examSubmitted = false;
+      state.order = QUESTIONS.map(q => q.id);
+      state.page = 1;
+      state.singleIndex = 0;
+      saveState();
+      render();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (state.viewMode !== "single") return;
+      if (document.activeElement && ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+
+      const filtered = getFilteredQuestions();
+      if (!filtered.length) return;
+      const q = filtered[state.singleIndex];
+
+      if (e.key === "ArrowLeft") {
+        if (state.singleIndex < filtered.length - 1) { state.singleIndex++; render(); }
+      } else if (e.key === "ArrowRight") {
+        if (state.singleIndex > 0) { state.singleIndex--; render(); }
+      } else if (!isGraded(q.id)) {
+        const num = Number(e.key);
+        if (num >= 1 && num <= 4) {
+          state.answers[q.id] = num - 1;
+          saveState();
+          render();
+        }
+      }
+    });
+
+    loadState();
+    applyTheme();
+    render();
+  </script>
+</body>
+</html>

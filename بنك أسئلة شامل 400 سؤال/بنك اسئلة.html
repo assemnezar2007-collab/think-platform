@@ -1,0 +1,1940 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أسئلة بنك اسئلة — البنك الشامل للكتاب كله (٣٧٤ سؤالاً)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f5f4fb;
+      --surface: #ffffff;
+      --surface-soft: #f8f7fd;
+      --text: #1c1f33;
+      --text-muted: #5c637a;
+      --border: #e2e2f0;
+      --primary: #5b21b6;
+      --primary-hover: #4c1d95;
+      --primary-soft: #efeaff;
+      --ch1: #5b3cc4;
+      --ch2: #0f766e;
+      --ch3: #c2410c;
+      --ch4: #b91c1c;
+      --teal: #0d9488;
+      --teal-soft: #e6f7f5;
+      --purple: #7c3aed;
+      --purple-soft: #f3e8ff;
+      --med: #d97706;
+      --med-bg: #fef3c7;
+      --hard: #dc2626;
+      --hard-bg: #fee2e2;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --success-border: #22c55e;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --danger-border: #ef4444;
+      --warning: #b45309;
+      --warning-bg: #fef3c7;
+      --shadow: 0 4px 20px rgba(28, 31, 51, 0.06);
+      --radius: 16px;
+    }
+
+    body.dark {
+      --bg: #0e101f;
+      --surface: #171a2e;
+      --surface-soft: #20243d;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #2d3354;
+      --primary: #a78bfa;
+      --primary-hover: #c4b5fd;
+      --primary-soft: rgba(167, 139, 250, 0.16);
+      --teal: #2dd4bf;
+      --teal-soft: rgba(45, 212, 191, 0.14);
+      --purple: #c084fc;
+      --purple-soft: rgba(192, 132, 252, 0.15);
+      --med: #fbbf24;
+      --med-bg: rgba(251, 191, 36, 0.15);
+      --hard: #f87171;
+      --hard-bg: rgba(248, 113, 113, 0.16);
+      --success: #4ade80;
+      --success-bg: rgba(34, 197, 94, 0.16);
+      --success-border: #22c55e;
+      --danger: #f87171;
+      --danger-bg: rgba(239, 68, 68, 0.16);
+      --danger-border: #ef4444;
+      --warning: #fbbf24;
+      --warning-bg: rgba(251, 191, 36, 0.14);
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+      transition: background 0.25s ease, color 0.25s ease;
+      padding-bottom: 60px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1e1b4b 0%, #6d28d9 48%, #db2777 100%);
+      color: #fff;
+      padding: 28px 20px 34px;
+      box-shadow: 0 8px 30px rgba(109, 40, 217, 0.25);
+    }
+
+    .hero-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hero-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .hero p {
+      opacity: 0.93;
+      font-size: 0.94rem;
+      margin-top: 2px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.87rem;
+      border: 1px solid transparent;
+      border-radius: 11px;
+      padding: 8px 14px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .btn-glass:hover { background: rgba(255, 255, 255, 0.28); }
+
+    .btn-primary { background: var(--primary); color: #fff; }
+    body.dark .btn-primary { color: #0e101f; }
+    .btn-primary:hover { background: var(--primary-hover); }
+
+    .btn-outline { background: var(--surface); color: var(--text); border-color: var(--border); }
+    .btn-outline:hover { border-color: var(--primary); color: var(--primary); }
+
+    .btn-success-soft {
+      background: var(--success-bg);
+      color: var(--success);
+      border-color: rgba(34, 197, 94, 0.35);
+    }
+    .btn-success-soft:hover, .btn-success-soft.active-eval { background: #16a34a; color: #fff; }
+
+    .btn-danger-soft {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border-color: rgba(239, 68, 68, 0.3);
+    }
+    .btn-danger-soft:hover, .btn-danger-soft.active-eval { background: #dc2626; color: #fff; }
+
+    .btn-success { background: #16a34a; color: #fff; }
+    .btn-success:hover { filter: brightness(0.92); }
+
+    .container {
+      max-width: 1060px;
+      margin: -18px auto 0;
+      padding: 0 16px;
+    }
+
+    /* Chapter Cards Row */
+    .chapter-bar {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .ch-card {
+      font-family: inherit;
+      text-align: right;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 11px 13px;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transition: all 0.18s ease;
+    }
+    .ch-card:hover { transform: translateY(-2px); border-color: var(--primary); }
+    .ch-card.active {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .ch-card-title { font-size: 0.9rem; font-weight: 800; color: var(--text); }
+    .ch-card-sub { font-size: 0.75rem; color: var(--text-muted); font-weight: 600; margin-top: 2px; }
+
+    .stats-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 15px 18px;
+      margin-bottom: 16px;
+      position: sticky;
+      top: 10px;
+      z-index: 30;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 11px;
+    }
+
+    .stat-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 10px;
+      text-align: center;
+    }
+
+    .stat-label { font-size: 0.77rem; color: var(--text-muted); font-weight: 600; }
+    .stat-value { font-size: 1.15rem; font-weight: 800; margin-top: 1px; }
+    .stat-value.ok { color: var(--success); }
+    .stat-value.bad { color: var(--danger); }
+    .stat-value.accent { color: var(--primary); }
+
+    .progress-wrap { display: flex; align-items: center; gap: 12px; }
+    .progress-track {
+      flex: 1;
+      height: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      display: flex;
+    }
+    .progress-correct { background: #22c55e; height: 100%; transition: width 0.3s ease; }
+    .progress-wrong { background: #ef4444; height: 100%; transition: width 0.3s ease; }
+    .progress-pending { background: var(--primary); height: 100%; transition: width 0.3s ease; }
+    .progress-text { font-size: 0.82rem; font-weight: 700; color: var(--text-muted); white-space: nowrap; }
+
+    .controls-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .tabs-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tab-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      background: var(--surface-soft);
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .tab-btn {
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 6px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(91, 33, 182, 0.25);
+    }
+    body.dark .tab-btn.active { color: #0e101f; }
+
+    .mode-switch { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+    .filters-row {
+      display: grid;
+      grid-template-columns: 1.5fr auto auto;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .input, .select, .essay-input {
+      font-family: inherit;
+      font-size: 0.9rem;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 9px 13px;
+      outline: none;
+      width: 100%;
+      transition: border-color 0.2s ease;
+    }
+    .input:focus, .select:focus, .essay-input:focus { border-color: var(--primary); }
+    .essay-input { resize: vertical; min-height: 76px; line-height: 1.7; margin-bottom: 10px; }
+
+    .status-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .pills-left, .pills-right { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+    .pill {
+      font-family: inherit;
+      font-size: 0.81rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .pill.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .exam-banner {
+      background: var(--warning-bg);
+      color: var(--warning);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .questions-list { display: flex; flex-direction: column; gap: 15px; }
+
+    .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      transition: border-color 0.2s ease;
+    }
+    .q-card.is-correct { border-right: 5px solid var(--success-border); }
+    .q-card.is-wrong { border-right: 5px solid var(--danger-border); }
+
+    .q-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 8px;
+    }
+
+    .q-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 27px;
+      padding: 0 9px;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #fff;
+    }
+    .q-num.ch1 { background: var(--ch1); }
+    .q-num.ch2 { background: var(--ch2); }
+    .q-num.ch3 { background: var(--ch3); }
+    .q-num.ch4 { background: var(--ch4); }
+
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+    .badge.type-mcq { background: var(--primary-soft); color: var(--primary); border-color: transparent; }
+    .badge.type-tf { background: var(--teal-soft); color: var(--teal); border-color: transparent; }
+    .badge.type-essay { background: var(--purple-soft); color: var(--purple); border-color: transparent; }
+    .badge.diff-med { background: var(--med-bg); color: var(--med); border-color: transparent; }
+    .badge.diff-hard { background: var(--hard-bg); color: var(--hard); border-color: transparent; }
+
+    .q-text { font-size: 1.06rem; font-weight: 700; color: var(--text); line-height: 1.7; }
+    .q-actions-mini { display: flex; gap: 6px; flex-shrink: 0; }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      transition: all 0.18s ease;
+    }
+    .icon-btn:hover { border-color: var(--primary); color: var(--primary); }
+    .icon-btn.bookmarked { background: var(--warning-bg); color: #d97706; border-color: #f59e0b; }
+
+    .options-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .options-grid.tf-grid { grid-template-columns: repeat(2, minmax(120px, 220px)); }
+
+    .opt-btn {
+      font-family: inherit;
+      text-align: right;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: all 0.18s ease;
+      line-height: 1.55;
+    }
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      transform: translateY(-1px);
+    }
+    .opt-btn:disabled { cursor: default; }
+
+    .opt-left { display: flex; align-items: center; gap: 10px; }
+    .opt-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .opt-btn.selected-exam { border-color: var(--primary); background: var(--primary-soft); color: var(--primary); }
+    .opt-btn.correct { background: var(--success-bg); border-color: var(--success-border); color: var(--success); font-weight: 700; }
+    .opt-btn.correct .opt-letter { background: var(--success-border); color: #fff; border-color: var(--success-border); }
+    .opt-btn.wrong { background: var(--danger-bg); border-color: var(--danger-border); color: var(--danger); font-weight: 700; }
+    .opt-btn.wrong .opt-letter { background: var(--danger-border); color: #fff; border-color: var(--danger-border); }
+    .opt-status { font-size: 1.05rem; font-weight: 800; flex-shrink: 0; }
+
+    .essay-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .essay-eval-group { display: flex; flex-wrap: wrap; gap: 8px; }
+    .essay-model {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--purple-soft);
+      border: 1px solid rgba(124, 58, 237, 0.28);
+      font-size: 0.94rem;
+      line-height: 1.85;
+      white-space: pre-line;
+      animation: fadeIn 0.22s ease;
+    }
+    .essay-model-title { font-weight: 800; color: var(--purple); margin-bottom: 5px; }
+
+    .explanation {
+      margin-top: 14px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      line-height: 1.75;
+      animation: fadeIn 0.22s ease;
+    }
+    .explanation.ok { background: var(--success-bg); border: 1px solid rgba(34, 197, 94, 0.35); color: var(--text); }
+    .explanation.bad { background: var(--danger-bg); border: 1px solid rgba(239, 68, 68, 0.35); color: var(--text); }
+    .exp-title { font-weight: 800; margin-bottom: 4px; display: flex; align-items: center; gap: 6px; }
+    .explanation.ok .exp-title { color: var(--success); }
+    .explanation.bad .exp-title { color: var(--danger); }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .nav-bar {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+    }
+    .nav-pages { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .page-btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.85rem;
+      min-width: 36px;
+      height: 36px;
+      padding: 0 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .page-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    body.dark .page-btn.active { color: #0e101f; }
+    .page-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 46px 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+    .empty-state h3 { color: var(--text); margin-bottom: 6px; }
+    .keyboard-hint { font-size: 0.8rem; color: var(--text-muted); text-align: center; margin-top: 10px; }
+
+    @media (max-width: 900px) {
+      .chapter-bar { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .filters-row { grid-template-columns: 1fr; }
+      .options-grid { grid-template-columns: 1fr; }
+      .options-grid.tf-grid { grid-template-columns: repeat(2, 1fr); }
+      .stats-card { position: static; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-title-wrap">
+        <div class="hero-icon">🏆</div>
+        <div>
+          <h1>بنك الأسئلة الشامل — الكتاب كله (متوسط وصعب)</h1>
+          <p>٣٧٤ سؤالاً تفاعلياً: ١٩٩ اختيار من متعدد + ١٥٢ صح وغلط + ٢٣ مقالي وحالات تطبيقية مع التوضيح الكامل</p>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-glass" id="themeToggle" title="تبديل الوضع الليلي والنهاري">🌙 الوضع الليلي</button>
+        <button class="btn btn-glass" id="shuffleBtn" title="خلط ترتيب الأسئلة">🔀 ترتيب عشوائي</button>
+        <button class="btn btn-glass" id="resetBtn" title="مسح جميع الإجابات والبدء من جديد">🔄 بدء من جديد</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Chapter Filter Bar -->
+    <section class="chapter-bar" id="chapterBar">
+      <button class="ch-card active" data-ch="all">
+        <div class="ch-card-title">📚 الكتاب كله</div>
+        <div class="ch-card-sub">374 سؤال (كل الفصول)</div>
+      </button>
+      <button class="ch-card" data-ch="ch1">
+        <div class="ch-card-title">1️⃣ الفصل الأول</div>
+        <div class="ch-card-sub">التفكير ومهاراته (68)</div>
+      </button>
+      <button class="ch-card" data-ch="ch2">
+        <div class="ch-card-title">2️⃣ الفصل الثاني</div>
+        <div class="ch-card-sub">مهارات التفكير (95)</div>
+      </button>
+      <button class="ch-card" data-ch="ch3">
+        <div class="ch-card-title">3️⃣ الفصل الثالث</div>
+        <div class="ch-card-sub">فن التفكير الإبداعي (113)</div>
+      </button>
+      <button class="ch-card" data-ch="ch4">
+        <div class="ch-card-title">4️⃣ الفصل الرابع 🔥</div>
+        <div class="ch-card-sub">حل المشكلات والقرارات (98)</div>
+      </button>
+    </section>
+
+    <!-- Live Stats Dashboard -->
+    <section class="stats-card">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">تم الحل / التقييم</div>
+          <div class="stat-value accent" id="statAnswered">0 / 374</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات صحيحة ✔</div>
+          <div class="stat-value ok" id="statCorrect">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات خاطئة / مراجعة ✘</div>
+          <div class="stat-value bad" id="statWrong">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">نسبة الدقة</div>
+          <div class="stat-value" id="statAccuracy">0%</div>
+        </div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-track">
+          <div class="progress-correct" id="barCorrect" style="width:0%"></div>
+          <div class="progress-wrong" id="barWrong" style="width:0%"></div>
+          <div class="progress-pending" id="barPending" style="width:0%"></div>
+        </div>
+        <div class="progress-text" id="progressLabel">الإنجاز: 0%</div>
+      </div>
+    </section>
+
+    <!-- Controls Panel -->
+    <section class="controls-card">
+      <div class="tabs-row">
+        <div class="tab-group" id="typeTabs">
+          <button class="tab-btn active" data-type="all">الكل (374)</button>
+          <button class="tab-btn" data-type="mcq">اختياري (199)</button>
+          <button class="tab-btn" data-type="tf">صح وغلط (152)</button>
+          <button class="tab-btn" data-type="essay">مقالي وحالات (23)</button>
+        </div>
+
+        <div class="mode-switch">
+          <div class="tab-group" id="quizModeTabs">
+            <button class="tab-btn active" data-mode="instant">⚡ تصحيح فوري</button>
+            <button class="tab-btn" data-mode="exam">📝 وضع الاختبار</button>
+          </div>
+          <div class="tab-group" id="viewModeTabs">
+            <button class="tab-btn active" data-view="list">📋 قائمة</button>
+            <button class="tab-btn" data-view="single">🎯 سؤال بسؤال</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filters-row">
+        <input type="text" id="searchInput" class="input" placeholder="🔍 ابحث في البنك كله (مثال: TRIZ، كانبان، ستيرنبرج، السباح، جيلفورد، ووبيجون)..." />
+        <select id="diffFilter" class="select" style="width:auto; min-width: 155px;">
+          <option value="all">🎯 كل المستويات</option>
+          <option value="med">🟠 متوسط فقط</option>
+          <option value="hard">🔴 صعب فقط</option>
+        </select>
+        <select id="perPageSelect" class="select" style="width:auto; min-width: 145px;">
+          <option value="10">10 أسئلة / صفحة</option>
+          <option value="20" selected>20 سؤالاً / صفحة</option>
+          <option value="50">50 سؤالاً / صفحة</option>
+          <option value="400">عرض الكل</option>
+        </select>
+      </div>
+
+      <div class="status-pills">
+        <div class="pills-left" id="statusPills">
+          <button class="pill active" data-status="all">الكل</button>
+          <button class="pill" data-status="unanswered">لم يُحل بعد</button>
+          <button class="pill" data-status="correct">الصحيحة ✔</button>
+          <button class="pill" data-status="wrong">الخاطئة / مراجعة ✘</button>
+          <button class="pill" data-status="bookmarked">المحفوظة ⭐ (<span id="bookmarkCount">0</span>)</button>
+        </div>
+        <div class="pills-right">
+          <button class="btn btn-outline" id="toggleAllEssayBtn" style="display:none;">👁️ إظهار كل إجابات المقالي</button>
+          <button class="btn btn-danger-soft" id="retryWrongBtn" style="display:none;">🔁 إعادة حل الأخطاء فقط</button>
+        </div>
+      </div>
+
+      <div class="exam-banner" id="examBanner" style="display:none;">
+        <span id="examBannerText">📝 أنت الآن في وضع الاختبار: اختر إجاباتك أولاً دون ظهور النتيجة، ثم اضغط على زر التصحيح.</span>
+        <button class="btn btn-success" id="submitExamBtn">✅ إنهاء وتصحيح الاختبار</button>
+      </div>
+    </section>
+
+    <section id="questionsContainer" class="questions-list"></section>
+    <section id="navBar" class="nav-bar" style="display:none;"></section>
+    <div id="keyboardHint" class="keyboard-hint" style="display:none;">
+      اختصارات لوحة المفاتيح في وضع السؤال الواحد: الأسهم يمين/يسار للتنقل بين الأسئلة، والأرقام 1-4 لاختيار الإجابة.
+    </div>
+  </main>
+
+  <script>
+    const CHAPTER_NAMES = {
+      ch1: "الفصل الأول: التفكير ومهاراته",
+      ch2: "الفصل الثاني: مهارات التفكير",
+      ch3: "الفصل الثالث: فن التفكير الإبداعي",
+      ch4: "الفصل الرابع: حل المشكلات واتخاذ القرارات"
+    };
+
+    // Compact format:
+    // MCQ:   [ch, "mcq", num, diff("med"|"hard"), q, [4 opts], ansIdx, explanation]
+    // TF:    [ch, "tf",  num, "",                q, ans(0=صح,1=غلط), explanation]
+    // Essay: [ch, "essay", num, "",              q, modelAnswer]
+    const RAW_DATA = [
+      // ==================== الفصل الأول: اختياري (35) ====================
+      ["ch1","mcq",1,"med","حسب الاتجاه السلوكي الإجرائي، استمرار الاستجابة يتحدد بـ:",["الوراثة","النضج","البنى المعرفية","التعزيز"],3,"يرى الاتجاه السلوكي الإجرائي أن التفكير عملية إجرائية يبادر بها الفرد، والتعزيز الخارجي يكرر الاستجابة ويستمر بها ثم يصبح ذاتياً."],
+      ["ch1","mcq",2,"med","من يرى أن التفكير يحدث عندما يقوم الفرد بحل مشكلة تصادفه؟",["ماير","ديوي","دي بونو","سولسو"],0,"يرى ماير (Mayer) أن التفكير قد يحدث عندما يحل الفرد مشكلة تصادفه."],
+      ["ch1","mcq",3,"med","من يرى أن التفكير مهارة عملية يمارس بها الفرد ذكاءه معتمداً على الخبرة؟",["ماير","دي بونو","بارون","جرين"],1,"عرّف إدوارد دي بونو التفكير بأنه مهارة عملية يمارس بها الفرد ذكاءه اعتماداً على الخبرة."],
+      ["ch1","mcq",4,"med","من رأى أن التفكير هو الأداة الصالحة لمعالجة المشاكل والتغلب عليها؟",["سولسو","راسل","ديوي","ماير"],2,"يرى جون ديوي (Dewey) أن التفكير هو الأداة الصالحة لمعالجة المشكلات والتغلب عليها."],
+      ["ch1","mcq",5,"med","المذهب القائل إن قيمة الأفكار في نتائجها النافعة هو:",["المثالي","السلوكي الشرطي","المعرفي","البرجماتي"],3,"يرى الاتجاه البرجماتي أن الفكرة التي لا تُطبّق مجرد وهم، وقيمة الأفكار تُقاس بنتائجها العملية النافعة."],
+      ["ch1","mcq",6,"med","التفكير المعتمد على الأفكار الجاهزة والتقليد والعادات هو التفكير:",["العلمي","الناقد","النمطي","الإبداعي"],2,"التفكير النمطي يعتمد على أفكار جاهزة مصدرها العادات والتقاليد والموروثات وتكرار نهج معين دون بحث في أسبابه."],
+      ["ch1","mcq",7,"med","الإبقاء على الحالات الجديدة على وضعها السابق دون بحث عن جديد هو:",["الجمود","المرونة","الاستبصار","التجريد"],0,"الجمود الفكري (الصلابة) يعني إبقاء الحالات الجديدة على وضعها السابق وعدم تغيير الحل، وعكسه المرونة."],
+      ["ch1","mcq",8,"med","من أمثلة التفكير الأساسي:",["تأسيس معنى للموقف","إصدار حكم بمعايير متعددة","الملاحظة والمقارنة والتصنيف","إيجاد حلول مركبة"],2,"التفكير الأساسي يشمل المعرفة والملاحظة والمقارنة والتصنيف، أما باقي الخيارات فمن خصائص التفكير المركب."],
+      ["ch1","mcq",9,"med","المستوى الأكثر ارتباطاً بالأطفال والأشياء المحسوسة:",["الحسي","المجرد","فوق المعرفي","التفكير بالقواعد"],0,"المستوى الحسي هو تفكير الأطفال الذي يدور حول المحسوسات ولا يصل إلى الأفكار العامة."],
+      ["ch1","mcq",10,"med","المستوى فوق المعرفي يشمل:",["التخطيط والمراقبة والتقييم","الطلاقة والمرونة والأصالة","التصنيف والترتيب والترميز","الإحساس والإدراك والتذكر"],0,"المستوى فوق المعرفي (ما وراء المعرفي) يراقب ويدير التفكير عبر عمليات التخطيط والمراقبة والتقييم."],
+      ["ch1","mcq",11,"med","من أدوات التفكير:",["التعزيز والعقاب والنمذجة","الاسترجاع والأفكار الكلية والتجريد واللغة","الطلاقة والمرونة والأصالة","التخطيط والتنظيم والرقابة"],1,"أدوات التفكير الأربع في الفصل الأول هي: الاسترجاع، الأفكار العامة والمعاني الكلية، التجريد، واللغة."],
+      ["ch1","mcq",12,"med","عزل صفة مشتركة عن باقي صفات الشيء يسمى:",["الاسترجاع","التمييز السمعي","التعميم الحسي","التجريد"],3,"التجريد (Abstract) هو عزل صفة مشتركة عن باقي الصفات، ولا يتم إلا باللغة والرموز."],
+      ["ch1","mcq",13,"med","شهيد الفكر الذي حاور الناس في أثينا:",["كوهلر","سقراط","ديكارت","راسل"],1,"سقراط «قابلة العقول» علّم الناس في أثينا كيف يفكرون بالحوار ودفع حياته ثمناً لتفكيره."],
+      ["ch1","mcq",14,"med","تجربة القرد والموزة والعصي تنسب إلى:",["ثورندايك","بافلوف","سكنر","كوهلر"],3,"العالم كوهلر صاحب تجربة القرد الذي ركّب عصوين وصعد على الكرسي ليصل إلى الموزة (مثال باعث وجود مشكلة)."],
+      ["ch1","mcq",15,"med","الخوف من الحبل بعد لدغة أفعى مثال على مغالطة:",["الاستقراء","القياس الزمني","التمثيل","الاستنباط"],2,"«الملدوغ يخاف من الحبل» مثال كلاسيكي في الكتاب على مغالطة التمثيل لتشبيه الحبل بالحية."],
+      ["ch1","mcq",16,"med","الحكم على كل السيارات اليابانية من تجربة سيارة واحدة مغالطة:",["الاستنباط","التحيز الزمني","الاستقراء","التمثيل"],2,"التعميم من حالة جزئية واحدة (سيارة يابانية معطلة) على الكل (كلها معطلة) هو مغالطة استقراء."],
+      ["ch1","mcq",17,"med","وصف الطالب بأنه بليد أو غبي يسمى:",["التعزيز الانتقائي","التغذية الراجعة","العنونة الإيجابية","الوصمة Stigma"],3,"إطلاق الأحكام القيمية والتصنيفات السلبية على الطالب (بليد، غبي) يُسمى الوصمة (Stigma) ويجب على المعلم تجنبها."],
+      ["ch1","mcq",18,"med","التعزيز المناسب للأطفال في مراحل الاكتساب الأولى:",["المنعدم","المتواصل","المؤجل سنوياً","الانتقائي"],1,"يحتاج الأطفال الصغار إلى التعزيز المتواصل (المستمر)، بينما يكون التعزيز انتقائياً في الصفوف الأعلى."],
+      ["ch1","mcq",19,"med","من أنماط التفكير عند ماير:",["الخيالي","المحاولة والخطأ","التسلطي","الخرافي"],1,"أنماط ماير حسب العمليات المؤدية للنتيجة: المحاولة والخطأ، وإعادة بناء الموقف، والاستقرائي، والاستنباطي."],
+      ["ch1","mcq",20,"med","التفكير الذي يبحث عن الأسباب ويبدأ بالمحسوس إلى المجرد:",["الخرافي","الترابطي","المنطقي","التسلطي"],2,"التفكير المنطقي يبيّن الأسباب والعلل ويبحث عن الأدلة ويبدأ بالمحسوس ثم يتدرج إلى المجرد."],
+      ["ch1","mcq",21,"med","شعار «نفذ ثم ناقش» يسود التفكير:",["التسلطي","التأملي","التوفيقي","الاستبصاري"],0,"التفكير التسلطي مغلق ومتطرف ومنتشر بين العسكريين بشعار «نفذ ثم ناقش»."],
+      ["ch1","mcq",22,"med","الوصول للحل فجأة بعد إدراك العلاقات:",["التصوري","الاستبصاري","الترابطي","المساير"],1,"التفكير الاستبصاري يعني الوصول للحل فجأة بعد تفكير جاد وإدراك العناصر والعلاقات."],
+      ["ch1","mcq",23,"med","التفكير الذي يعتمد على وسائط رمزية لتكوين المفاهيم:",["الخرافي","التسلطي","التصوري","الترابطي"],2,"التفكير التصوري يعتمد على وسائط رمزية لتكوين المفاهيم ويرتبط بالتجريد."],
+      ["ch1","mcq",24,"hard","طفل رأى قطاً فصار يسمي الأرنب والفأر «قطة»، ثم بدأ يفرق بينها. العمليتان على الترتيب:",["الإدراك ثم التمثيل","التمييز ثم التعميم","التجريد ثم الاسترجاع","التعميم ثم التمييز"],3,"يكتسب الأطفال المعاني أولاً بالتعميم (إطلاق اسم القط على كل ذي فراء) ثم بالتمييز تدريجياً بين الحيوانات."],
+      ["ch1","mcq",25,"hard","طالب يرفض تعديل حل قديم رغم تغير معطيات المسألة. هذا يصف:",["التفكير المساير","التأمل","الجمود","التجريد"],2,"رفض تغيير الحل وإبقاء الحالات الجديدة على وضعها السابق هو الجمود الفكري (الصلابة والنمطية)."],
+      ["ch1","mcq",26,"hard","مدير يفسر كل موقف بأنه «إما نجاح كامل أو فشل كامل». المعوق:",["السلم الزمني","النظرة الأولى","المبالغة","التطرف"],3,"التطرف هو رؤية الأمور بأقصى حدين (أبيض أو أسود بلا وسط) وينتج عن نقص المعرفة والخبرة."],
+      ["ch1","mcq",27,"hard","شخص حكم على فكرة من أول ظهورها دون تمحيص. المعوق:",["النظرة الأولى والحكم الأولي","البحث عن المناقضة","التحيز","التمركز حول الذات"],0,"معوق النظرة الأولى والحكم الأولي يعني تأكيد الفكرة وتبنيها فور ظهورها دون تمحيص."],
+      ["ch1","mcq",28,"hard","من يبحث عمداً عن الأفكار المخالفة ليشوه آراء غيره حتى لو صحت يقع في:",["التمركز حول الذات","خداع الحواس","التطرف","البحث عن الفكرة المناقضة"],3,"تعمد البحث عن المخالف أو الفكرة المناقضة يعبر عن عدوانية وتشويه لأفكار الآخرين الصحيحة."],
+      ["ch1","mcq",29,"hard","نظرة محدودة بفترة زمنية قصيرة تمنع استيعاب تسلسل الأحداث:",["السلم الزمني","النظرة الأولى","الجمود","التحيز"],0,"معوق السلم الزمني هو حصر التفكير في فترة زمنية محدودة دون رؤية تسلسل الأحداث وامتدادها."],
+      ["ch1","mcq",30,"hard","«درس زميلي الطب فأثرى، فسأدرسه» مع تغير سوق العمل. الخطأ:",["مغالطة التمثيل","القياس الخاطئ","المبالغة","مغالطة الاستنباط"],1,"القياس الخاطئ هو تقليد نجاح شخص آخر (كدراسة الطب) دون مراعاة تغير ظروف سوق العمل."],
+      ["ch1","mcq",31,"hard","صورة ذهنية لانحناء الجسم لالتقاط شيء تعد:",["بصرية فقط","حسية حركية مركبة","سمعية","لمسية"],1,"تصور انحنائك لالتقاط شيء هو مثال الكتاب على الصورة الذهنية الحسية الحركية."],
+      ["ch1","mcq",32,"hard","أي ترتيب لمستويات التفكير الثلاثة الواردة في المخطط من الأعلى؟",["فوق معرفي ثم معرفي ثم مهارات","فوق معرفي ثم مهارات ثم معرفي","معرفي ثم فوق معرفي ثم مهارات","مهارات ثم معرفي ثم فوق معرفي"],0,"الترتيب الهرمي من الأعلى إلى الأدنى: المستوى فوق المعرفي ← المستوى المعرفي ← المهارات الأساسية."],
+      ["ch1","mcq",33,"hard","أي مما يلي يقع ضمن «الاستراتيجيات» المعرفية لا «العمليات»؟",["الاستدلال","التفكير الناقد","تكوين المفاهيم","التفكير الإبداعي"],2,"تكوين المفاهيم (وحل المشكلات واتخاذ القرار) يقع ضمن الاستراتيجيات المعرفية، بينما الاستدلال والناقد والإبداعي ضمن العمليات."],
+      ["ch1","mcq",34,"hard","التصنيف «تفكير أيسر الدماغ وأيمنه» يقع على أساس:",["الموضوعية","الأزواج المتناظرة","المستويات النمائية","العمليات العقلية عند ماير"],1,"أيسر/أيمن الدماغ يقع ضمن تصنيف الأزواج المتناظرة (مثل تباعدي/تقاربي، إبداعي/ناقد، واقعي/تخيلي)."],
+      ["ch1","mcq",35,"hard","معلم يعزز طلاب الصفوف العليا على الإجابات المناسبة فقط. الأسلوب:",["التعزيز الانتقائي","التعزيز السلبي","التغذية الراجعة المؤجلة","التعزيز المتواصل"],0,"في الصفوف الأعلى يُستخدم التعزيز الانتقائي، أي تعزيز الإجابات المناسبة فقط بدلاً من تعزيز كل إجابة."],
+
+      // ==================== الفصل الأول: صح وغلط (28) ====================
+      ["ch1","tf",1,"","اكتساب المعاني يبدأ بالأفكار المجردة وينتهي بالمفردات المحسوسة.",1,"الصواب: العكس؛ يبدأ بالمفردات المحسوسة وينتهي بالأفكار العامة والمجردة."],
+      ["ch1","tf",2,"","«التفكير بإعادة بناء الموقف» ليس من أنماط ماير.",1,"الصواب: هو من أنماط ماير (المحاولة والخطأ، إعادة بناء الموقف، الاستقرائي، الاستنباطي)."],
+      ["ch1","tf",3,"","يرى راسل لي أن التفكير فهم الأساس المشترك للمعرفة والأندية الثقافية.",0,"إجابة صحيحة؛ يرى راسل أن التفكير فهم الأساس المشترك للمعرفة في أسس النظام والانضباط."],
+      ["ch1","tf",4,"","الرواقيون رأوا أن طريقة التفكير لا يمكن أن تسبب الشقاء.",1,"الصواب: رأوا أن الطريقة السلبية في التفكير قد تسبب شقاء الإنسان."],
+      ["ch1","tf",5,"","التخطيط والمراقبة والتقييم من مكونات المستوى المعرفي.",1,"الصواب: هي من مكونات المستوى فوق المعرفي (ما وراء المعرفي)."],
+      ["ch1","tf",6,"","التفكير الاستدلالي ربط بين المثيرات والاستجابات بالتكرار.",1,"الصواب: هذا تعريف التفكير الترابطي؛ أما الاستدلالي فاستنتاج صحة حكم من أحكام أخرى."],
+      ["ch1","tf",7,"","استخدام الرموز أعان الإنسان على استعراض الماضي والتنبؤ بالمستقبل.",0,"إجابة صحيحة؛ من أهم مزايا التفكير استخدام الرموز للانتفاع بالماضي والاستعداد للمستقبل."],
+      ["ch1","tf",8,"","يطلب من المعلم إعطاء الإجابة فوراً لتوفير وقت التفكير.",1,"الصواب: يمنح المعلم الطالب وقتاً كافياً للتفكير («المؤقت المناسب») ليمحص أفكاره."],
+      ["ch1","tf",9,"","من ألفاظ مهارات التفكير: «ما المعيار الذي اعتمدت عليه؟».",0,"إجابة صحيحة؛ وهي من العبارات المحفزة للتفكير التي يوصى المعلم باستخدامها."],
+      ["ch1","tf",10,"","التكبر يجعل الفرد متمسكاً برأيه دون مد فكره لفهم الآخرين.",0,"إجابة صحيحة؛ التكبر والغرور من المعوقات التي تؤدي للتعصب للرأي ورفض البدائل."],
+      ["ch1","tf",11,"","يقترح الكتاب مقارنة علامة الطالب بأعلى علامة في الصف.",1,"الصواب: يقارن المعلم علامة الطالب بعلاماته السابقة (بنفسه) لا بزملائه."],
+      ["ch1","tf",12,"","على المعلم أن يطلب من الطلاب تقييم الامتحان.",0,"إجابة صحيحة؛ من الممارسات الإيجابية إعادة أوراق الامتحان وطلب تقييم الطلاب له."],
+      ["ch1","tf",13,"","يرى الكتاب أن كثيراً من المعاني تتكون في ذهن الطفل قبل الكلام.",0,"إجابة صحيحة؛ تتكون معانٍ بسيطة عند الطفل قبل الكلام مثل معنى الألم."],
+      ["ch1","tf",14,"","استخدام المعايير المتعددة من خصائص التفكير المركب.",0,"إجابة صحيحة؛ التفكير المركب يستخدم معايير متعددة وله حلول مركبة ويصدر أحكاماً."],
+      ["ch1","tf",15,"","المعوقات قد تكون بيولوجية ووظيفية كإصابات الدماغ.",0,"إجابة صحيحة؛ الإعاقات وخلل الدماغ (الجروح، التلف، الارتجاج) من المعوقات البيولوجية للتفكير."],
+      ["ch1","tf",16,"","العدالة والمساواة مثالان على أشياء محسوسة يفكر فيها الطفل.",1,"الصواب: العدالة والمساواة مفاهيم مجردة لا محسوسة."],
+      ["ch1","tf",17,"","يرى بارون أن التفكير عمليات استجابة للمعلومات الجديدة تشمل التخيل والتعليل وإصدار الأحكام.",1,"الصواب: هذا رأي سولسو (Solso) وليس بارون."],
+      ["ch1","tf",18,"","المذهب البرجماتي يرى الفكرة حقيقية ما دامت في الذهن ولو لم تطبق.",1,"الصواب: البرجماتية ترى الفكرة مجرد وهم ما لم تُطبّق عملياً وتأتِ بنتائج نافعة."],
+      ["ch1","tf",19,"","المعنى السيكولوجي موضوعي محدد، والمنطقي ذاتي خاص بالشخص.",1,"الصواب: العكس؛ المعنى السيكولوجي ذاتي مثقل بالمشاعر والذكريات، والمنطقي موضوعي محدد."],
+      ["ch1","tf",20,"","الجمود والصلابة يعنيان النمطية، وهما عكس المرونة.",0,"إجابة صحيحة؛ الجمود (الصلابة) يساوي النمطية وعكسه تماماً هو مرونة التفكير."],
+      ["ch1","tf",21,"","التفكير المنطقي يتأثر بثقافة المجتمع ويقوم بتقدمها.",0,"إجابة صحيحة؛ يتأثر التفكير المنطقي بثقافة الفرد ويقوم بتقدم الثقافة في المجتمع."],
+      ["ch1","tf",22,"","من سمات التفكير العلمي أن حقائقه لا تتراكم بل تحل كل منها محل الأخرى تماماً.",1,"الصواب: التراكمية من سمات التفكير العلمي وتعني إضافة الجديد إلى القديم."],
+      ["ch1","tf",23,"","قد يستخدم الراشدون أحلام اليقظة لحل بعض مشكلاتهم.",0,"إجابة صحيحة؛ رغم أن المستوى التصويري (وأحلام اليقظة) أكثر شيوعاً عند الأطفال، إلا أن الراشدين قد يستخدمونه لحل بعض المشكلات."],
+      ["ch1","tf",24,"","الخوف من الحبل بعد لدغة أفعى مغالطة استقراء.",1,"الصواب: هي مغالطة تمثيل وليست استقراء."],
+      ["ch1","tf",25,"","المستوى التصويري أكثر شيوعاً عند الكبار منه عند الأطفال.",1,"الصواب: المستوى التصويري أكثر شيوعاً عند الأطفال (الألعاب الإيهامية وأحلام اليقظة)."],
+      ["ch1","tf",26,"","الاتجاه السلوكي الشرطي يرى التفكير عملية يبادر بها الفرد ذهنياً فيجد استجابة.",1,"الصواب: هذا وصف الاتجاه السلوكي الإجرائي وليس الشرطي."],
+      ["ch1","tf",27,"","التفكير الأساسي لا يمكن تحديد خط سيره بمعزل عن تحليل المشكلة.",1,"الصواب: هذه من صفات التفكير المركب وليس الأساسي."],
+      ["ch1","tf",28,"","التجريد لا يتم إلا من خلال اللغة والرموز.",0,"إجابة صحيحة؛ التجريد لا يتم إلا باللغة والرموز ويتطور بتطورها."],
+
+      // ==================== الفصل الأول: مقالي (5) ====================
+      ["ch1","essay",1,"","قارن بين التفكير الأساسي والمركب.","الأساسي: معرفة وملاحظة ومقارنة وتصنيف.\nالمركب: لا يحدد مساره مسبقاً، حلوله متعددة، يصدر حكماً بمعايير متعددة، يحتاج مجهوداً، ويؤسس معنى."],
+      ["ch1","essay",2,"","اذكر مستويات التفكير المرتبطة بالنمو.","الحسي، التصويري، المجرد، التفكير بالقواعد والمبادئ."],
+      ["ch1","essay",3,"","اذكر أدوات التفكير.","الاسترجاع، الأفكار العامة والمعاني الكلية، التجريد، اللغة."],
+      ["ch1","essay",4,"","اذكر خمسة من معوقات التفكير السليم.","المبالغة، خداع الحواس، المخدرات، المرض النفسي والعقلي، النظرة الذاتية (ومنها أيضاً التطرف والتحيز والمغالطات)."],
+      ["ch1","essay",5,"","ما عوامل نجاح عملية التفكير؟","المعلم، والبيئة (المناخ الجامعي وأساليب التقييم)، ومناسبة النشاطات، واستراتيجية تعليم المهارات."],
+
+      // ==================== الفصل الثاني: اختياري (50) ====================
+      ["ch2","mcq",1,"med","اختبار ما تعلمه المتدرب في الواقع يسمى:",["Chaining","Coding","Invivo","Carpe diem"],2,"اختبار ما تعلمه المتدرب في الواقع الفعلي يسمى Invivo."],
+      ["ch2","mcq",2,"med","الدراسة المرتبطة بالطريقة الجزئية المعكوسة قام بها:",["دي بونو عام 1975","دوبلي عام 2011","جلبرت عام 1962","رايفا عام 1990"],2,"نقل دي تشيكو الطريقة الجزئية المعكوسة عن دراسة جلبرت عام 1962."],
+      ["ch2","mcq",3,"med","الحرف الذي يحدد الكتاب أنه يخرج بالشفاه:",["الميم","الخاء","الضاد","القاف"],0,"في البعد التنسيقي: الشفاه للميم، والحلق للقاف والخاء، واللسان وسقف الحلق للطاء والضاد."],
+      ["ch2","mcq",4,"med","مؤلف الكتاب المستعان به في «فن التفكير الواضح»:",["دي تشيكو","رولف دوبلي","جون ديوي","إدوارد دي بونو"],1,"مؤلف كتاب «فن التفكير الواضح» هو الكاتب السويسري رولف دوبلي."],
+      ["ch2","mcq",5,"med","في تجربة الثقة الزائدة أخطأ المشاركون بدلاً من 2% في نسبة:",["4%","40%","90%","10%"],1,"أخطأ المشاركون في 40% من الحالات بدلاً من نسبة الخطأ المسموحة 2% (أي 20 ضعف المسموح)."],
+      ["ch2","mcq",6,"med","من اكتشف ظاهرة الثقة الزائدة أولاً حسب النص:",["مارك ألبرت وهوارد رايفا","رولف دوبلي وديوي","ماير وسولسو","نسيم طالب وحده"],0,"اكتشف ظاهرة الثقة الزائدة الباحثان مارك ألبرت وهوارد رايفا."],
+      ["ch2","mcq",7,"med","حسب النص نحن نبالغ في تقدير خطر الوفاة بسبب:",["حادث طائرة","سرطان المعدة","الأسباب الصامتة","مرض السكر"],0,"بسبب انحياز الإتاحة وتفكيرنا الدرامي، نبالغ في خطر حوادث الطائرات والقتل ونقلل من خطر السكري وسرطان المعدة."],
+      ["ch2","mcq",8,"med","في تجربة الضوضاء كان زر الذعر الأحمر:",["يوقف الصوت فعلاً","يعطي مكافأة","يرفع الصوت","لا يعمل"],3,"كان زر الذعر الأحمر لا يعمل أصلاً، ومع ذلك فإن مجرد وهم السيطرة جعل المشاركين يتحملون ضوضاء أعلى."],
+      ["ch2","mcq",9,"med","عند إقناع شركة تمر بضائقة مالية ركز على:",["زيادة العمالة","الجوانب الترفيهية","شكل العرض فقط","الجوانب الربحية"],3,"عند إقناع إدارة شركة في ضائقة مالية يجب التركيز على الأرباح والجوانب الربحية."],
+      ["ch2","mcq",10,"hard","عامل يؤدي المهارة بعد تدريب طويل بلا توتر ولا حركات زائدة، لكنه يختلف «نوعياً» عن بدايته. يدل ذلك على:",["ثبات الأداء المبدئي","تغير كيفي في الأداء","انطفاء الاستجابة","مجرد زيادة في السرعة"],1,"تطور الأداء لا يقتصر على زيادة السرعة فقط بل يختلف «كيفياً» بحذف الحركات الزائدة ونقص التوتر وزيادة المرونة."],
+      ["ch2","mcq",11,"hard","مدرب يعلم تركيب جهاز بدءاً من الخطوة الأخيرة رجوعاً للأولى:",["الطريقة الجزئية المعكوسة","الانسحاب الجزئي","التمرين المركز","النمذجة الكلية"],0,"في الطريقة الجزئية المعكوسة (جلبرت 1962) يبدأ المتدرب بآخر عمل فرعي ثم يرجع تدريجياً حتى الأول."],
+      ["ch2","mcq",12,"hard","متدرب يكرر عمداً خطأه في الطباعة وهو يعلم أنه خطأ ليتخلص منه:",["التمرين الموزع","البروفة الذهنية","التغذية الراجعة","الممارسة السالبة"],3,"الممارسة السالبة هي التدرب على الخطأ مع الوعي التام بأنه خطأ، وهي تساعد على حفظ المهارة الصحيحة."],
+      ["ch2","mcq",13,"hard","أي زوج يطابق وظيفة كل من التمرين الموزع والمركز؟",["كلاهما لزيادة زمن الرجع","الموزع للتثبت، والمركز للثقة","الموزع للاستيعاب والثقة، والمركز للتثبت والتحسين","الموزع للخطأ، والمركز للصواب"],2,"التمرين الموزع يسهل الاستيعاب والإتقان ويزيد الثقة، والمركز يجعل المتدرب يتثبت من صحة أدائه ويحسنه."],
+      ["ch2","mcq",14,"hard","قبل قيادة السيارة قال المتدرب لنفسه خطوات الإشارة والمرآة وتخيلها. يفيد ذلك خصوصاً في:",["إلغاء الحاجة للمدرب","إطالة زمن الرجع","تقليل الانطفاء والتخطيط للأداء اللاحق","استبدال التدريب العملي تماماً"],2,"هذه هي «البروفة الذهنية» التي تفيد في المراجعة والتخطيط وتقليل الانطفاء وزيادة اليقظة."],
+      ["ch2","mcq",15,"hard","أي عبارة تميز «التوجيه المبكر»؟",["يستخدم بعد إتقان المهارة","يقتصر على المهارات الذهنية","يمنع الخطأ قبل وقوعه ويستأصله قبل ترسخه","يشترط أن يكون مطولاً"],2,"أفضل نتائج التوجيه والإرشاد تكون في المراحل الأولى لمنع الأخطاء قبل حدوثها واستئصالها قبل ترسخها."],
+      ["ch2","mcq",16,"hard","يطلب المدرب من المتدرب ذكر الخطوة التالية ثم يقل تدخله حتى يختفي. الهدف:",["التمرين المركز","السيطرة الذاتية","التآزر الحسي","الممارسة السالبة"],1,"الانسحاب الجزئي ثم الكلي للمدرب يهدف للوصول بالمتدرب إلى السيطرة الذاتية (Self-mastery)."],
+      ["ch2","mcq",17,"hard","طالب ضم الحروف في تسلسل ليكون كلمة ذات معنى، بعد تعلم أشكالها. العمليتان:",["Chaining بعد Shaping","Coding بعد Recalling","Shaping بعد Chaining","Inferring بعد Sorting"],0,"المقصود في مثال الكتاب الربط التسلسلي (Chaining) والتشكيل (Shaping) لتكوين كلمة ذات معنى؛ والإجابة المعتمدة في البنك (أ)."],
+      ["ch2","mcq",18,"hard","متدرب يعاني تدني مفهوم الذات وقلة الدافعية. البعد المعني:",["السمات النفسية","المعياري","الإدراكي","التنسيقي"],0,"تدني مفهوم الذات ونقص الدافعية من معوقات «البعد الخاص بالسمات النفسية للمتدرب»."],
+      ["ch2","mcq",19,"hard","مدرب يعد قائمة عناصر يكون كل منها معززاً لسابقه ومميزاً للاحقه. البعد:",["المعرفي","الإدراكي","التنسيقي","المعياري"],1,"إعداد قائمة متدرجة بالعناصر (كل عنصر معزز لما قبله ومثير تمييزي لما بعده) يتبع البعد الإدراكي."],
+      ["ch2","mcq",20,"hard","«أن يصبغ الشعر وفق الخطوات ولو لم تنجح النتيجة» معيار:",["العددي","الإنجاز الكلي","الزمني","مرتبط بالمراحل"],3,"الإنجاز المرتبط بالمراحل يكون معياره الالتزام بالتسلسل بغض النظر عن النتيجة النهائية."],
+      ["ch2","mcq",21,"hard","أي مما يلي تآزر يجب استثناؤه؟",["متابعة الإصبع للكلمة","حك الرأس أثناء تبديل السرعة","انتباه العازف مع سمعه","اتفاق العين والقدم في القيادة"],1,"حك الرأس أثناء تبديل السرعة تآزر زائد غير متعلق بالمهارة يعيق الإتقان ويجب استثناؤه."],
+      ["ch2","mcq",22,"hard","موهوب يصل للنتيجة من الأفكار الأولى متجاوزاً الوسيطة. هذا:",["قفز للإجابات مرفوض","تفكير اقتصادي","إشباع فوري","تأهب ضار"],1,"التفكير الاقتصادي يعني أقل عدد من العمليات وأقل كمية من المعرفة، كالموهوبين الذين يقفزون فوق الأفكار الوسيطة ببراعة."],
+      ["ch2","mcq",23,"hard","أي خصيصة للمهارة الذهنية تشير إلى حدود التدريب؟",["تتحقق في بيئة مهيأة","يمكن أن تتطور بالاستراتيجيات","بعض ما يؤثر فيها وراثي كالذكاء","يساعدها التخطيط"],2,"ارتباط المهارات الذهنية بعوامل وراثية كالذكاء يشير إلى أن التدريب له حدود ولا يتحكم في العامل الوراثي."],
+      ["ch2","mcq",24,"hard","أي ترتيب صحيح من خطوات تعلم المهارة الذهنية؟",["التقييم ثم الممارسة ثم الفهم","الممارسة ثم الإطار النظري ثم الفهم","الاعتياد ثم الفهم ثم الممارسة","الإطار النظري ثم الفهم والحفظ ثم الممارسة خطوة خطوة"],3,"تبدأ خطوات تعلم المهارة الذهنية الـ ١٣ بالإطار النظري ← فهم المهارة وحفظ خطواتها ← الممارسة المتأنية خطوة خطوة."],
+      ["ch2","mcq",25,"hard","«أن يكتب المتدرب اسمه خمس مرات خلال دقيقة». العنصران المعياريان:",["التسلسل والنتيجة","العدد والزمن","الجمال فقط والمراحل","الوسيلة والمكان"],1,"«خمس مرات» تمثل معيار العدد، و«خلال دقيقة» تمثل معيار الزمن."],
+      ["ch2","mcq",26,"hard","أي سمة لمعلم المهارة تخص الموهوبين؟",["إبعادهم عن الملل","تركهم دون نمذجة","تقليل أهدافهم","إعفاؤهم من التغذية الراجعة"],0,"السمة الـ ١٣ من سمات معلم المهارة الذهنية هي «يُبعد الموهوبين عن الملل»."],
+      ["ch2","mcq",27,"hard","طالب رتب الطلاب حسب الطول، ثم وضعهم في مجموعات حسب فصيلة هواياتهم. المهارتان:",["التحليل ثم التكامل","الترتيب ثم التصنيف","المقارنة ثم الترميز","التصنيف ثم الترتيب"],1,"تسلسل حسب الطول = الترتيب؛ ثم التوزيع في مجموعات حسب الصفة المشتركة = التصنيف."],
+      ["ch2","mcq",28,"hard","استرجاع رقم محفوظ من الذاكرة طويلة الأمد هو:",["التمثيل","الاستدلال","الاستذكار Recalling","الترميز Coding"],2,"الترميز (Coding) هو التخزين في الذاكرة طويلة الأمد، أما الاستذكار (Recalling) فهو الاسترجاع منها."],
+      ["ch2","mcq",29,"hard","تحويل نص إلى مخطط ليضيف معنى جديداً:",["التلخيص","التمثيل","التفصيل","الترتيب"],1,"التمثيل (ضمن الاستنباط) يعني تغيير شكل المعلومات (كنص إلى مخطط) لإضافة معنى جديد."],
+      ["ch2","mcq",30,"hard","إضافة أمثلة من معلوماتك السابقة لفكرة جديدة لتربطها ببنيتك:",["التفصيل","التمثيل","التنبؤ","المراقبة"],0,"التفصيل (Detail) من مهارات الاستنباط ويعني توسيع الفكرة الجديدة وإضافة أمثلة من المعلومات السابقة."],
+      ["ch2","mcq",31,"hard","تغيير البنية المعرفية لدمج معلومة جديدة:",["الملاحظة","الترميز","إعادة البناء","المقارنة"],2,"إعادة البناء (ضمن مهارة التكامل) تعني تعديل البنية المعرفية وتوحيدها لدمج المعلومات الجديدة."],
+      ["ch2","mcq",32,"hard","وضع قواعد لإصدار الأحكام قبل تقييم المشاريع:",["تعريف الأخطاء","التحقق","تأسيس المعيار","الاستدلال"],2,"أولى خطوات مهارة التقييم (Evaluation) هي «تأسيس المعيار» لقياس معقولية وجودة الأفكار."],
+      ["ch2","mcq",33,"hard","أي المهارات الفرعية تنتمي كلها للاستنباط؟",["الاستدلال والتنبؤ والتفصيل والتمثيل","المراقبة وطرح الأسئلة","التلخيص وإعادة البناء","المقارنة والتصنيف والترتيب"],0,"المهارات الفرعية للاستنباط الأربع هي: الاستدلال، التنبؤ، التفصيل، والتمثيل."],
+      ["ch2","mcq",34,"hard","في مثال المتشابهات، ما يجمع 7 و11 و13 دون غيرها:",["تقبل القسمة على 3","أعداد زوجية","كلها من خانة واحدة","أعداد أولية فردية"],3,"في جدول أمثلة التصنيف بالفصل الثاني صُنف (7، 11، 13) كـ«أعداد فردية أولية»."],
+      ["ch2","mcq",35,"hard","شركة تبرر نجاح عارضات منتجها بالكريم، مع أنهن اخترن لجمال بشرتهن أصلاً:",["حظ المبتدئين","وهم السيطرة","وهم جسد السباح","انحياز الإتاحة"],2,"الخلط بين معيار الاختيار (جمال البشرة أصلاً) ونتيجة المنتج هو «وهم جسد السباح»."],
+      ["ch2","mcq",36,"hard","سائق يقدر أنه أمهر من 90% من الناس ويصدق توقعاته للأسعار:",["التنافر المعرفي","العقل الجمعي","الانحياز الذاتي للعينة","تأثير الثقة الزائدة"],3,"المبالغة المنهجية في تقدير قدراتنا ومعرفتنا وقدرتنا على التنبؤ هي «تأثير الثقة الزائدة»."],
+      ["ch2","mcq",37,"hard","مستثمر يشتري سهماً لأن الجميع يشترونه:",["التكلفة الغارقة","العقل الجمعي","الإشباع الفوري","حظ المبتدئين"],1,"تقليد القطيع وشراء السهم لمجرد أن الجميع يفعلون ذلك هو «العقل الجمعي» سبب فقاعات الأسهم."],
+      ["ch2","mcq",38,"hard","مستثمر يرفض البيع «حتى يعود لسعر شرائي»:",["التنافر المعرفي","الثقة الزائدة","وهم السيطرة","مغالطة التكلفة الغارقة"],3,"التمسك بسهم خاسر بسبب سعر شرائه السابق وتجاهل مستقبله والبدائل هو «مغالطة التكلفة الغارقة»."],
+      ["ch2","mcq",39,"hard","طبيب يصف علاجه المعتاد لأنه أول ما يخطر له مع وجود أنسب منه:",["انحياز الإتاحة","العقل الجمعي","انحياز التداعي","وهم جسد السباح"],0,"الحكم والاختيار حسب سهولة تذكر الأمثلة والمألوف (كالأطباء الذين يكررون ما يعرفونه) هو «انحياز الإتاحة/المعرفي»."],
+      ["ch2","mcq",40,"hard","لاعب يضغط زر المصعد مراراً ظاناً أنه يسرعه:",["الإشباع الفوري","حظ المبتدئين","التكلفة الغارقة","وهم السيطرة"],3,"الاعتقاد بالتأثير أو التحكم فيما لا سيطرة لنا عليه هو «وهم السيطرة»."],
+      ["ch2","mcq",41,"hard","من لم يقبل في وظيفة فأقنع نفسه أنه لم يكن يريدها:",["التنافر المعرفي","الثقة الزائدة","التكلفة الغارقة","الانحياز الذاتي للعينة"],0,"إعادة تأويل الرفض لتخفيف الألم النفسي («لم أكن أريدها أصلاً» مثل الثعلب والعنب) هو «التنافر المعرفي»."],
+      ["ch2","mcq",42,"hard","ربح أول ثلاث صفقات فاقترض ليضاعف استثماره:",["وهم جسد السباح","التنافر المعرفي","حظ المبتدئين","العقل الجمعي"],2,"الاغترار بالنجاحات الأولى العشوائية واعتبارها مهارة مؤكدة هو «حظ المبتدئين»."],
+      ["ch2","mcq",43,"hard","تشعر أن الإشارة حمراء دائماً لأنك تقضي وقتاً أطول عندها:",["وهم السيطرة","انحياز الاختيار الذاتي","الإشباع الفوري","انحياز التداعي"],1,"نسيان أننا جزء من العينة (فنلاحظ الزحام والإشارة الحمراء أكثر لطول وقتنا فيها) هو «انحياز الاختيار الذاتي»."],
+      ["ch2","mcq",44,"hard","تكرر فوز فريقك وأنت ترتدي قميصاً معيناً فصرت تعتقد أنه السبب:",["انحياز التداعي","انحياز الإتاحة","الانحياز الذاتي للعينة","التنافر المعرفي"],0,"الربط السببي الخاطئ بين حدثين عشوائيين متزامنين (مثل السروال المنقط أو القميص وفوز الفريق) هو «انحياز التداعي»."],
+      ["ch2","mcq",45,"hard","يفضل 1000 الآن على 1100 بعد شهر، لكنه يقبل الانتظار لو كانا بعد 12 و13 شهراً. يبين أن:",["المشكلة في وهم السيطرة","التفضيل يتأثر بقرب المكافأة من الحاضر","قراراته متسقة زمنياً","الفائدة المعروضة منخفضة"],1,"في «الإشباع الفوري»، كلما اقترب القرار من الحاضر ارتفع سعر الفائدة العاطفية وفضّلنا المكافأة العاجلة."],
+      ["ch2","mcq",46,"hard","أي موقف مما يلي «نمذجة غير مباشرة»؟",["مشاهدة المدرب أمامك","تخيلها قبل النوم","تجربتها بنفسك","مشاهدة المهارة على التلفاز"],3,"النمذجة المباشرة (الحية) هي مشاهدة النموذج أمامك، أما غير المباشرة فمثل المشاهدة على التلفاز."],
+      ["ch2","mcq",47,"hard","أي مزج صحيح بين الأسلوب والسلعة؟",["فكرة مجردة: المقارنة الرقمية وحدها","سلعة مادية: تجنب المقارنة","سلعة متوسطة رخيصة: إخفاء السعر","سلعة غالية متعددة الاستخدام: إبراز تعدد الاستخدام"],3,"للسلعة الغالية متعددة الاستخدامات يُركز على تعدد استخداماتها، وللسلعة متوسطة الجودة بسعر تنافسي يُركز على السعر."],
+      ["ch2","mcq",48,"hard","رسالة تذكير تصل للعميل بعد أسبوع من العرض:",["عرض متكامل","تكرار راهن","مقارنة","تكرار للتذكير"],3,"العودة برسائل بعد فترة من العرض يُسمى «التكرار للتذكير» ضمن أسلوب الإلحاح."],
+      ["ch2","mcq",49,"hard","«هل فكرت لماذا يجب أن تقلع؟» أثناء الجلسة نفسها:",["تكرار للتذكير","تجريب","تكرار راهن بالاستفهام","ميزة تنافسية"],2,"تكرار الفكرة أثناء الجولة نفسها باستخدام الأسئلة هو «التكرار الراهن بالاستفهام»."],
+      ["ch2","mcq",50,"hard","متحدث يقنع شركة تعاني عمالة فائضة لا يمكن الاستغناء عنها. يركز على:",["الجوانب التشغيلية","خفض السعر","الأرباح المالية وحدها","تطوير العمل في ظرف طبيعي"],0,"في تقدير الظروف: ضائقة مالية ← الأرباح؛ عمالة فائضة ← الجوانب التشغيلية؛ ظرف طبيعي ← تطوير العمل."],
+
+      // ==================== الفصل الثاني: صح وغلط (40) ====================
+      ["ch2","tf",1,"","الترميز استرجاع، والاستذكار تخزين.",1,"الصواب: العكس؛ الترميز (Coding) تخزين في الذاكرة طويلة الأمد، والاستذكار (Recalling) استرجاع منها."],
+      ["ch2","tf",2,"","طرح الأسئلة وصياغتها من مهارة جمع المعلومات.",0,"إجابة صحيحة؛ جمع المعلومات تشمل المراقبة وطرح الأسئلة."],
+      ["ch2","tf",3,"","المهارة بوصفها سلسلة إجراءات لا تكون ملاحظتها إلا مباشرة.",1,"الصواب: تُلاحظ مباشرة (نمذجة حية) أو غير مباشرة كالتلفاز."],
+      ["ch2","tf",4,"","تحديد طريقة التقويم لا يراعي الظرف وعدد مرات الحدوث.",1,"الصواب: يراعيهما إلى جانب طبيعة المهارة والوسائل والزمن والمعيار."],
+      ["ch2","tf",5,"","الانحياز المعرفي يجعلنا نبالغ في خطر السكري ونقلل خطر حوادث الطائرات.",1,"الصواب: العكس؛ نبالغ في خطر الطائرات والقتل ونقلل من خطر السكري وسرطان المعدة."],
+      ["ch2","tf",6,"","أسلوب المقارنة أصعب تأثيراً في المواضيع الشعورية.",0,"إجابة صحيحة؛ المقارنة أكثر فاعلية في المادي والمحسوس وأصعب في الفكري والشعوري."],
+      ["ch2","tf",7,"","الحديث الداخلي من وسائل الإرشاد في اكتساب المهارة.",0,"إجابة صحيحة؛ الحديث الداخلي (Inner Talk) مثل «سأنجح في هذه المهمة» يعزز الأداء."],
+      ["ch2","tf",8,"","المهارة الذهنية قد تتراجع بالضعف البيولوجي.",0,"إجابة صحيحة؛ تتراجع المهارة الذهنية بالضعف البيولوجي والنفسي والعقلي أو بالإهمال."],
+      ["ch2","tf",9,"","التمرين المركز هو الذي يسهل الاستيعاب ويزيد الثقة بالنجاح.",1,"الصواب: هذا هو التمرين الموزع؛ أما المركز فللتثبت من صحة الأداء وتحسينه."],
+      ["ch2","tf",10,"","كلما زاد إيماننا بالفكرة زادت حاجتنا لحيل الإقناع.",1,"الصواب: تقل حاجتنا لأساليب الإقناع وحيله كلما زاد إيماننا بالفكرة."],
+      ["ch2","tf",11,"","وهم جسد السباح خلط بين السبب والصدفة في الكازينو.",1,"الصواب: وهم جسد السباح هو الخلط بين معيار الاختيار والنتيجة (أما الكازينو فمثال لحط المبتدئين)."],
+      ["ch2","tf",12,"","مجرد الاعتقاد بإمكان إيقاف الإزعاج زاد تحمله.",0,"إجابة صحيحة؛ في تجربة الضوضاء جعل وجود زر الذعر (وهم السيطرة) المشاركين يتحملون ضوضاء أعلى."],
+      ["ch2","tf",13,"","الثعلب لو اعترف بعجزه لما وقع في التنافر المعرفي بإعادة التأويل.",0,"إجابة صحيحة؛ الاعتراف بالخطأ أو العجز يمنع الوقوع في خداع الذات (التنافر المعرفي)."],
+      ["ch2","tf",14,"","في تجربة المدى أخطأ المشاركون عشرين ضعف النسبة المسموحة.",0,"إجابة صحيحة؛ كانت النسبة المسموحة 2% فأخطؤوا في 40% (أي 20 ضعفاً)."],
+      ["ch2","tf",15,"","التآزرات غير المتعلقة بالمهارة تفيد لأنها تزيد النشاط.",1,"الصواب: تعيق إتقان المهارة ويجب مساعدة الطلاب على التخلص منها."],
+      ["ch2","tf",16,"","التكرار الراهن يكون بعد انتهاء الجولة بفترة.",1,"الصواب: التكرار الراهن يكون أثناء الجولة؛ أما بعد انتهائها بفترة فهو التكرار للتذكير."],
+      ["ch2","tf",17,"","عند اتخاذ قرار بيع السهم يعد سعر الشراء أهم معيار.",1,"الصواب: سعر الشراء تكلفة غارقة لا تلعب دوراً؛ المهم التطور المستقبلي والبدائل."],
+      ["ch2","tf",18,"","العقل الجمعي وراء الفقاعات والذعر معاً.",0,"إجابة صحيحة؛ العقل الجمعي يسبب فقاعات الصعود وموجات الذعر في سوق الأسهم."],
+      ["ch2","tf",19,"","التآزر الحسي الحركي يقتصر على الربط بين أعضاء الحركة.",1,"الصواب: يشمل أيضاً الربط بين أعضاء الحركة والفكرة، وبين الفكرة والفكرة."],
+      ["ch2","tf",20,"","بعض المهارات تتطلب قدراً من التأخير بسبب طبيعة الماكينة.",0,"إجابة صحيحة؛ رغم أن تأخير زمن الرجع يعطل الأداء غالباً، إلا أن بعض الآلات تتطلب قدراً من التأخير."],
+      ["ch2","tf",21,"","التوجيه اللفظي يفضل أن يكون قصيراً نسبياً.",0,"إجابة صحيحة؛ الوصف اللفظي يضع خطة ويوجه الانتباه للأخطاء ويفضل أن يكون قصيراً نسبياً."],
+      ["ch2","tf",22,"","كل وحدة في سلسلة المهارة استجابة لما قبلها ومثير لما بعدها.",0,"إجابة صحيحة؛ في سلسلة S.R كل وحدة مثير للوحدة التي تليها."],
+      ["ch2","tf",23,"","يمكن أن تعني المهارة نشاطاً معقداً أو درجة عالية من جودة الأداء.",0,"إجابة صحيحة؛ كقيادة السيارة (نشاط معقد) أو العامل الماهر على ماكينة الخياطة (كفاءة وجودة عالية)."],
+      ["ch2","tf",24,"","ينسحب المدرب كلياً ثم جزئياً.",1,"الصواب: ينسحب المدرب جزئياً بالتدريج ثم كلياً عند وصول المتدرب للسيطرة الذاتية."],
+      ["ch2","tf",25,"","في معيار المراحل يشترط تحقق النتيجة وإن اختل التسلسل.",1,"الصواب: في الإنجاز بالمراحل يشترط الالتزام بالتسلسل بغض النظر عن النتيجة."],
+      ["ch2","tf",26,"","التلخيص من مهارات التقييم.",1,"الصواب: التلخيص (وإعادة البناء) من مهارات التكامل وليس التقييم."],
+      ["ch2","tf",27,"","الأداء المتقن هو الأداء المبدئي مضافاً إليه السرعة فقط.",1,"الصواب: يختلف الأداء المتقن عن المبدئي كيفياً أيضاً (حذف الحركات الزائدة، نقص التوتر، زيادة المرونة)."],
+      ["ch2","tf",28,"","النمذجة الكلية تمنع أي تفصيل أثناء العرض.",1,"الصواب: لا مانع من التفصيل عند الحاجة رغم بساطة النمذجة الكلية."],
+      ["ch2","tf",29,"","أكثر أساليب الاكتساب اقتصادية أقصرها زمناً ولو لم يتقن المتعلم.",1,"الصواب: أكثر الأساليب اقتصادية هي التي توصل المتعلم إلى «محك الإتقان»."],
+      ["ch2","tf",30,"","الثقة الزائدة تعني خطأ تقدير واحد بعينه.",1,"الصواب: تعني الفرق المنهجي بين ما نعرفه حقاً وما نظن أننا نعرفه."],
+      ["ch2","tf",31,"","التفكير الاقتصادي يعني أكثر عمليات بأقل زمن.",1,"الصواب: يعني أقل عدد من العمليات وأقل كمية من المعرفة بأقل وقت مع البراعة."],
+      ["ch2","tf",32,"","البعد المعياري له علاقة بالمدرب والمتدرب معاً.",0,"إجابة صحيحة؛ البعد المعياري (التقييمي) للحكم على الأداء يتعلق بالاثنين معاً."],
+      ["ch2","tf",33,"","الترتيب يضع الأشياء في مجموعات حسب صفاتها المشتركة.",1,"الصواب: هذا هو التصنيف؛ أما الترتيب فيضعها في تسلسل وفق معيار."],
+      ["ch2","tf",34,"","الحقائق والمبادئ تندرج تحت البعد الإدراكي تحديداً لا البنيوي.",1,"الصواب: تندرج تحت البعد المعرفي (بنية المهارة Structure)."],
+      ["ch2","tf",35,"","حظ المبتدئين حالة خاصة من التكلفة الغارقة.",1,"الصواب: حظ المبتدئين حالة خاصة من انحياز التداعي."],
+      ["ch2","tf",36,"","التحقق من دقة الادعاءات من مهارات التقييم.",0,"إجابة صحيحة؛ مهارة التقييم تشمل تأسيس المعيار والتحقق من دقة الادعاءات وتعريف المغالطات."],
+      ["ch2","tf",37,"","التلفظ بصوت منخفض ثم الجهر به يعززان المتدرب ذاتياً.",0,"إجابة صحيحة؛ الحديث الذاتي والتلفظ (Verbalize) بصوت عالٍ تارة ومنخفض تارة يمثلان تعزيزاً ذاتياً."],
+      ["ch2","tf",38,"","تحديد مخارج الحروف مثال ضمن البعد التنسيقي.",0,"إجابة صحيحة؛ تحديد الأعضاء الحسية ومخارج الحروف جزء من البعد التنسيقي."],
+      ["ch2","tf",39,"","تعريف العلاقات والأنماط جزء من التحليل.",0,"إجابة صحيحة؛ التحليل يوضح المعلومات ويميز المكونات ويعرّف العلاقات والأنماط."],
+      ["ch2","tf",40,"","تذويت المهارة يعني أداءها آلياً بأقل مجهود.",0,"إجابة صحيحة؛ تذويت المهارة والاعتياد (Habituation) يعني الأداء الآلي اللاشعوري بأقل مجهود وزمن قياسي."],
+
+      // ==================== الفصل الثاني: مقالي (5) ====================
+      ["ch2","essay",1,"","ما شروط اكتساب المهارة؟ (اذكر خمسة)","القدرات المناسبة، الرغبة والاستعداد، إقران الوحدات، نمذجة المدرب، التمرين والتغذية الراجعة (ومنها التوجيه والوصف اللفظي)."],
+      ["ch2","essay",2,"","اذكر أبعاد المهارة.","الإدراكي، المعرفي (البنية)، السمات النفسية، التنسيقي، المعياري."],
+      ["ch2","essay",3,"","عدد مهارات التفكير الأساسية.","التركيز، جمع المعلومات، التذكر، التنظيم، التحليل، الاستنباط، التكامل، التقييم."],
+      ["ch2","essay",4,"","وضح مغالطة التكلفة الغارقة بمثال.","الاستمرار بسبب ما دُفع فعلاً؛ كإكمال فيلم سيئ لأنك دفعت ثمن التذكرة. الصحيح النظر للمستقبل والبدائل."],
+      ["ch2","essay",5,"","ما أساليب الإقناع؟","المقارنة، الإلحاح والتكرار، المميزات التنافسية، العرض المتكامل."],
+
+
+      // ==================== الفصل الثالث: اختياري (64) ====================
+      ["ch3","mcq",1,"med","من عرّف العقل المبتكر بأنه يصل لحلول أصيلة لم يسبقه إليها أحد (1931)؟",["تورانس","سيمبسون","جوردن","سبيرمان"],3,"عرّف سبيرمان (1931) العقل المبتكر بأنه يصل لحلول جديدة وأصيلة لمشكلات لم يسبقه غيره إليها."],
+      ["ch3","mcq",2,"med","من عرّف الابتكار بأنه عملية تحسس للمشكلات والثغرات وصياغة فرضيات؟",["سبيرمان","والش","جيلفورد","تورانس"],3,"عرّف تورانس الابتكار بأنه عملية تحسس للمشكلات والفجوات وصياغة فرضيات وفحصها وتوصيل النتائج."],
+      ["ch3","mcq",3,"med","ذروة العملية الابتكارية هي مرحلة:",["الإشراق","الحضانة","التحضير","التحقيق"],0,"مرحلة الإشراق (Illumination) هي ذروة العملية الابتكارية حيث تظهر الفكرة الصحيحة فجأة وبشكل عفوي."],
+      ["ch3","mcq",4,"med","المراحل التي يكون عمل الفرد فيها إرادياً متعمداً:",["الأولى والرابعة","الأولى والثانية","الثالثة والرابعة","الثانية والثالثة"],0,"التحضير (الأولى) والتحقيق (الرابعة) إراديتان، بينما الحضانة (الثانية) والإشراق (الثالثة) لاشعوريتان."],
+      ["ch3","mcq",5,"med","حالة القلق والخوف اللاشعوري والتردد تصف مرحلة:",["الإشراق","التحقيق","التحضير","الحضانة"],3,"فسّر جيلفورد مرحلة الحضانة بأنها حالة من القلق والخوف اللاشعوري والتردد بالقيام بالعمل والبحث عن الحلول."],
+      ["ch3","mcq",6,"med","قال إن الاختراع 1% إلهام و99% مثابرة:",["تورانس","أينشتين","أديسون","سقراط"],2,"توماس إديسون هو قائل المقولة الشهيرة: الاختراع 1% إلهام و99% مثابرة."],
+      ["ch3","mcq",7,"med","الفيلسوف المعروف بقابلة العقول (مولد المعلومات):",["أفلاطون","سقراط","أرسطو","ديكارت"],1,"وُصف سقراط بـ«قابلة العقول» أي مولّد للمعلومات وكان يدحض السفسطائيين بالحوار والبرهان."],
+      ["ch3","mcq",8,"med","قراءة ما بين السطور والاستدلال لما هو أبعد من البيانات:",["التلخيص","الملاحظة","التنبؤ","الترتيب"],2,"مهارة التنبؤ في ضوء المعطيات تعني توليد معلومات من المعطيات وقراءة ما بين السطور للاستدلال على ما هو أبعد."],
+      ["ch3","mcq",9,"med","نسبة الاتفاق المطلوبة بين الملاحظين في الدراسات التجريبية:",["30%","50%","80%","100%"],2,"تصل نسبة الاتفاق المطلوبة بين الملاحظين في الدراسات التجريبية إلى 80%."],
+      ["ch3","mcq",10,"med","تحدث عن عالم المثل كأساس للمقارنة:",["ديوي","أرسطو","سقراط","أفلاطون"],3,"تحدث أفلاطون عن «عالم المُثُل» ومنه عالم المساواة كمعيار للمقارنة بين الطويل والقصير."],
+      ["ch3","mcq",11,"med","المعلم كـ Linking agent يعني أنه:",["حلقة وصل تدرب الطلاب على الوصول للمعلومات","المصدر الوحيد للمعلومة","ملقن للنصوص","مراقب للامتحان"],0,"المعلم حلقة وصل (Linking agent) ترشد وتدرب الطلاب للوصول لمصادر المعلومات في زمن الانفجار المعرفي."],
+      ["ch3","mcq",12,"med","يعتبر المسجل الحسي خاسراً بعد:",["دقيقة","خمس دقائق","أقل من نصف ثانية","ساعة"],2,"يستلم المسجل الحسي المعلومات من الحواس ويفقدها بعد أقل من نصف ثانية ما لم تُعالج وتنتقل للذاكرة قصيرة المدى."],
+      ["ch3","mcq",13,"med","TRIZ اختصار لنظرية نشأت أصلاً بلغة:",["روسية","يابانية","إنجليزية","ألمانية"],0,"اسم TRIZ مشتق من جملة روسية تعني نظرية الحل الابتكاري للمشكلات."],
+      ["ch3","mcq",14,"med","مؤسس TRIZ:",["تورانس","هنري ألتشلر","كيرت ليفن","دي بونو"],1,"أسس العالم السوفييتي هنري ألتشلر نظرية TRIZ من دراسة مئات الآلاف من براءات الاختراع."],
+      ["ch3","mcq",15,"med","عدد المبادئ الإبداعية في TRIZ:",["20","40","76","14"],1,"تتكون نظرية TRIZ من 40 مبدأً إبداعياً لحل المشكلات."],
+      ["ch3","mcq",16,"med","استخدام مواد متعددة بدل خامة واحدة هو المبدأ:",["39 البيئة الخاملة","40 المواد المركبة","38 المؤكسدات","37 النبذ"],1,"المبدأ رقم 40 (المواد المركبة Composite Materials) يعني استخدام عدة مواد مناسبة بدل مادة واحدة."],
+      ["ch3","mcq",17,"med","مراحل نموذج كيرت ليفن:",["إذابة ثم تغيير ثم إعادة تجميد","صدمة ثم قبول ثم تكيف","تخطيط ثم تنظيم ثم رقابة","تجميد ثم إذابة ثم تغيير"],0,"نموذج كيرت ليفن (1945) من 3 مراحل: Unfreezing (إذابة/تحلل) ← Change (تغيير) ← Refreezing (إعادة تجميد/تثبيت)."],
+      ["ch3","mcq",18,"med","عدد مراحل نموذج جين شارب:",["أربع","ثلاث","خمس","سبع"],2,"نموذج جين شارب يتكون من 5 مراحل: التوقع والتحليل، تطوير الاستراتيجية، بناء القدرة، الكفاح المفتوح، نهاية الصراع."],
+      ["ch3","mcq",19,"med","حذر من أن للمصلح أعداء من المستفيدين من النظام القديم:",["أفلاطون","ليفن","ألتشلر","ماكيافللي"],3,"قال مكيافيلي: «إن للمصلح أعداء يتمثلون بجميع من أفادهم النظام القديم»."],
+      ["ch3","mcq",20,"med","من الفرق بين التغيير والتحول أن التحول:",["ينطلق من محفز خارجي","يحتاج تدخلاً خارجياً دائماً","صغير دائماً","نابع من محفزات داخلية وبصيغة دائمة"],3,"التحول غالباً كبير ومعقد وشبه دائم لأنه نابع من محفزات داخلية لتغيير المعتقدات."],
+      ["ch3","mcq",21,"med","صك مصطلح بحيرة ووبيجون:",["ماكيافللي","دوبلي","كيرت ليفن","جاريسون كيلور"],3,"مصطلح «أثر بحيرة ووبيجون» (وهم التفوق الزائف) صكّه الكاتب جاريسون كيلور، وهو أول تحديات الإقناع العشرة."],
+      ["ch3","mcq",22,"med","القاعدة الجيدة: لا تتحدث أكثر من ... من الحديث:",["60%","80%","30%","90%"],2,"لتجنب تحدي «الحديث الكثير» في الإقناع، القاعدة الجيدة ألا تتحدث أكثر من 30% من وقت الحوار وتستمع أكثر."],
+      ["ch3","mcq",23,"hard","مبتكر توقف عن التفكير في المشكلة وهو قلق، ثم ظهر له الحل فجأة أثناء المشي. المرحلتان:",["الحضانة ثم الإشراق","الإشراق ثم الحضانة","التحضير ثم التحقيق","التحضير ثم الإشراق"],0,"التوقف عن التفكير بوعي مع القلق اللاشعوري = الحضانة؛ ثم ظهور الحل فجأة أثناء المشي = الإشراق."],
+      ["ch3","mcq",24,"hard","طالب ذكر 30 استخداماً للقلم كلها للكتابة على أسطح مختلفة. لديه:",["مرونة عالية وطلاقة منخفضة","طلاقة عالية ومرونة منخفضة","أصالة عالية","حساسية منخفضة للتفاصيل فقط"],1,"إنتاج 30 فكرة يدل على طلاقة عالية، لكن حصرها كلها في فئة واحدة (الكتابة) يدل على مرونة منخفضة."],
+      ["ch3","mcq",25,"hard","طالبة أعطت استخداماً واحداً لم يذكره أحد في الدفعة. يبرز:",["الطلاقة","الإفاضة","المرونة","الأصالة"],3,"الفكرة الفريدة غير المألوفة التي لم يسبق إليها أحد تجسّد خاصية «الأصالة»."],
+      ["ch3","mcq",26,"hard","مهندس يرى عيوباً في جهاز يراه الجميع سليماً:",["الطلاقة","المحافظة على الاتجاه","الحساسية للمشكلات","المرونة التلقائية"],2,"إدراك مواطن الضعف والنقص والعيوب التي لا يلاحظها الآخرون هو «الحساسية للمشكلات»."],
+      ["ch3","mcq",27,"hard","فريق يقسم خزاناً كبيراً إلى وحدات مستقلة سهلة الفك:",["التجزئة","التعشيش","الاستخلاص","الدمج"],0,"مبدأ التجزئة (رقم 1) يعني تقسيم الشيء لأجزاء مستقلة وسهلة الفك والتركيب."],
+      ["ch3","mcq",28,"hard","نقل ضاغط المكيف المزعج خارج الغرفة مع إبقاء المبرد داخلها:",["الفصل والاستخلاص","التجزئة","الوسيط","البعد الآخر"],0,"مبدأ الفصل والاستخلاص (رقم 2) يعني فصل الجزء الضار أو المزعج واستبقاء الجزء المفيد فقط."],
+      ["ch3","mcq",29,"hard","هوائي تلسكوبي تدخل أجزاؤه بعضها في بعض:",["الشمولية","المرونة","التعشيش","الدمج"],2,"مبدأ التعشيش/الاحتواء (رقم 7) يعني وضع شيء داخل شيء أو تداخل عدة أشياء بعضها داخل بعض."],
+      ["ch3","mcq",30,"hard","أريكة تتحول لسرير وصندوق تخزين:",["التجانس","الشمولية","الخدمة الذاتية","الدمج"],1,"مبدأ الشمولية (رقم 6) يعني أن يؤدي شيء واحد عدة وظائف فتُغني عن أنظمة أخرى."],
+      ["ch3","mcq",31,"hard","تثبيت حركة الرياضي بجهاز جري بدلاً من تحركه في المكان:",["القلب والعكس","التكوير","العمل الدوري","التسوية"],0,"مبدأ القلب والعكس (رقم 13) يشمل جعل المتحرك ثابتاً والثابت متحركاً (جهاز الجري)."],
+      ["ch3","mcq",32,"hard","ركن السيارات في طوابق متعددة:",["التجزئة","التعشيش","البعد الآخر","اللاتماثل"],2,"مبدأ البعد الآخر (رقم 15) يعني الانتقال لبعدين أو ثلاثة كاستخدام عدة طوابق."],
+      ["ch3","mcq",33,"hard","صافرة إنذار متقطعة بدل المستمرة:",["الاهتزاز الميكانيكي","العمل الدوري","استمرارية العمل المفيد","الاندفاع"],1,"مبدأ العمل الدوري (رقم 16) يستبدل العمل المستمر بعمل متقطع أو نبضات."],
+      ["ch3","mcq",34,"hard","استخدام حرارة النفايات لتوليد الكهرباء للمصنع نفسه:",["البيئة الخاملة","التوسيد المسبق","الخدمة الذاتية","البدائل الرخيصة"],2,"مبدأ الخدمة الذاتية (رقم 20) يشمل خدمة الشيء لنفسه واستغلال النفايات والطاقة المهدرة."],
+      ["ch3","mcq",35,"hard","وسادة هوائية في السيارة:",["التوسيد المسبق","العمل التمهيدي المضاد","التغذية الراجعة","المرونة"],0,"مبدأ التوسيد المسبق (رقم 11 - Cushion in Advance) يعوض ضعف الموثوقية بتوفير أدوات الطوارئ مسبقاً كالوسادة الهوائية."],
+      ["ch3","mcq",36,"hard","استخدام صورة قمر صناعي لقياس الأرض بدل المسح الميداني:",["استبدال النظام الميكانيكي","الوسيط","التجانس","النسخ"],3,"مبدأ النسخ (رقم 21) يستخدم نسخة ضوئية أو أبسط وأرخص بدل الأصل المكلف أو الصعب."],
+      ["ch3","mcq",37,"hard","الإمساك بالإناء الساخن بقطعة قماش مؤقتة:",["المواد النفاذة","التوسيد المسبق","الوسيط","الأغشية المرنة"],2,"مبدأ الوسيط (رقم 19) يستخدم أداة وسيطة مؤقتة لإنجاز العمل يسهل فصلها بعد ذلك."],
+      ["ch3","mcq",38,"hard","حاسة رائحة تضاف للغاز لكشف التسرب بدل الفحص الآلي:",["التجانس","تغيير اللون","استبدال النظام الميكانيكي","الخدمة الذاتية"],2,"مبدأ اللاميكانيكية (رقم 35) يستبدل الأنظمة الميكانيكية بوسائل حسية (ضوء، صوت، شم، تذوق) أو مجالات."],
+      ["ch3","mcq",39,"hard","حشوة سنية تذوب وتختفي بعد أداء وظيفتها:",["النبذ والتجديد","التفريط أو الإفراط","تحويل الحالة","البدائل الرخيصة"],0,"مبدأ النبذ والتجديد (رقم 37) يتخلص من الجزء المستهلك بعد أداء وظيفته بالإذابة أو التبخير."],
+      ["ch3","mcq",40,"hard","أي تقابل صحيح بين رقم المبدأ واسمه؟",["17 القلب، 13 قلب الضار","9 العمل المسبق، 10 المضاد","6 الدمج، 5 الشمولية","13 القلب، 17 قلب الضار لنافع"],3,"الصحيح هو: 13 القلب/العكس، و17 قلب الضار إلى نافع (أما الدمج 5، الشمولية 6، التمهيدي المضاد 9، المسبق 10)."],
+      ["ch3","mcq",41,"hard","أي مبدأ يتضمن «إذا صعب تحقيق 100% فاقبل أكثر أو أقل قليلاً»؟",["تغيير الخصائص (26)","التمدد الحراري (28)","المرونة (29)","التفريط أو الإفراط (30)"],3,"مبدأ التفريط أو الإفراط (رقم 30 - Partial or Excessive Action) يتجاوز فرقاً قليلاً بالزيادة أو النقصان إن تعذر تحقيق 100%."],
+      ["ch3","mcq",42,"hard","باحث يلاحظ مع زميله فاتفقا على 60% فقط. حسب النص الملاحظة:",["صادقة تماماً","دون حد الاتفاق المطلوب للصدق","تجاوزت الحد","لا تحتاج اتفاقاً"],1,"نسبة الاتفاق المطلوبة بين الملاحظين في الدراسات التجريبية تصل إلى 80%، لذا 60% دون الحد المطلوب."],
+      ["ch3","mcq",43,"hard","«قارن بين المنطاد والطائرة في كل أوجه الشبه والاختلاف» و«قارن الخليتين من حيث الأنوية والجدار». المقارنتان:",["كلتاهما مفتوحة","كلتاهما مغلقة","مغلقة ثم مفتوحة","مفتوحة ثم مغلقة"],3,"الأولى غير مقيدة بجوانب محددة فهي «مفتوحة»، والثانية محددة بالأنوية والجدار فهي «مغلقة»."],
+      ["ch3","mcq",44,"hard","نظام تصنيف يبقى فيه عنصر بلا فئة. الشرط المختل أساساً:",["وضوح المعاني","الشمولية","التبيان","الترتيب الزمني"],1,"شرط الشمولية في التصنيف يقتضي أن يشمل النظام جميع العناصر المصنفة دون ترك عنصر بلا فئة."],
+      ["ch3","mcq",45,"hard","مصنف يغير أساس التقسيم داخل المستوى نفسه (لون ثم حجم). الشرط المختل:",["التبيان والانسجام","الشمولية","استنفاد الفروق","الاستذكار"],0,"شرط التبيان والانسجام يقتضي الالتزام بأساس تقسيم ثابت لكل مستوى دون خلط معيارين معاً."],
+      ["ch3","mcq",46,"hard","ترتيب الأحداث حسب أقدمية حدوثها:",["تسلسل زمني","ترتيب حسب الصعوبة","تصنيف هرمي","ترتيب حسب القيمة"],0,"ترتيب الأحداث وفق أقدمية وتتابع حدوثها يعتمد معيار التسلسل الزمني."],
+      ["ch3","mcq",47,"hard","علاقة «الإخصاب بالحيوان المنوي» كما عرضها الكتاب:",["ارتباطية فقط","ضروري وكافٍ","ضروري غير كافٍ","كافٍ غير ضروري"],1,"في جدول العلاقة السببية بالكتاب: «لا إخصاب للبويضة بدون حيوان منوي» مثال على سبب ضروري وكافٍ."],
+      ["ch3","mcq",48,"hard","«الأكسجين والحياة»: العلاقة:",["تضاد","ضرورية غير كافية","كافية غير ضرورية","ضرورية وكافية"],1,"الماء والأكسجين ضروريان للحياة لكنهما غير كافيين وحدهما لأننا نحتاج الطعام أيضاً (ضرورية غير كافية)."],
+      ["ch3","mcq",49,"hard","«الأسد بالنسبة للرأس كالإنسان» ومثله «العين للوجه» علاقة:",["جزء من كل","سبب ونتيجة","تتابع","ترادف"],0,"العين للوجه تمثل علاقة «جزء من كل» ضمن علاقات التناظر."],
+      ["ch3","mcq",50,"hard","ارتباط الليل بالنهار يوصف بأنه:",["سببي كافٍ","ارتباطي لا سببي","تناظر وظيفي","سببي ضروري وكافٍ"],1,"العلاقة بين الليل والنهار (والمد والجزر) ارتباطية تتابعية وليست سببية لأن أحدهما لا يسبب الآخر."],
+      ["ch3","mcq",51,"hard","ملصق يشرح رسماً بيانياً بمعنى من خبرتك:",["التطبيق","التفسير","الترتيب","التلخيص"],1,"التفسير هو إضفاء معنى على خبراتنا ويأخذ أشكالاً مثل الرسوم البيانية والملصقات والكاريكاتير."],
+      ["ch3","mcq",52,"hard","استخدام قاعدة الصفة قبل الاسم في جملة جديدة:",["التطبيق","الاستذكار","التصنيف","التفسير"],0,"توظيف قاعدة إنجليزية متعلمة (الصفة تسبق الاسم) في جملة وموقف جديد هو مهارة «التطبيق»."],
+      ["ch3","mcq",53,"hard","موظفون يعارضون نظاماً إلكترونياً لأنهم لا يتقنون تشغيله رغم اقتناعهم بضرورته:",["قصور الفهم","اعتقاد استحالة الأفضل","محدودية المرونة","اختلاف التقييمات"],2,"محدودية المرونة تعني الخوف من العجز عن اكتساب مهارات جديدة (كالحاسب والأنظمة الإلكترونية) رغم فهم ضرورتها."],
+      ["ch3","mcq",54,"hard","الإدارة ترى الروبوت مكسباً والعمال يرونه تهديداً لوظائفهم:",["نقص الموارد","تقييمات مختلفة للتغيير","استحالة التحسين","محدودية المرونة"],1,"تقييمات مختلفة: المخططون والإدارة يرون التغيير إيجابياً (كالإنسان الآلي) والمتأثرون يرونه ضاراً ومهدداً لوظائفهم."],
+      ["ch3","mcq",55,"hard","موظف يقول «لم يتغير شيء» ثم ينسحب دفاعاً عن نفسه، ثم يغضب ويتمسك بالماضي. المرحلتان:",["الصدمة ثم الاعتراف","الاعتراف ثم القبول","التراجع ثم الاعتراف","الصدمة ثم التراجع الدفاعي"],3,"الإنكار («لم يتغير شيء») = الصدمة؛ ثم الغضب والتمسك بالماضي = التراجع الدفاعي."],
+      ["ch3","mcq",56,"hard","موظف يقر بما فقده ويشعر بالحزن ويبدأ استكشاف إيجابيات الجديد:",["الصدمة","القبول","الاعتراف","التراجع"],2,"التوقف عن الإنكار وإدراك الفقد والشعور بالحزن والتحرر واستكشاف الإيجابيات والسلبيات يميز مرحلة «الاعتراف»."],
+      ["ch3","mcq",57,"hard","لم ينجح الاتصال ولا المشاركة ولا التفاوض. التالي حسب ترتيب مصطفى:",["المناورة","الإلزام","النقل","الدعم"],0,"ترتيب مصطفى (2005) السباعي: 1.الاتصال ← 2.المشاركة ← 3.الدعم ← 4.التفاوض ← 5.المناورة ← 6.الإلزام ← 7.النقل والفصل."],
+      ["ch3","mcq",58,"hard","مؤسسة طبقت التغيير ثم رسخته ليستمر. في نموذج ليفن:",["Change","Refreezing","Unfreezing","Planning"],1,"ترسيخ التغيير وتثبيته والمحافظة عليه في نموذج ليفن هو المرحلة الثالثة Refreezing."],
+      ["ch3","mcq",59,"hard","أي مرحلة ليست من نموذج جين شارب؟",["بناء القدرة","إعادة التجميد","الكفاح المفتوح","تطوير الاستراتيجية"],1,"إعادة التجميد (Refreezing) من نموذج كيرت ليفن وليس من نموذج جين شارب."],
+      ["ch3","mcq",60,"hard","شرط يقتضي أن يعالج التغيير اختلالات موجودة:",["الفاعلية","الابتكار","الرشد","الإصلاح"],3,"شرط الإصلاح (من شروط التغيير السبعة) يعني معالجة العيوب والاختلالات القائمة."],
+      ["ch3","mcq",61,"hard","شرط القدرة على التأثير وتوجيه قوى الأنظمة المستهدفة:",["التوافقية","المشاركة","الفاعلية","الواقعية"],2,"شرط الفاعلية يعني القدرة على التأثير في الآخرين وتوجيه قوى الفعل والأنظمة المستهدفة."],
+      ["ch3","mcq",62,"hard","بائع يقدم كل المواصفات الدقيقة دفعة واحدة فيتحير العميل:",["اليأس","الحديث الكثير عن نفسه","جبل المعلومات","ضعف الاستعداد"],2,"تحدي «جبل من المعلومات» (التحدي الخامس للإقناع) يغرق المتلقي بالتفاصيل والمواصفات فيصيبه بالحيرة والتردد."],
+      ["ch3","mcq",63,"hard","مقنع خبير لم يعد يحضّر عروضه ثقة في خبرته:",["الخوف من الرفض","أثر ووبيجون فقط","الافتراضات","ضعف الاستعداد"],3,"الاستغناء عن التحضير والاعتماد فقط على الخبرة السابقة يوقع المقنع في تحدي «ضعف الاستعداد»."],
+      ["ch3","mcq",64,"hard","أي مما يلي ليس من الجوانب الأربعة لاستعداد كبار المقنعين؟",["معرفة احتياجات الجمهور","معرفة تفاصيل المنتج","امتلاك أدوات لعرض البدائل","التركيز على إتمام العقد من البداية"],3,"اعتبار «إتمام العقد هو علاج كل شيء» هو التحدي العاشر والأخطاء التي يقع فيها المقنعون وليس من جوانب الاستعداد السليم."],
+
+      // ==================== الفصل الثالث: صح وغلط (44) ====================
+      ["ch3","tf",1,"","إصدار الأحكام على العميل من مظهره قد يضيع صفقات.",0,"إجابة صحيحة؛ الافتراضات المسبقة والحكم على المظهر من تحديات الإقناع التي تضيع فرصاً وصفقات."],
+      ["ch3","tf",2,"","التحول يحتاج تدخلاً خارجياً لضمان النتيجة، والتغيير لا يحتاج.",1,"الصواب: العكس؛ التغيير يحتاج تدخلاً خارجياً ومتابعة، أما التحول فنابع من الداخل ولا يحتاج جهداً خارجياً."],
+      ["ch3","tf",3,"","العلاقة المتوترة بين المعلم والمتعلم معوق خارجي.",0,"إجابة صحيحة؛ توتر العلاقة بين المعلم والمتعلم وأساليب التلقين من المعوقات الخارجية للابتكار."],
+      ["ch3","tf",4,"","الرشد يعني إشراك كل المتأثرين بالتغيير.",1,"الصواب: الرشد يعني مراعاة التكلفة والعائد في كل قرار (أما الإشراك فهو شرط المشاركة)."],
+      ["ch3","tf",5,"","تعميم خصائص عينة فقيرة يكون على مجتمع الفقراء الذي أخذت منه.",0,"إجابة صحيحة؛ بُعد العينة في التنبؤ يصف المجتمع الذي أخذت منه العينة فقط."],
+      ["ch3","tf",6,"","التلخيص يبقي كل ما في النص مع اختصار الكلمات.",1,"الصواب: التلخيص يصل إلى لب الموضوع وجوهره ويحذف التفاصيل غير الأساسية والوصف الزائد."],
+      ["ch3","tf",7,"","عرّف اللوزي التغيير بأنه تعديل أو إلغاء أو إضافة مخطط لها.",0,"إجابة صحيحة؛ تعريف اللوزي (1998) للتغيير هو أي تبديل أو تعديل أو إلغاء أو إضافة مخطط لها."],
+      ["ch3","tf",8,"","ما لا يمكن تصنيفه يحذف من البيانات.",1,"الصواب: ما لا يُصنّف لا يُحذف، بل يُفرد وحده أو يُوضع تحت عنوان «متفرقات»."],
+      ["ch3","tf",9,"","الأصيل لا يخضع للأفكار الشائعة ويمل الحلول المكررة.",0,"إجابة صحيحة؛ صاحب الأصالة ينتج غير المألوف ويمل الحلول التقليدية المكررة."],
+      ["ch3","tf",10,"","التصنيف مستقل تماماً عن استجابتنا للأشياء.",1,"الصواب: التصنيف يحدد طبيعة استجابتنا للأشياء ويساعد على التكيف مع العالم المعقد."],
+      ["ch3","tf",11,"","جيلفورد فسر مرحلة التحضير بأنها الإعداد المعرفي.",1,"الصواب: جوردن هو من فسر التحضير بالإعداد المعرفي، أما جيلفورد ففسّر مرحلة الحضانة."],
+      ["ch3","tf",12,"","سبيرمان عرّف الابتكار بأنه تحسس للمشكلات وصياغة فرضيات.",1,"الصواب: هذا تعريف تورانس، أما سبيرمان فعرّف العقل المبتكر بالوصول لحلول جديدة وأصيلة."],
+      ["ch3","tf",13,"","الحواس لا تحتاج تدريباً لتؤدي دورها في الملاحظة.",1,"الصواب: الملاحظة الدقيقة تحتاج حواساً سليمة ومدربة وغير متأثرة بالأدوية."],
+      ["ch3","tf",14,"","«كلمات تحوي لاماً قمرية» تقيس طلاقة الأشكال.",1,"الصواب: تقيس الطلاقة اللفظية (طلاقة الكلمات) وليست طلاقة الأشكال."],
+      ["ch3","tf",15,"","يفيد البعد الزماني في التنبؤ كما في تحقيقات السرقة.",0,"إجابة صحيحة؛ يربط المحقق وقت السرقة بعادات المشتبه به وأدلة المكان والبصمات."],
+      ["ch3","tf",16,"","كانت TRIZ تدرس في سبعينيات القرن الماضي في أقل من عشر مدارس.",1,"الصواب: استُخدمت في النصف الثاني من السبعينيات في أكثر من 100 مدرسة ثم انتقلت لليابان وأوروبا."],
+      ["ch3","tf",17,"","مبدأ اللاتماثل يحول الجسم غير المتناظر إلى متناظر دائماً.",1,"الصواب: العكس؛ يحول المتناظر إلى غير متناظر ويزيد عدم التناظر."],
+      ["ch3","tf",18,"","السراب وانكسار العصا في الماء من خداع الحواس المؤثر في الملاحظة.",0,"إجابة صحيحة؛ ولذلك تحتاج الملاحظة إلى معرفة علمية لتجنب خداع الحواس."],
+      ["ch3","tf",19,"","مبدأ تساوي الجهد يقلل الحاجة لرفع الشيء أو خفضه.",0,"إجابة صحيحة؛ مبدأ تساوي الجهد (12) يعيد تصميم البيئة لتقليل الرفع والخفض والتباين."],
+      ["ch3","tf",20,"","الكهرباء سبب وحيد وضروري لعدم تشغيل السيارة.",1,"الصواب: عطل الكهرباء سبب كافٍ وليس وحيداً أو ضرورياً (فقد تتعطل لأسباب أخرى كنفاد الوقود)."],
+      ["ch3","tf",21,"","مبدأ التكوير يستبدل الحركة الدورانية بخطية.",1,"الصواب: العكس؛ مبدأ التكوير والتقويس (14) يستبدل المستقيم بالمنحني والحركة الخطية بالدورانية."],
+      ["ch3","tf",22,"","محاولة حرق مراحل التغيير تختصر الطريق دون خطر.",1,"الصواب: تسريع وحرق مراحل التكيف قد يعيد للمقاومة ويحمّل «الأمتعة» غير المنجزة للمرحلة التالية، لذا يتطلب صبراً وحذراً."],
+      ["ch3","tf",23,"","المراحل الإرادية في الابتكار هي الثانية والثالثة.",1,"الصواب: الإرادية هي الأولى (التحضير) والرابعة (التحقيق)، أما الثانية والثالثة فلاشعوريتان."],
+      ["ch3","tf",24,"","المعلومات تنتقل من المسجل الحسي إلى طويلة المدى مباشرة دون معالجة.",1,"الصواب: تمر أولاً بالإدراك والانتباه والذاكرة قصيرة المدى قبل أن تخزن في طويلة المدى."],
+      ["ch3","tf",25,"","العلاقة الارتباطية قد تعني حدوث شيء قبل آخر أو بعده باطراد دون سببية.",0,"إجابة صحيحة؛ مثل تتابع الليل والنهار والمد والجزر."],
+      ["ch3","tf",26,"","اللاشعور لا دور له في أي من مراحل الابتكار.",1,"الصواب: له دور أساسي في المرحلتين الثانية (الحضانة) والثالثة (الإشراق)."],
+      ["ch3","tf",27,"","المرونة تقاس بعدد الأفكار في وحدة زمنية.",1,"الصواب: هذه هي الطلاقة؛ أما المرونة فتقاس بتنوع الأفكار وتغيير مسار التفكير."],
+      ["ch3","tf",28,"","الإشراق يبدو فيه واضحاً ما كان مبهماً بشكل غير متوقع.",0,"إجابة صحيحة؛ في الإشراق تظهر الفكرة الصحيحة فجأة وبوضوح وعفوية."],
+      ["ch3","tf",29,"","نشأت TRIZ من دراسة ألتشلر لعدد ضخم من براءات الاختراع.",0,"إجابة صحيحة؛ درس ألتشلر مئات الآلاف من براءات الاختراع لاستخلاص المبادئ الأربعين."],
+      ["ch3","tf",30,"","الإفاضة إعطاء تفاصيل دقيقة عن صورة في المخيلة.",0,"إجابة صحيحة؛ الإفاضة/إدراك التفاصيل (Elaboration) هي إعطاء تفاصيل دقيقة عن الفكرة والصورة الذهنية."],
+      ["ch3","tf",31,"","الذاكرة طويلة المدى تولد تتابعاً إدراكياً بتنشيط القصيرة.",0,"إجابة صحيحة؛ التمييز ومقارنة المثير بما في الذاكرة طويلة المدى يرتبط بمعالجة الذاكرة القصيرة."],
+      ["ch3","tf",32,"","المقنع العظيم يجعل جمهوره يشعر أنه اتخذ القرار بتأثير خارجي واضح.",1,"الصواب: يجعل المتلقي يشعر أنه قرر القرار بنفسه واقتنع به ذاتياً."],
+      ["ch3","tf",33,"","المرونة التلقائية هي تغيير الكائنات لألوانها هرباً من الخطر.",1,"الصواب: هذه هي المرونة التكيفية وليست التلقائية."],
+      ["ch3","tf",34,"","أثر ووبيجون يعطي إحساساً زائفاً بالأمان يمنع التحسن.",0,"إجابة صحيحة؛ أثر بحيرة ووبيجون يولّد ثقة مفرطة زائفة بأننا فوق المتوسط فيمنع التطور والتحسن."],
+      ["ch3","tf",35,"","ينتقل المصنف لمستوى تالٍ حتى تستنفد الفروق الممكنة.",0,"إجابة صحيحة؛ هذا هو شرط «استنفاد الفروق المميزة» في عملية التصنيف."],
+      ["ch3","tf",36,"","المرونة تتطلب عدم تعصب الفرد لفكرته الأحادية.",0,"إجابة صحيحة؛ تتطلب المرونة الانفتاح الفكري والأخذ والعطاء وعدم التعصب للفكرة."],
+      ["ch3","tf",37,"","صعوبة الترتيب تزداد كلما صغرت الفروق.",0,"إجابة صحيحة؛ كلما كانت الفروق بين الأشياء طفيفة وصغيرة كان ترتيبها أصعب."],
+      ["ch3","tf",38,"","الفرضية قول ثبتت صحته ويستخدم دون اختبار.",1,"الصواب: الفرضية قول غير مثبت صحته ويخضعه الباحثون للبحث والتجريب."],
+      ["ch3","tf",39,"","العجز عن تحمل الغموض معوق خارجي.",1,"الصواب: العجز عن تحمل الغموض معوق داخلي (شخصي) وليس خارجياً."],
+      ["ch3","tf",40,"","مراحل التكيف مع التغيير تشبه حالة الحزن بعد فقد عزيز.",0,"إجابة صحيحة؛ تمر بنفس المسار النفسي: الصدمة، التراجع الدفاعي، الاعتراف والحزن، ثم القبول والتكيف."],
+      ["ch3","tf",41,"","التحول غالباً كبير ودائم، والتغيير قد يكون صغيراً تدريجياً.",0,"إجابة صحيحة؛ وهذا من أبرز الفروق بين التغيير والتحول."],
+      ["ch3","tf",42,"","الحديث عن المؤكسدات القوية يعني استبدال الأكسجين بالهواء العادي.",1,"الصواب: العكس؛ مبدأ المؤكسدات القوية (38) يعزز الأكسجين: هواء معزز ← أكسجين نقي ← أكسجين مؤين ← أوزون."],
+      ["ch3","tf",43,"","التخشب من صور المرض التي تجعل صاحبها متمركزاً حول فكرته.",0,"إجابة صحيحة؛ الجمود أو التخشب (Catatonic) أحد أشكال المرض النفسي والعقلي وعكس المرونة."],
+      ["ch3","tf",44,"","مبدأ تحويل الحالة يستفيد من ظواهر مصاحبة للانتقال كامتصاص الحرارة.",0,"إجابة صحيحة؛ مبدأ تحويل الحالة (27 - Phase Transition) يستغل ظواهر التحول كتغير الحجم وفقد أو امتصاص الحرارة."],
+
+      // ==================== الفصل الثالث: مقالي (5) ====================
+      ["ch3","essay",1,"","اشرح مراحل التفكير الابتكاري.","التحضير (تحديد المشكلة وجمع البيانات)، الحضانة (انشغال لاشعوري)، الإشراق (ظهور الحل فجأة)، التحقيق (التأكد وتطابقه مع الواقع)."],
+      ["ch3","essay",2,"","قارن بين الطلاقة والمرونة والأصالة.","الطلاقة: عدد الأفكار.\nالمرونة: تنوعها وتغيير اتجاه التفكير.\nالأصالة: ندرتها وجدتها."],
+      ["ch3","essay",3,"","اذكر أسباب مقاومة التغيير.","اعتقاد استحالة ما هو أفضل، الخوف من فقد مزايا، قصور الفهم والثقة، اختلاف التقييمات، محدودية المرونة."],
+      ["ch3","essay",4,"","اذكر مراحل التغلب على مقاومة التغيير (مصطفى 2005).","الاتصال ووكلاء التغيير، المشاركة، الدعم والمساعدة على التكيف، التفاوض، المناورة، الإلزام الضمني أو الصريح، النقل والفصل."],
+      ["ch3","essay",5,"","اذكر العقبات العشر للإقناع.","أثر ووبيجون، حائط المقاومة، التفكير كموظفين، الحديث الكثير، جبل المعلومات، اليأس، الخوف من الرفض، ضعف الاستعداد، التحفيز والافتراضات، اعتبار إتمام العقد علاج كل شيء."],
+
+      // ==================== الفصل الرابع: اختياري (50 - كلها صعب) ====================
+      ["ch4","mcq",1,"hard","طالب عرّف مشكلته: «أتلعثم بحرف الخاء أمام المعلم يوم الأحد»، ثم رسم مخططاً يبين المعطيات والمجاهيل. ما ترتيب ما فعله عند هايس؟",["تحليل المشكلة ثم الاستنتاج","تحليل المشكلة ثم توضيحها","توضيح المشكلة ثم اختيار خطة الحل","توضيح المشكلة ثم تحليلها"],1,"التعريف الإجرائي للمشكلة = تحليل المشكلة؛ ورسم مخطط للمعطيات والمجاهيل = توضيح المشكلة."],
+      ["ch4","mcq",2,"hard","أي خطوة توجد صراحةً عند ستيرنبرج ولا ترد ضمن الخطوات العامة الثماني؟",["الاستعداد للتصدي للنكسات","تقويم النتائج","جمع المعلومات وتحليلها","تنفيذ خطة الحل"],0,"الخطوة العاشرة عند ستيرنبرج تنص صراحة على تقويم الحلول و«الاستعداد للنكسات Relapses»."],
+      ["ch4","mcq",3,"hard","باحث عمّم نتائجه على مجتمع الدراسة وقدم أدلة داعمة. في أي خطوة هو عند هايس؟",["توضيح خطة الحل","الاستنتاج","اختيار خطة الحل","تحليل المشكلة"],1,"صياغة النتائج وتعميمها وتقديم الأدلة والتحقق من فاعلية الحلول هي مرحلة «الاستنتاج» عند هايس."],
+      ["ch4","mcq",4,"hard","مريض يعاني قلقاً وتأخراً دراسياً وعزلة، والقلق يولّد الباقي ولا يكلف علاجه جهداً كبيراً. حسب ستيرنبرج نبدأ بـ:",["العزلة لأنها الأكثر ظهوراً","القلق لأن حله يترتب عليه حل غيره","التأخر لأنه الأسهل قياساً","الثلاثة معاً بنفس الجهد"],1,"يرى ستيرنبرج البدء بالمشكلة الآنية والهامة (Key problem) التي لا تكلف جهداً كبيراً ويترتب على حلها حل غيرها."],
+      ["ch4","mcq",5,"hard","«يتبول في الفراش مرتين أسبوعياً» و«عدم رغبته في التعاون» هما على الترتيب:",["معطيات ثم عقبة","عقبة ثم معطيات","هدف ثم عقبة","سلوك مدخلي ثم هدف"],0,"الحالة الراهنة قبل الحل (يتبول مرتين أسبوعياً) = معطيات؛ وعدم الرغبة في التعاون = عقبة (Obstacle)."],
+      ["ch4","mcq",6,"hard","أي تصرف يجمع بين مصدرين للخطأ؟",["التخمين ثم قبول النتيجة دون فحص","التأمل ثم رسم المشكلة","تقويم الحلول ثم تعديلها","البدء بالأوضح ثم التدرج"],0,"اللجوء للتخمين وعدم فحص الاستنتاجات كلاهما من مصادر الخطأ الـ ١٦ في حل المشكلات."],
+      ["ch4","mcq",7,"hard","معلم أكثر من تمرين نوع واحد من المسائل بصورة مركزة، ثم قدم مسألة بمبدأ مختلف. المتوقع حسب لوتسنز:",["زيادة الفشل بسبب قوة التأهب","اختفاء التأهب تلقائياً","زيادة مرونة التلاميذ","نجاح أسرع لقوة الخبرة"],0,"التمارين المركزة تقوي التأهب (العادة الذهنية) مما يعطل حل مسائل من نوع أو مبدأ مختلف فيزداد الفشل."],
+      ["ch4","mcq",8,"hard","أي برنامج تدريبي يقلل التصلب أكثر؟",["حل وحيد محفوظ لكل مسألة","تمارين مركزة على نمط واحد","تدريب روتيني مكثف","تمارين موزعة متنوعة الأنماط"],3,"التدريب الروتيني والمركز يسبب التصلب، أما التمارين الموزعة ومتنوعة الأنماط فتزيد المرونة وتقلل التصلب."],
+      ["ch4","mcq",9,"hard","في تجربة زيكيلي، ما الذي ميز المجموعة التي نجحت بنسبة 65%؟",["القراءة ثم عرض توضيحي للمفاهيم","التنبؤ ثم مشاهدة دحضه ثم القراءة","تلقي تلميحات لفظية فقط","حفظ المبدأ والتلفظ به"],1,"المجموعة الثانية (نجحت 65%) طُلب منها التنبؤ أولاً ثم شاهدت عرضاً يدحض توقعها ثم قرأت."],
+      ["ch4","mcq",10,"hard","كم طالباً تقريباً نجح في المجموعتين معاً (20 في كل منهما)؟",["34 طالباً","13 طالباً","8 طلاب","17 طالباً"],3,"20% من 20 = 4 طلاب في الأولى، و65% من 20 = 13 طالباً في الثانية؛ المجموع = 4 + 13 = 17 طالباً."],
+      ["ch4","mcq",11,"hard","الاستنتاج الأدق من تجربة زيكيلي:",["القراءة وحدها أفضل طريقة","التلفظ بالمبدأ شرط ضروري للحل","العرض التوضيحي لا قيمة له أبداً","استدعاء المبدأ لفظياً لا يضمن تطبيقه"],3,"أغلب المفحوصين حلّوا دون التلفظ بالمبادئ، والتلفظ بالمبدأ لا يضمن استخدامه؛ فيجب التدريب على التطبيق."],
+      ["ch4","mcq",12,"hard","معادلة معقدة بأكثر من مجهولين، ومباراة شطرنج. تصنيفهما في الكتاب:",["قابلة للحل، وغير ندية","غير محددة، وغير ندية","غير قابلة للحل، وندية","محددة، وغير قابلة للحل"],2,"المعادلة المعقدة بأكثر من مجهولين (مثال الكتاب) غير قابلة للحل، والشطرنج مشكلة ندية."],
+      ["ch4","mcq",13,"hard","حل «مشكلة اجتماعية» يصنف حسب المثال بأنه:",["غير ندي","محدد دائماً","غير قابل للحل","ندي"],0,"المشكلات الاجتماعية والكلمات المتقاطعة وكتابة قصة أمثلة على المشكلات غير الندية."],
+      ["ch4","mcq",14,"hard","معلم قسم الفصل لمجموعات تتناقش، ثم جعلهم يتقمصون أدواراً. طبق:",["التأهب والتمرين المركز","التعلم التعاوني ولعب الدور","الكبت والتنفيس","الرغبة والأمن"],1,"تقسيم مجموعات للنقاش = التعلم التعاوني؛ وتقمص الأدوار = لعب الدور (Role play)."],
+      ["ch4","mcq",15,"hard","ميسون رتبت ثلاثة بدائل ثم عادت لتقييم أفضل اثنين حسب المخاطر. هي في المرحلة:",["الرابعة","الثالثة","الخامسة","السادسة"],3,"المرحلة السادسة في اتخاذ القرار هي إعادة تقييم أفضل 2–3 بدائل واختيار الأفضل."],
+      ["ch4","mcq",16,"hard","«الالتحاق بصالون تجميل لأنه غير مكلف» ورد في مرحلة:",["جمع المعلومات","ترتيب البدائل","تحديد الهدف","تحديد البدائل"],3,"طرح خيارات مثل صالون التجميل والخياطة والخزف والاستقبال ورد في المرحلة الرابعة: «تحديد البدائل»."],
+      ["ch4","mcq",17,"hard","أي البدائل لم يرد ضمن القائمة المرتبة النهائية لميسون؟",["معهد اللغة الإنجليزية","الدعاية للمبيعات","العمل برياض الأطفال","العمل كدليل سياحي"],3,"في المرحلة الخامسة (ترتيب البدائل) كانت القائمة: المعهد العالي، ثم رياض الأطفال، ثم الدعاية للمبيعات (ولم تشمل الدليل السياحي)."],
+      ["ch4","mcq",18,"hard","مستثمر يعرف النتائج المحتملة ولديه بيانات تقدر نسبة نجاح كل اختيار دون يقين. القرار في حالة:",["الشك فقط","اليقين","الشك والمخاطرة","المخاطرة دون أي شك"],2,"القرار في حالة الشك والمخاطرة يعني عدم التأكد الكامل مع وجود بيانات تقدر نسبة نجاح كل اختيار."],
+      ["ch4","mcq",19,"hard","موظف أمامه عدة نتائج ممكنة لكل اختيار ولا يعرف احتمالاتها. القرار في حالة:",["الشك","الأمن","الشك والمخاطرة","اليقين"],0,"تعدد النتائج الممكنة مع جهل احتمالاتها يمثل قرار حالة «الشك»."],
+      ["ch4","mcq",20,"hard","طالب اختار تخصصاً يحبه مع أن فرصة نجاحه فيه أقل من غيره. استراتيجيته:",["الرغبة","المركبة","الأمن","الهروب"],0,"استراتيجية «الرغبة» تقوم على اختيار البديل المرغوب بغض النظر عن كونه الأكثر احتمالاً للنجاح."],
+      ["ch4","mcq",21,"hard","رجل رفض وظيفة فقط ليتجنب احتمال الفصل منها. استراتيجيته:",["الرغبة","الأمن","الهروب","المركبة"],2,"استراتيجية «الهروب» تهدف لاختيار ما يبعد عن النتائج السيئة والمخاطر."],
+      ["ch4","mcq",22,"hard","الفرق الدقيق بين استراتيجية الأمن والهروب:",["كلاهما يطلب المرغوب","الأمن يطلب المرغوب والهروب يطلب النجاح","الأمن يطلب النجاح والهروب يتجنب السوء","الأمن للأزمات والهروب للمهن فقط"],2,"استراتيجية الأمن تختار الأكثر احتمالاً للنجاح، بينما الهروب يختار ما يبعد عن النتائج السيئة."],
+      ["ch4","mcq",23,"hard","من عرّف الأزمة بأنها «توقف الأحداث» مقارنة بمن ركز على «الخطورة وضيق الوقت والمفاجأة»؟",["جبر، ثم عليوه","عليوه، ثم منى شريف","منى شريف، ثم اللوزي","اللوزي، ثم جبر"],1,"عليوه عرّف الأزمة بتوقف الأحداث واضطراب العادات، ومنى شريف ركزت على الخطورة والتهديد وضيق الوقت والمفاجأة."],
+      ["ch4","mcq",24,"hard","أي تعريف ينص على أن للأزمة تغيرات «إيجابية»؟",["تعريف عليوه","تعريف جبر","تعريف mehorn scher","تعريف اللوزي"],3,"ورد في تعريف اللوزي للأزمة أنها موقف أو أحداث تؤثر في نظام المؤسسة بتغيرات قد تكون سلبية أو إيجابية."],
+      ["ch4","mcq",25,"hard","أي مجموعة سمات تعود لإضافة عليوه؟",["المفاجأة ونقص المعلومات والتعقد","تهديد القيم وضعف السيطرة","نقطة التحول وسرعة القرار","ضغط الوقت والقلق"],0,"أضاف عليوه إلى سمات الأزمة: المفاجأة، ونقص المعلومات، والتعقد والتشابك."],
+      ["ch4","mcq",26,"hard","مصنع رصد ارتفاع اهتزاز آلة قبل تعطلها. هو في مرحلة:",["التعلم","اكتشاف إشارات الإنذار","احتواء الأضرار","استعادة النشاط"],1,"رصد المؤشرات المبكرة (كارتفاع اهتزاز آلة قبل تعطلها) هو المرحلة الأولى: «اكتشاف إشارات الإنذار»."],
+      ["ch4","mcq",27,"hard","بعد حريق، أعادت الشركة خطوط الإنتاج لعملها المعتاد ثم كتبت ضوابط لمنع تكراره. المرحلتان:",["التعلم ثم استعادة النشاط","الوقاية ثم احتواء الأضرار","استعادة النشاط ثم التعلم","احتواء الأضرار ثم الوقاية"],2,"إعادة خطوط الإنتاج للعمل المعتاد = استعادة النشاط (4)؛ وكتابة ضوابط لمنع التكرار = التعلم (5)."],
+      ["ch4","mcq",28,"hard","حسب دراسة أمانة عمّان، أي زوج كان توافر عناصره أقل؟",["التنفيذ والعلاج","الوقاية واكتشاف الإشارات","الاحتواء واستعادة النشاط","الاحتواء والعلاج"],1,"أثبتت دراسة دقامسة والأعرجي أن العناصر أقل في المراحل الوقائية (الوقاية واكتشاف الإشارات) وأعلى في العلاجية."],
+      ["ch4","mcq",29,"hard","شركة تتخيل عمداً إضراب العمال وانقطاع المواد لتبقى متأهبة. تطبق:",["الوفرة الوهمية","نظام كانبان","نظام الفزعات","بخس الأزمة"],1,"نظام كانبان الياباني يحفز الأزمة ويخلقها افتراضياً (إضراب، حرائق، انقطاع مواد) ليبقى العاملون في تأهب."],
+      ["ch4","mcq",30,"hard","أداة كمية تبني نموذجاً يقلد حركة النظام الحقيقي:",["حلقات الجودة","السيناريو","المحاكاة","نظام الاتصالات"],2,"المحاكاة أسلوب كمي ونموذج يقلد ظاهرة حقيقية لتفسيرها والتنبؤ بسلوكها."],
+      ["ch4","mcq",31,"hard","وزارة تنفي وجود وباء وتعتم إعلامياً، وأخرى تعترف به وتقول إنه غير مهم. الطريقتان:",["الإخماد ثم الكبت","البخس ثم التنفيس","الإنكار ثم البخس","الكبت ثم الإنكار"],2,"النفي والتعتيم الإعلامي = إنكار الأزمة؛ والاعتراف بها مع التقليل من شأنها = بخس الأزمة."],
+      ["ch4","mcq",32,"hard","مدير يسمح للعمال بالشكوى العلنية ليخف غضبهم قبل الانفجار:",["كبت الأزمة","إخماد الأزمة","تفريغ الأزمة","تنفيس الأزمة"],3,"تنفيس الأزمة (تنفيس البركان) يخفف الضغط والغضب تدريجياً لمنع الانفجار الكامل."],
+      ["ch4","mcq",33,"hard","ترتيب مراحل تفريغ الأزمة:",["التفاوض ثم الصدام ثم البدائل","الصدام ثم التفاوض ثم البدائل","الصدام ثم البدائل ثم التفاوض","البدائل ثم الصدام ثم التفاوض"],2,"يمر تفريغ الأزمة بـ 3 مراحل بالترتيب: الصدام ← وضع البدائل (كالبلياردو) ← التفاوض."],
+      ["ch4","mcq",34,"hard","مصنع يخزن مسبقاً مواد خام وسيولة تحسباً لنقصها:",["الوفرة الوهمية","تفتيت الأزمة","الاحتياطي التعبوي","الاحتواء"],2,"الاحتياطي التعبوي يحدد مواطن الضعف ويكوّن احتياطياً وقائياً من المواد الخام والسيولة."],
+      ["ch4","mcq",35,"hard","الحكومة تعرض سلعاً مؤقتاً لتغطية شعور الناس بفقدانها:",["الاحتياطي التعبوي","الوفرة الوهمية","تنفيس الأزمة","المشاركة الديمقراطية"],1,"الوفرة الوهمية أسلوب نفسي يقوم على توفير المواد التموينية مؤقتاً لتهدئة الناس."],
+      ["ch4","mcq",36,"hard","أزمة كبيرة بتحالفات قوية: يدرس المدير مصالح الأعضاء ويخلق زعامات ومكاسب متعارضة:",["عزل قوى الأزمة","تفتيت الأزمات","تصعيد الأزمة","فرق العمل"],1,"تفتيت الأزمات يناسب الأزمات الشديدة الخطرة القائمة على تحالفات بتقسيمها لأزمات صغيرة متعارضة المصالح."],
+      ["ch4","mcq",37,"hard","أزمة غامضة وهناك تكتل في طور التكوين. الأنسب:",["الاحتواء","كبت الأزمة","المشاركة الديمقراطية","تصعيد الأزمة"],3,"يُستخدم تصعيد الأزمة عندما تكون غير واضحة المعالم وهناك تكتل، وذلك لكشفه وفك التكتل."],
+      ["ch4","mcq",38,"hard","أزمة بالغة العنف لا يمكن وقف تصاعدها. الأنسب:",["بخس الأزمة","إنكار الأزمة","الاحتياطي التعبوي","احتواء وتحويل المسار"],3,"أسلوب «احتواء وتحويل المسار» يناسب الأزمات بالغة العنف باستيعاب النتائج والاعتراف بالأسباب ثم المعالجة."],
+      ["ch4","mcq",39,"hard","«الاعتراف الجزئي بالأزمة ثم إنكارها» من وسائل:",["تفريغ الأزمة من مضمونها","بخس الأزمة","تفريغ الأزمة بالبدائل","التدمير من الداخل"],0,"من وسائل تفريغ الأزمة من مضمونها (إفقادها هويتها): التحالفات المؤقتة، والاعتراف الجزئي ثم الإنكار، وتزعم الضغط وتوجيهه بعيداً."],
+      ["ch4","mcq",40,"hard","أي خطوة من خطوات التدمير من الداخل؟",["تكوين احتياطي وقائي","استقطاب بعض عناصر دفع الأزمة","الإفصاح الديمقراطي عنها","توفير المواد التموينية"],1,"خطوات التدمير الذاتي من الداخل: ضرب نقاط الضعف، استقطاب عناصر، تصفية القادة، وإيجاد قادة جدد."],
+      ["ch4","mcq",41,"hard","طرف خارجي سبب أزمة، فجلست للتفاوض مع التلويح بالقوة. الخيار:",["التنسيقي","التوفيقي","التعبوي","الضاغط"],0,"في مواجهة المسببات الخارجية: التنسيقي = التفاوض مع استخدام/التلويح بالقوة؛ التوفيقي = تسوية عادلة؛ الضاغط = التشدد والتهديد."],
+      ["ch4","mcq",42,"hard","الفرق بين «عزل قوى الأزمة» و«تفتيت الأزمة»:",["العزل يفصل الصانعين والتفتيت يقسم التحالفات","العزل وقائي والتفتيت إعلامي","كلاهما إنكار للأزمة","العزل يقسم والتفتيت ينكر"],0,"عزل قوى الأزمة يفصل صانعيها عن مسارها ومؤيديها، بينما التفتيت يقسم الأزمة الكبيرة وتحالفاتها إلى أزمات صغيرة."],
+      ["ch4","mcq",43,"hard","لو تضاعفت كثافة الماء، ماذا يحدث لصهريج محدود بوزن حمولة معين؟",["يحمل نصف حجم الماء","يحمل نفس الحجم","يحمل ضعف حجم الماء","لا يتأثر"],0,"لأن وزن المتر المكعب من الماء سيتضاعف، فإن الصهريج المحدود بوزن حمولة معين سيحمل نصف حجم الماء فقط."],
+      ["ch4","mcq",44,"hard","لماذا ينقذ طفو الثلج الأسماك؟",["يمد الماء بالأكسجين دائماً","يمنع وصول الأسماك للسطح فقط","يرفع حرارة الماء للغليان","يعزل الماء تحته عن البرودة"],3,"طفو الثلج على السطح يشكل طبقة عازلة تعزل المياه أسفلها عن البرودة الشديدة فتبقى الأسماك حية."],
+      ["ch4","mcq",45,"hard","أي مجموعة تمثل روائح آمور الأولية فقط؟",["مسك ونعناع وحلو ومر","كافور وأحمر ومسك وإيثر","زهور وحامض وعفنة ونعناع","كافور ومسك وإيثر ونفاذة"],3,"روائح جون آمور السبع الأولية هي: كافور، مسك، زهور، نعناع، إيثر، نفاذة، وعفنة (أما حلو ومر وحامض فطعوم)."],
+      ["ch4","mcq",46,"hard","في مثال العطر، أي رائحة أعلى نسبة؟",["المسك","الكافور","الزهور","النعناع"],2,"في مثال تركيب العطر بالكتاب كانت رائحة الزهور هي الأعلى نسبة."],
+      ["ch4","mcq",47,"hard","لو نظرت من القمر والقمر «بدر» لأهل الأرض، فالأرض تبدو:",["بدراً كاملاً","محاقاً لا ترى","في ربعها الأخير","في ربعها الأول"],1,"الأرض لها أطوار عكس أطوار القمر؛ فعندما يكون القمر بدراً لأهل الأرض تكون الأرض محاقاً مظلماً للناظر من القمر."],
+      ["ch4","mcq",48,"hard","لماذا لا يوجد شفق ولا غسق على القمر؟",["لقربه من الشمس","لصغر جاذبيته","لعدم وجود غلاف جوي","لبياض الأرض العالي"],2,"الشفق والغسق ينتجان عن تشتت ضوء الشمس في الغلاف الجوي، ولا يوجد غلاف جوي على القمر."],
+      ["ch4","mcq",49,"hard","لماذا يستحيل وجود عين حرارية لذوات الدم الحار حسب النص؟",["لأنها صغيرة جداً","لأن الشمس لا تصدر حرارة","لأنها تتلقى من حرارة المحيط ما تصدره","لأن الدم لا يمتص الضوء"],2,"ذوات الدم الحار تشع حرارة من أجسامها بنفس درجة حرارة محيطها الداخلي فتشوش على الرؤية الحرارية، بخلاف الأفعى باردة الدم."],
+      ["ch4","mcq",50,"hard","لو اقترب القمر لربع بعده، أي جملة صحيحة حسب النص؟",["الشهر أربعة أيام والمد 64 ضعفاً","الشهر 16 يوماً والمد 4 أضعاف","قطره نصف الحالي","الخسوف والكسوف ثمانية سنوياً"],0,"عند ربع المسافة: القطر الظاهري 4 أمثال، الشهر 4 أيام، 200 خسوف وكسوف سنوياً بدل 8، والمد 64 ضعفاً."],
+
+      // ==================== الفصل الرابع: صح وغلط (40) ====================
+      ["ch4","tf",1,"","اللامركزية في النموذج الياباني تقوم على أن القيادة العليا وحدها أقدر على الحل.",1,"الصواب: تقوم على أن الأقربين للأزمة أقدر على حلها."],
+      ["ch4","tf",2,"","طريقة فرق العمل قد تكون مؤقتة أو دائمة.",0,"إجابة صحيحة؛ فرق العمل أكثر الطرق غير التقليدية استخداماً وقد تكون مؤقتة أو دائمة."],
+      ["ch4","tf",3,"","السلوك المدخلي والعقبات كلاهما ورد مع عناصر المشكلة.",0,"إجابة صحيحة؛ عناصر المشكلة الأربعة: المعطيات، الأهداف، السلوك المدخلي، والعقبات."],
+      ["ch4","tf",4,"","الاستراتيجية المركبة تجمع المرغوب والأكثر احتمالاً للنجاح.",0,"إجابة صحيحة؛ تجمع بين استراتيجية الرغبة (المرغوب) والأمن (الأكثر احتمالاً للنجاح)."],
+      ["ch4","tf",5,"","تجنب التخمين يعني أن الخبير لا يعتمد على التأمل.",1,"الصواب: بل يعتمد الخبير على التأمل وإمعان النظر ويتجنب التخمين العشوائي."],
+      ["ch4","tf",6,"","«نقص المعلومات لدى المرشد عن الطلاب» ذُكر سبباً للمشكلة.",1,"الصواب: المذكور في المثال هو «نقص معلومات الطلاب عن عمل المرشد» وليس العكس."],
+      ["ch4","tf",7,"","إعادة صياغة المشكلة وردت ضمن اختيار خطة الحل عند هايس.",0,"إجابة صحيحة؛ تشمل مرحلة اختيار خطة الحل عند هايس إعادة صياغة المشكلة واختيار خطة تناسب طبيعتها وشدتها."],
+      ["ch4","tf",8,"","تظهر الشمس بالأشعة السينية متجانسة وكروية.",1,"الصواب: تظهر الشمس بالأشعة السينية غير متجانسة وغير كروية."],
+      ["ch4","tf",9,"","اتخاذ القرار يتضمن الاستقراء والاستنباط.",0,"إجابة صحيحة؛ يتطلب اتخاذ القرار مهارات تفكير عليا هي التحليل والتقويم والاستقراء والاستنباط."],
+      ["ch4","tf",10,"","قرارات العمل في المناجم مثال على حالة اليقين.",1,"الصواب: العمل في المناجم والمفاعلات النووية مثال على حالة المخاطرة."],
+      ["ch4","tf",11,"","نقل المخاطر لشركات التأمين ورد في تعريف الموسوعة الإدارية.",0,"إجابة صحيحة؛ عرّفت الموسوعة الإدارية إدارة الأزمات ببحث المخاطر وتجنبها أو تخفيفها أو نقلها لشركات التأمين."],
+      ["ch4","tf",12,"","في المرحلة الرابعة تستبعد قيم الفرد ومحددات المجتمع.",1,"الصواب: تؤخذ القيم والمجتمع في الاعتبار ضمن معايير تقييم البدائل."],
+      ["ch4","tf",13,"","التأهب نوع من العادات يتطلب ممارسة طويلة جداً ليتكون.",1,"الصواب: يتكون التأهب من قدر قليل من الممارسة وتقويه التمارين المركزة."],
+      ["ch4","tf",14,"","السيناريو أسلوب كمي يقلد النظام بنموذج.",1,"الصواب: هذا تعريف المحاكاة؛ أما السيناريو فافتراضات عن موقف لتصور الأزمة وبدائلها."],
+      ["ch4","tf",15,"","المشكلات غير المحددة تفتقر للخصائص الثلاث جميعها بالضرورة.",1,"الصواب: تفتقر لواحدة أو أكثر من خصائص المشكلة المحددة، لا لجميعها بالضرورة."],
+      ["ch4","tf",16,"","التدمير من الداخل يستخدم عند وفرة المعلومات ووجود البدائل.",1,"الصواب: يُستخدم عند غياب المعلومات وعدم وجود البديل."],
+      ["ch4","tf",17,"","من سمات المشاركة الديمقراطية إخفاء خطورة الأزمة.",1,"الصواب: تقوم المشاركة الديمقراطية على الإفصاح والشفافية بين الرئيس والمرؤوسين."],
+      ["ch4","tf",18,"","يرى جبر أن الأزمة تسهل عملية اتخاذ القرار.",1,"الصواب: يرى جبر أن الأزمة تحد من القدرة على اتخاذ القرار وتهدد الأهداف والقيم."],
+      ["ch4","tf",19,"","كانت فرضيات مثال المرشد تتضمن اشتغاله بأعمال السكرتارية.",0,"إجابة صحيحة؛ من فرضيات قلة مراجعي المرشد انشغاله بأعمال إدارية وسكرتارية."],
+      ["ch4","tf",20,"","في عالم بلا احتكاك يكفي دفع مطحنة اللحمة مرة لتستمر.",0,"إجابة صحيحة؛ في عالم بلا احتكاك تستمر السيارة والقطار والآلات (كمطحنة اللحمة) في الحركة بدفعة واحدة."],
+      ["ch4","tf",21,"","الفاصل بين التعلم والاختبار في تجربة زيكيلي ثلاثة أسابيع.",0,"إجابة صحيحة؛ اختُبر المفحوصون في تجربة زيكيلي بعد فاصل زمني قدره ثلاثة أسابيع."],
+      ["ch4","tf",22,"","عدد مصادر الخطأ المذكورة عشرة.",1,"الصواب: عدد مصادر الخطأ المذكورة في الفصل الرابع ستة عشر (16) مصدراً."],
+      ["ch4","tf",23,"","اقترح الأطفال المرآة العاكسة ذات قطر 2000 كم.",1,"الصواب: اقترحها أحد العلماء للحد من حرارة الأرض، أما الأطفال فاقترحوا خيمة وزجاجاً عاكساً."],
+      ["ch4","tf",24,"","إخماد الأزمة طريقة هادئة تراعي المشاعر.",1,"الصواب: إخماد الأزمة طريقة صدام علني بالغة العنف دون مراعاة للمشاعر والقيم."],
+      ["ch4","tf",25,"","الاحتياطي التعبوي يقوم على تحديد مواطن الضعف مسبقاً.",0,"إجابة صحيحة؛ يحدد مواطن الضعف ويكوّن احتياطياً وقائياً قبل الأزمة."],
+      ["ch4","tf",26,"","الأشعة الكونية بسرعة 90% من الضوء تصل من ذلك النجم بعد ألف سنة.",1,"الصواب: الجسيمات الأبطأ هي التي ذُكر لها ألف سنة، بينما بسرعة 90% من الضوء تصل في نحو 55 سنة من نجم يبعد 50 سنة ضوئية."],
+      ["ch4","tf",27,"","لا يعلم أهل الأرض بانفجار نجم على بعد 50 سنة ضوئية إلا بعد 50 سنة.",0,"إجابة صحيحة؛ لأن الضوء نفسه يستغرق 50 سنة للوصول من ذلك النجم إلى الأرض."],
+      ["ch4","tf",28,"","العلاقة بين التدريب الروتيني وتصلب التلاميذ سالبة.",1,"الصواب: العلاقة موجبة ودالة (كلما زاد التدريب الروتيني زاد التصلب الذهني)."],
+      ["ch4","tf",29,"","الإدارة العربية حسب النص إدارة سباقة.",1,"الصواب: وصفها النص بأنها «إدارة رد فعل» تنتظر الأزمة ثم تتحرك (نظام الفزعات)."],
+      ["ch4","tf",30,"","العالم النرويجي اقترح تخزين ثاني أكسيد الكربون في بحرهم.",0,"إجابة صحيحة؛ من مقترحات العلماء للحد من حرارة الأرض تخزين CO₂ في بحر النرويج."],
+      ["ch4","tf",31,"","كبت الأزمة نوع من التعامل المباشر بقصد تدميرها.",0,"إجابة صحيحة؛ كبت الأزمة يؤجل ظهورها بتعامل مباشر لتدميرها."],
+      ["ch4","tf",32,"","مراقبة عملية الحل عند هايس تقع ضمن «تحليل المشكلة».",1,"الصواب: تقع ضمن مرحلة «توضيح خطة الحل» عند هايس."],
+      ["ch4","tf",33,"","احتواء الأضرار يعني تنفيذ ما خطط له في مرحلة الاستعداد.",0,"إجابة صحيحة؛ المرحلة الثالثة (احتواء الأضرار) تنفذ خطط الاستعداد وتمنع تفاقم الأزمة."],
+      ["ch4","tf",34,"","اتفقت الدراسات الثلاث على التوصية بالبرامج التدريبية وورش العمل.",0,"إجابة صحيحة؛ كانت البرامج التدريبية وورش العمل توصية مشتركة بين الدراسات الثلاث."],
+      ["ch4","tf",35,"","مبادئ الحل الأعلى مستوى سماها أوزوبل منظمات التحسن.",0,"إجابة صحيحة؛ سماها أوزوبل «منظمات التحسن»."],
+      ["ch4","tf",36,"","تحديد متطلبات الحل المالية والأمنية ورد عند ستيرنبرج.",0,"إجابة صحيحة؛ الخطوة الرابعة عند ستيرنبرج هي تحديد متطلبات الحل المالية والأمنية والالتزام به."],
+      ["ch4","tf",37,"","التغذية الراجعة من طرق تنمية تفكير حل المشكلة.",0,"إجابة صحيحة؛ التغذية الراجعة والإرشاد لمصادر إضافية من الطرق التسع للمعلم."],
+      ["ch4","tf",38,"","قد تكون العوائق التي تصنع المشكلة في مجال البحث العلمي أو العلاقات الأسرية.",0,"إجابة صحيحة؛ العوائق قد تكون مادية أو تعليمية أو في العمل أو الأسرة أو البحث العلمي."],
+      ["ch4","tf",39,"","«التعريف الإجرائي» خطوة انفرد بها ستيرنبرج دون هايس.",1,"الصواب: ورد التعريف الإجرائي للمشكلة عند هايس أيضاً (ضمن مرحلة تحليل المشكلة)."],
+      ["ch4","tf",40,"","امتيازات العمل الإضافية من العوامل المؤثرة في القرار المهني.",0,"إجابة صحيحة؛ الامتيازات الإضافية ضمن العوامل الـ ٢٠ المؤثرة في القرار المهني."],
+
+      // ==================== الفصل الرابع: مقالي وحالات (8) ====================
+      ["ch4","essay",1,"","حالة: مستشفى فوجئ بانقطاع الكهرباء ولا توجد خطة، فأنكر المدير المشكلة ثم ارتجل الحلول. حلل الموقف.","نمط رد فعل: غاب اكتشاف الإشارات والاستعداد. الإنكار طريقة تقليدية تؤخر العلاج.\nالمطلوب: فريق أزمات، سيناريو أسوأ حالة، احتياطي تعبوي (مولدات)، اتصالات، ثم احتواء واستعادة وتعلم."],
+      ["ch4","essay",2,"","قارن بين استراتيجيتي ستيرنبرج وهايس.","ستيرنبرج: خطوات عملية تبدأ بالشعور وتنتهي بالتقويم والاستعداد للنكسات، وتهتم بصاحب المشكلة وحالته.\nهايس: منهج بحثي: تحليل، توضيح، اختيار خطة، توضيحها، استنتاج مع التعميم والأدلة."],
+      ["ch4","essay",3,"","لماذا قد يضر التأهب بحل المشكلة؟ وكيف يعالجه المعلم؟","لأنه عادة تدفع لتطبيق طريقة مألوفة على مشكلة تتطلب مبدأً مختلفاً.\nالعلاج: تنويع التدريب، التمرين الموزع، الحلول البديلة المتعددة."],
+      ["ch4","essay",4,"","طبّق مراحل اتخاذ القرار على اختيارك تخصصاً في الكلية.","حدد المشكلة، اجمع المعلومات (اللوائح والخريجين)، حدد الهدف، اذكر البدائل وقيمها بالمنفعة والمخاطرة والجهد والقيم، رتبها، ثم أعد تقييم أفضل اثنين واختر."],
+      ["ch4","essay",5,"","متى تختار المشاركة الديمقراطية، ومتى الاحتواء، ومتى التفتيت؟","المشاركة: أزمة محورها البشر.\nالاحتواء: حصرها بالحوار مع قياداتها كالأزمات العمالية.\nالتفتيت: أزمة شديدة خطرة قائمة على تحالفات."],
+      ["ch4","essay",6,"","فرق بين السيناريو والمحاكاة.","السيناريو: افتراضات عن موقف لتصور الأزمة وبدائلها.\nالمحاكاة: نموذج كمي يقلد النظام الحقيقي للتفسير والتنبؤ."],
+      ["ch4","essay",7,"","اختر «ماذا لو اختفى الاحتكاك؟» واذكر ضررين وفائدتين.","الضرر: صعوبة المشي، انزلاق الأشياء.\nالفائدة: استمرار حركة السيارات والقطارات والآلات بدفعة واحدة دون وقود."],
+      ["ch4","essay",8,"","ما العيب العملي في فكرة الإنسان الأخضر؟ وما نوع التفكير المستخدم لنقدها؟","مساحة الجسم محدودة، ويلبس، ولا يقف طويلاً بالشمس، ويستهلك طاقة كبيرة.\nالنقد هنا تفكير ناقد لفكرة ناتجة عن تفكير إبداعي."]
+    ];
+
+
+    const QUESTIONS = RAW_DATA.map((row) => {
+      const [ch, type, num, diff, q] = row;
+      const id = `${ch}-${type}-${num}`;
+      const base = {
+        id,
+        ch,
+        chapterName: CHAPTER_NAMES[ch],
+        type,
+        num,
+        diff: diff || "",
+        q
+      };
+      if (type === "mcq") {
+        return {
+          ...base,
+          options: row[5],
+          answer: row[6],
+          explanation: row[7]
+        };
+      }
+      if (type === "tf") {
+        return {
+          ...base,
+          options: ["صح ✔", "غلط ✘"],
+          answer: row[5],
+          explanation: row[6]
+        };
+      }
+      return {
+        ...base,
+        modelAnswer: row[5]
+      };
+    });
+
+    const STORAGE_KEY = "comprehensive_bank_quiz_v1";
+    const LETTERS = ["أ", "ب", "ج", "د"];
+
+    const state = {
+      chapter: "all",
+      type: "all",
+      diffFilter: "all",
+      status: "all",
+      search: "",
+      quizMode: "instant",
+      examSubmitted: false,
+      viewMode: "list",
+      perPage: 20,
+      page: 1,
+      singleIndex: 0,
+      shuffledOrder: null,
+      retryIds: null,
+      allEssaysShown: false,
+      answers: {},
+      essayDrafts: {},
+      essayEval: {},
+      essayShown: {},
+      bookmarks: new Set(),
+      theme: "light"
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const saved = JSON.parse(raw);
+        if (saved.answers && typeof saved.answers === "object") state.answers = saved.answers;
+        if (saved.essayDrafts && typeof saved.essayDrafts === "object") state.essayDrafts = saved.essayDrafts;
+        if (saved.essayEval && typeof saved.essayEval === "object") state.essayEval = saved.essayEval;
+        if (saved.essayShown && typeof saved.essayShown === "object") state.essayShown = saved.essayShown;
+        if (Array.isArray(saved.bookmarks)) state.bookmarks = new Set(saved.bookmarks);
+        if (saved.theme === "dark") state.theme = "dark";
+        if (saved.quizMode === "exam") state.quizMode = "exam";
+        if (typeof saved.examSubmitted === "boolean") state.examSubmitted = saved.examSubmitted;
+      } catch (_) {}
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(
+          STORAGE_KEY,
+          JSON.stringify({
+            answers: state.answers,
+            essayDrafts: state.essayDrafts,
+            essayEval: state.essayEval,
+            essayShown: state.essayShown,
+            bookmarks: Array.from(state.bookmarks),
+            theme: state.theme,
+            quizMode: state.quizMode,
+            examSubmitted: state.examSubmitted
+          })
+        );
+      } catch (_) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function normalizeArabic(str) {
+      return String(str || "")
+        .toLowerCase()
+        .replace(/[\u064B-\u065F\u0670]/g, "")
+        .replace(/[أإآ]/g, "ا")
+        .replace(/ة/g, "ه")
+        .replace(/ى/g, "ي")
+        .trim();
+    }
+
+    function isGradedView() {
+      return state.quizMode === "instant" || state.examSubmitted;
+    }
+
+    function getQuestionStatus(q) {
+      if (q.type === "essay") {
+        const ev = state.essayEval[q.id];
+        if (ev === "correct") return "correct";
+        if (ev === "wrong") return "wrong";
+        return "unanswered";
+      }
+      const chosen = state.answers[q.id];
+      if (chosen === undefined) return "unanswered";
+      if (!isGradedView()) return "pending";
+      return chosen === q.answer ? "correct" : "wrong";
+    }
+
+    function getOrderedQuestions() {
+      if (!state.shuffledOrder) return QUESTIONS;
+      return state.shuffledOrder.map((i) => QUESTIONS[i]);
+    }
+
+    function getChapterPool() {
+      const all = getOrderedQuestions();
+      if (state.chapter === "all") return all;
+      return all.filter((q) => q.ch === state.chapter);
+    }
+
+    function getFilteredQuestions() {
+      let list = getChapterPool();
+
+      if (state.retryIds) {
+        list = list.filter((q) => state.retryIds.has(q.id));
+      }
+
+      if (state.type !== "all") {
+        list = list.filter((q) => q.type === state.type);
+      }
+
+      if (state.diffFilter !== "all") {
+        list = list.filter((q) => q.diff === state.diffFilter);
+      }
+
+      if (state.status !== "all") {
+        list = list.filter((q) => {
+          if (state.status === "bookmarked") return state.bookmarks.has(q.id);
+          const st = getQuestionStatus(q);
+          if (state.status === "unanswered") return st === "unanswered";
+          if (state.status === "correct") return st === "correct";
+          if (state.status === "wrong") return st === "wrong";
+          return true;
+        });
+      }
+
+      const needle = normalizeArabic(state.search);
+      if (needle) {
+        list = list.filter((q) => {
+          const hay = [
+            q.q,
+            q.chapterName,
+            ...(q.options || []),
+            q.explanation || "",
+            q.modelAnswer || ""
+          ].join(" ");
+          return normalizeArabic(hay).includes(needle);
+        });
+      }
+
+      return list;
+    }
+
+    function updateTypeTabCounts() {
+      const pool = getChapterPool();
+      const total = pool.length;
+      const mcq = pool.filter((q) => q.type === "mcq").length;
+      const tf = pool.filter((q) => q.type === "tf").length;
+      const essay = pool.filter((q) => q.type === "essay").length;
+
+      const tabs = document.querySelectorAll("#typeTabs .tab-btn");
+      tabs.forEach((btn) => {
+        const t = btn.dataset.type;
+        if (t === "all") btn.textContent = `الكل (${total})`;
+        else if (t === "mcq") btn.textContent = `اختياري (${mcq})`;
+        else if (t === "tf") btn.textContent = `صح وغلط (${tf})`;
+        else if (t === "essay") btn.textContent = `مقالي وحالات (${essay})`;
+      });
+    }
+
+    function updateStats() {
+      const pool = getChapterPool();
+      const total = pool.length;
+      let correct = 0;
+      let wrong = 0;
+      let pending = 0;
+      let bookmarkedInPool = 0;
+
+      for (const q of pool) {
+        if (state.bookmarks.has(q.id)) bookmarkedInPool++;
+        const st = getQuestionStatus(q);
+        if (st === "correct") correct++;
+        else if (st === "wrong") wrong++;
+        else if (st === "pending") pending++;
+      }
+
+      const answered = correct + wrong + pending;
+      const graded = correct + wrong;
+      const accuracy = graded > 0 ? Math.round((correct / graded) * 100) : 0;
+      const pctDone = total > 0 ? Math.round((answered / total) * 100) : 0;
+
+      document.getElementById("statAnswered").textContent = `${answered} / ${total}`;
+      document.getElementById("statCorrect").textContent = String(correct);
+      document.getElementById("statWrong").textContent = String(wrong);
+      document.getElementById("statAccuracy").textContent = `${accuracy}%`;
+      document.getElementById("bookmarkCount").textContent = String(bookmarkedInPool);
+
+      const cW = total ? (correct / total) * 100 : 0;
+      const wW = total ? (wrong / total) * 100 : 0;
+      const pW = total ? (pending / total) * 100 : 0;
+      document.getElementById("barCorrect").style.width = `${cW}%`;
+      document.getElementById("barWrong").style.width = `${wW}%`;
+      document.getElementById("barPending").style.width = `${pW}%`;
+      document.getElementById("progressLabel").textContent = `الإنجاز: ${pctDone}%`;
+
+      const retryBtn = document.getElementById("retryWrongBtn");
+      retryBtn.style.display = wrong > 0 && isGradedView() ? "inline-flex" : "none";
+
+      const hasEssay = state.type === "all" || state.type === "essay";
+      const toggleEssayBtn = document.getElementById("toggleAllEssayBtn");
+      toggleEssayBtn.style.display = hasEssay ? "inline-flex" : "none";
+      toggleEssayBtn.textContent = state.allEssaysShown
+        ? "🙈 إخفاء كل إجابات المقالي"
+        : "👁️ إظهار كل إجابات المقالي";
+
+      const examBanner = document.getElementById("examBanner");
+      const examBannerText = document.getElementById("examBannerText");
+      const submitExamBtn = document.getElementById("submitExamBtn");
+      if (state.quizMode === "exam") {
+        examBanner.style.display = "flex";
+        if (state.examSubmitted) {
+          examBannerText.textContent = `✅ تم تصحيح الاختبار! نتيجتك في النطاق الحالي: ${correct} صحيحة و ${wrong} خاطئة (الدقة ${accuracy}%).`;
+          submitExamBtn.textContent = "🔁 العودة للحل بدون تصحيح";
+        } else {
+          examBannerText.textContent = `📝 وضع الاختبار: اختر إجاباتك أولاً (أجبت على ${answered} من ${total})، ثم اضغط على زر التصحيح.`;
+          submitExamBtn.textContent = "✅ إنهاء وتصحيح الاختبار";
+        }
+      } else {
+        examBanner.style.display = "none";
+      }
+    }
+
+    function renderQuestionCard(q, displayIdx) {
+      const status = getQuestionStatus(q);
+      const graded = isGradedView();
+      const isBookmarked = state.bookmarks.has(q.id);
+      const cardClass =
+        status === "correct" ? "q-card is-correct" : status === "wrong" ? "q-card is-wrong" : "q-card";
+
+      const typeLabel =
+        q.type === "mcq" ? "اختيار من متعدد" : q.type === "tf" ? "صح وغلط" : "مقالي / حالة";
+      const typeClass =
+        q.type === "mcq" ? "type-mcq" : q.type === "tf" ? "type-tf" : "type-essay";
+
+      const diffBadge =
+        q.diff === "med"
+          ? `<span class="badge diff-med">🟠 متوسط</span>`
+          : q.diff === "hard"
+          ? `<span class="badge diff-hard">🔴 صعب</span>`
+          : "";
+
+      let bodyHtml = "";
+
+      if (q.type === "essay") {
+        const draft = state.essayDrafts[q.id] || "";
+        const shown = Boolean(state.essayShown[q.id]);
+        const ev = state.essayEval[q.id];
+        bodyHtml = `
+          <textarea class="essay-input" data-essay-id="${q.id}" placeholder="اكتب إجابتك أو النقاط الرئيسية هنا قبل كشف الإجابة النموذجية...">${escapeHtml(draft)}</textarea>
+          <div class="essay-actions">
+            <button class="btn btn-primary" data-action="toggle-essay" data-id="${q.id}">
+              ${shown ? "🙈 إخفاء الإجابة النموذجية" : "👁️ عرض الإجابة النموذجية"}
+            </button>
+            <div class="essay-eval-group">
+              <button class="btn btn-success-soft ${ev === "correct" ? "active-eval" : ""}" data-action="eval-essay" data-id="${q.id}" data-eval="correct">✔ أتقنت السؤال</button>
+              <button class="btn btn-danger-soft ${ev === "wrong" ? "active-eval" : ""}" data-action="eval-essay" data-id="${q.id}" data-eval="wrong">✘ يحتاج مراجعة</button>
+            </div>
+          </div>
+          ${
+            shown
+              ? `<div class="essay-model">
+                  <div class="essay-model-title">💡 الإجابة النموذجية:</div>
+                  <div>${escapeHtml(q.modelAnswer)}</div>
+                </div>`
+              : ""
+          }
+        `;
+      } else {
+        const chosen = state.answers[q.id];
+        const locked = graded && chosen !== undefined;
+        const gridClass = q.type === "tf" ? "options-grid tf-grid" : "options-grid";
+
+        const optsHtml = q.options
+          .map((opt, idx) => {
+            let cls = "opt-btn";
+            let statusIcon = "";
+            if (graded && chosen !== undefined) {
+              if (idx === q.answer) {
+                cls += " correct";
+                statusIcon = "✔";
+              } else if (idx === chosen && chosen !== q.answer) {
+                cls += " wrong";
+                statusIcon = "✘";
+              }
+            } else if (!graded && chosen === idx) {
+              cls += " selected-exam";
+              statusIcon = "●";
+            }
+
+            const letter = q.type === "tf" ? (idx === 0 ? "✓" : "✕") : LETTERS[idx];
+            return `
+              <button class="${cls}" data-action="answer" data-id="${q.id}" data-idx="${idx}" ${locked ? "disabled" : ""}>
+                <span class="opt-left">
+                  <span class="opt-letter">${letter}</span>
+                  <span>${escapeHtml(opt)}</span>
+                </span>
+                <span class="opt-status">${statusIcon}</span>
+              </button>
+            `;
+          })
+          .join("");
+
+        let expHtml = "";
+        if (graded && chosen !== undefined) {
+          const ok = chosen === q.answer;
+          const correctText =
+            q.type === "tf"
+              ? q.answer === 0
+                ? "العبارة صحيحة (✔)"
+                : "العبارة خاطئة (✘)"
+              : `${LETTERS[q.answer]} — ${q.options[q.answer]}`;
+
+          expHtml = `
+            <div class="explanation ${ok ? "ok" : "bad"}">
+              <div class="exp-title">
+                ${ok ? "✅ إجابة صحيحة!" : `❌ إجابة خاطئة — الصواب: ${escapeHtml(correctText)}`}
+              </div>
+              <div>${escapeHtml(q.explanation)}</div>
+            </div>
+          `;
+        }
+
+        bodyHtml = `<div class="${gridClass}">${optsHtml}</div>${expHtml}`;
+      }
+
+      const resetSingleBtn =
+        (q.type !== "essay" && state.answers[q.id] !== undefined) ||
+        (q.type === "essay" && state.essayEval[q.id])
+          ? `<button class="icon-btn" data-action="clear-one" data-id="${q.id}" title="إعادة محاولة هذا السؤال">↺</button>`
+          : "";
+
+      return `
+        <article class="${cardClass}" data-qid="${q.id}">
+          <div class="q-header">
+            <div style="flex:1;">
+              <div class="q-meta">
+                <span class="q-num ${q.ch}">#${q.num}</span>
+                <span class="badge">${escapeHtml(q.chapterName)}</span>
+                <span class="badge ${typeClass}">${typeLabel}</span>
+                ${diffBadge}
+              </div>
+              <div class="q-text">${escapeHtml(q.q)}</div>
+            </div>
+            <div class="q-actions-mini">
+              ${resetSingleBtn}
+              <button class="icon-btn ${isBookmarked ? "bookmarked" : ""}" data-action="bookmark" data-id="${q.id}" title="حفظ السؤال للمراجعة">
+                ${isBookmarked ? "⭐" : "☆"}
+              </button>
+            </div>
+          </div>
+          ${bodyHtml}
+        </article>
+      `;
+    }
+
+    function renderPagination(totalItems) {
+      const navBar = document.getElementById("navBar");
+      const keyboardHint = document.getElementById("keyboardHint");
+
+      if (totalItems === 0) {
+        navBar.style.display = "none";
+        keyboardHint.style.display = "none";
+        return;
+      }
+
+      if (state.viewMode === "single") {
+        navBar.style.display = "flex";
+        keyboardHint.style.display = "block";
+        navBar.innerHTML = `
+          <button class="btn btn-outline" id="prevSingleBtn" ${state.singleIndex <= 0 ? "disabled" : ""}>→ السؤال السابق</button>
+          <div class="progress-text">سؤال ${state.singleIndex + 1} من ${totalItems}</div>
+          <button class="btn btn-primary" id="nextSingleBtn" ${state.singleIndex >= totalItems - 1 ? "disabled" : ""}>السؤال التالي ←</button>
+        `;
+        document.getElementById("prevSingleBtn").onclick = () => {
+          if (state.singleIndex > 0) {
+            state.singleIndex--;
+            render();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        };
+        document.getElementById("nextSingleBtn").onclick = () => {
+          if (state.singleIndex < totalItems - 1) {
+            state.singleIndex++;
+            render();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        };
+        return;
+      }
+
+      keyboardHint.style.display = "none";
+      const totalPages = Math.max(1, Math.ceil(totalItems / state.perPage));
+      if (totalPages <= 1) {
+        navBar.style.display = "none";
+        return;
+      }
+
+      navBar.style.display = "flex";
+      const start = (state.page - 1) * state.perPage + 1;
+      const end = Math.min(totalItems, state.page * state.perPage);
+
+      const pageButtons = [];
+      const maxVisible = 7;
+      let firstP = Math.max(1, state.page - 3);
+      let lastP = Math.min(totalPages, firstP + maxVisible - 1);
+      if (lastP - firstP + 1 < maxVisible) {
+        firstP = Math.max(1, lastP - maxVisible + 1);
+      }
+
+      if (firstP > 1) {
+        pageButtons.push(`<button class="page-btn" data-page="1">1</button>`);
+        if (firstP > 2) pageButtons.push(`<span class="progress-text">...</span>`);
+      }
+      for (let p = firstP; p <= lastP; p++) {
+        pageButtons.push(
+          `<button class="page-btn ${p === state.page ? "active" : ""}" data-page="${p}">${p}</button>`
+        );
+      }
+      if (lastP < totalPages) {
+        if (lastP < totalPages - 1) pageButtons.push(`<span class="progress-text">...</span>`);
+        pageButtons.push(`<button class="page-btn" data-page="${totalPages}">${totalPages}</button>`);
+      }
+
+      navBar.innerHTML = `
+        <div class="progress-text">عرض ${start} – ${end} من ${totalItems} سؤال</div>
+        <div class="nav-pages">
+          <button class="page-btn" data-page="${state.page - 1}" ${state.page <= 1 ? "disabled" : ""}>السابق</button>
+          ${pageButtons.join("")}
+          <button class="page-btn" data-page="${state.page + 1}" ${state.page >= totalPages ? "disabled" : ""}>التالي</button>
+        </div>
+      `;
+
+      navBar.querySelectorAll("[data-page]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const p = Number(btn.dataset.page);
+          if (p >= 1 && p <= totalPages && p !== state.page) {
+            state.page = p;
+            render();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        });
+      });
+    }
+
+    function render() {
+      updateTypeTabCounts();
+      updateStats();
+
+      const filtered = getFilteredQuestions();
+      const container = document.getElementById("questionsContainer");
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <h3>لا توجد أسئلة مطابقة للفلاتر الحالية</h3>
+            <p>جرّب مسح نص البحث أو تغيير الفلتر (الفصل / النوع / الصعوبة / الحالة).</p>
+          </div>
+        `;
+        renderPagination(0);
+        return;
+      }
+
+      let slice = [];
+      if (state.viewMode === "single") {
+        if (state.singleIndex >= filtered.length) state.singleIndex = filtered.length - 1;
+        if (state.singleIndex < 0) state.singleIndex = 0;
+        slice = [filtered[state.singleIndex]];
+      } else {
+        const totalPages = Math.max(1, Math.ceil(filtered.length / state.perPage));
+        if (state.page > totalPages) state.page = totalPages;
+        const start = (state.page - 1) * state.perPage;
+        slice = filtered.slice(start, start + state.perPage);
+      }
+
+      const retryNotice = state.retryIds
+        ? `<div class="exam-banner" style="margin-bottom:4px;">
+            <span>🔁 وضع إعادة حل الأخطاء: تعرض الآن الأسئلة التي أخطأت فيها فقط (${filtered.length} سؤال).</span>
+            <button class="btn btn-outline" id="exitRetryBtn">عرض كل الأسئلة</button>
+          </div>`
+        : "";
+
+      container.innerHTML =
+        retryNotice + slice.map((q, idx) => renderQuestionCard(q, idx)).join("");
+
+      const exitRetryBtn = document.getElementById("exitRetryBtn");
+      if (exitRetryBtn) {
+        exitRetryBtn.onclick = () => {
+          state.retryIds = null;
+          state.page = 1;
+          state.singleIndex = 0;
+          render();
+        };
+      }
+
+      renderPagination(filtered.length);
+    }
+
+    function applyTheme() {
+      document.body.classList.toggle("dark", state.theme === "dark");
+      document.getElementById("themeToggle").textContent =
+        state.theme === "dark" ? "☀️ الوضع النهاري" : "🌙 الوضع الليلي";
+    }
+
+    function syncActiveButtons() {
+      document.querySelectorAll("#chapterBar .ch-card").forEach((b) => {
+        b.classList.toggle("active", b.dataset.ch === state.chapter);
+      });
+      document.querySelectorAll("#typeTabs .tab-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.type === state.type);
+      });
+      document.querySelectorAll("#quizModeTabs .tab-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.mode === state.quizMode);
+      });
+      document.querySelectorAll("#viewModeTabs .tab-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.view === state.viewMode);
+      });
+      document.querySelectorAll("#statusPills .pill").forEach((b) => {
+        b.classList.toggle("active", b.dataset.status === state.status);
+      });
+    }
+
+    function bindEvents() {
+      document.getElementById("chapterBar").addEventListener("click", (e) => {
+        const btn = e.target.closest(".ch-card");
+        if (!btn) return;
+        state.chapter = btn.dataset.ch;
+        state.retryIds = null;
+        state.page = 1;
+        state.singleIndex = 0;
+        syncActiveButtons();
+        render();
+      });
+
+      document.getElementById("typeTabs").addEventListener("click", (e) => {
+        const btn = e.target.closest(".tab-btn");
+        if (!btn) return;
+        state.type = btn.dataset.type;
+        state.retryIds = null;
+        state.page = 1;
+        state.singleIndex = 0;
+        syncActiveButtons();
+        render();
+      });
+
+      document.getElementById("quizModeTabs").addEventListener("click", (e) => {
+        const btn = e.target.closest(".tab-btn");
+        if (!btn) return;
+        state.quizMode = btn.dataset.mode;
+        if (state.quizMode === "instant") state.examSubmitted = false;
+        saveState();
+        syncActiveButtons();
+        render();
+      });
+
+      document.getElementById("viewModeTabs").addEventListener("click", (e) => {
+        const btn = e.target.closest(".tab-btn");
+        if (!btn) return;
+        state.viewMode = btn.dataset.view;
+        state.singleIndex = 0;
+        syncActiveButtons();
+        render();
+      });
+
+      document.getElementById("statusPills").addEventListener("click", (e) => {
+        const btn = e.target.closest(".pill");
+        if (!btn) return;
+        state.status = btn.dataset.status;
+        state.retryIds = null;
+        state.page = 1;
+        state.singleIndex = 0;
+        syncActiveButtons();
+        render();
+      });
+
+      document.getElementById("searchInput").addEventListener("input", (e) => {
+        state.search = e.target.value;
+        state.retryIds = null;
+        state.page = 1;
+        state.singleIndex = 0;
+        render();
+      });
+
+      document.getElementById("diffFilter").addEventListener("change", (e) => {
+        state.diffFilter = e.target.value;
+        state.retryIds = null;
+        state.page = 1;
+        state.singleIndex = 0;
+        render();
+      });
+
+      document.getElementById("perPageSelect").addEventListener("change", (e) => {
+        state.perPage = Number(e.target.value);
+        state.page = 1;
+        render();
+      });
+
+      document.getElementById("themeToggle").addEventListener("click", () => {
+        state.theme = state.theme === "dark" ? "light" : "dark";
+        applyTheme();
+        saveState();
+      });
+
+      document.getElementById("shuffleBtn").addEventListener("click", () => {
+        const indices = QUESTIONS.map((_, i) => i);
+        for (let i = indices.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indices[i], indices[j]] = [indices[j], indices[i]];
+        }
+        state.shuffledOrder = indices;
+        state.page = 1;
+        state.singleIndex = 0;
+        render();
+      });
+
+      document.getElementById("resetBtn").addEventListener("click", () => {
+        if (!confirm("هل تريد مسح جميع إجاباتك وتقييماتك والبدء من جديد؟")) return;
+        state.answers = {};
+        state.essayDrafts = {};
+        state.essayEval = {};
+        state.essayShown = {};
+        state.examSubmitted = false;
+        state.retryIds = null;
+        state.allEssaysShown = false;
+        state.shuffledOrder = null;
+        state.page = 1;
+        state.singleIndex = 0;
+        saveState();
+        render();
+      });
+
+      document.getElementById("submitExamBtn").addEventListener("click", () => {
+        state.examSubmitted = !state.examSubmitted;
+        saveState();
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      document.getElementById("retryWrongBtn").addEventListener("click", () => {
+        const pool = getChapterPool();
+        const wrongIds = pool.filter((q) => getQuestionStatus(q) === "wrong").map((q) => q.id);
+        if (wrongIds.length === 0) return;
+        for (const id of wrongIds) {
+          delete state.answers[id];
+          delete state.essayEval[id];
+        }
+        state.retryIds = new Set(wrongIds);
+        state.status = "all";
+        state.page = 1;
+        state.singleIndex = 0;
+        saveState();
+        syncActiveButtons();
+        render();
+      });
+
+      document.getElementById("toggleAllEssayBtn").addEventListener("click", () => {
+        state.allEssaysShown = !state.allEssaysShown;
+        const pool = getChapterPool();
+        for (const q of pool) {
+          if (q.type === "essay") {
+            if (state.allEssaysShown) state.essayShown[q.id] = true;
+            else delete state.essayShown[q.id];
+          }
+        }
+        saveState();
+        render();
+      });
+
+      const container = document.getElementById("questionsContainer");
+      container.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-action]");
+        if (!btn) return;
+        const action = btn.dataset.action;
+        const id = btn.dataset.id;
+
+        if (action === "answer") {
+          const idx = Number(btn.dataset.idx);
+          state.answers[id] = idx;
+          saveState();
+          render();
+        } else if (action === "bookmark") {
+          if (state.bookmarks.has(id)) state.bookmarks.delete(id);
+          else state.bookmarks.add(id);
+          saveState();
+          render();
+        } else if (action === "clear-one") {
+          delete state.answers[id];
+          delete state.essayEval[id];
+          saveState();
+          render();
+        } else if (action === "toggle-essay") {
+          if (state.essayShown[id]) delete state.essayShown[id];
+          else state.essayShown[id] = true;
+          saveState();
+          render();
+        } else if (action === "eval-essay") {
+          const ev = btn.dataset.eval;
+          if (state.essayEval[id] === ev) delete state.essayEval[id];
+          else state.essayEval[id] = ev;
+          saveState();
+          render();
+        }
+      });
+
+      container.addEventListener("input", (e) => {
+        const ta = e.target.closest(".essay-input");
+        if (!ta) return;
+        const id = ta.dataset.essayId;
+        state.essayDrafts[id] = ta.value;
+        saveState();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (state.viewMode !== "single") return;
+        const tag = (e.target && e.target.tagName) || "";
+        if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+
+        const filtered = getFilteredQuestions();
+        if (filtered.length === 0) return;
+
+        if (e.key === "ArrowLeft") {
+          if (state.singleIndex < filtered.length - 1) {
+            state.singleIndex++;
+            render();
+          }
+        } else if (e.key === "ArrowRight") {
+          if (state.singleIndex > 0) {
+            state.singleIndex--;
+            render();
+          }
+        } else if (["1", "2", "3", "4"].includes(e.key)) {
+          const q = filtered[state.singleIndex];
+          if (!q || q.type === "essay") return;
+          const idx = Number(e.key) - 1;
+          if (idx >= q.options.length) return;
+          if (isGradedView() && state.answers[q.id] !== undefined) return;
+          state.answers[q.id] = idx;
+          saveState();
+          render();
+        }
+      });
+    }
+
+    loadState();
+    applyTheme();
+    syncActiveButtons();
+    bindEvents();
+    render();
+  </script>
+</body>
+</html>

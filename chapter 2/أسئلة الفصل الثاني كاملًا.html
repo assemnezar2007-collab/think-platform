@@ -1,0 +1,2603 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بنك أسئلة الفصل الثاني: مهارات التفكير — ١٨٩ سؤال تفاعلي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f5f4fb;
+      --surface: #ffffff;
+      --surface-soft: #f8f7fc;
+      --text: #1e2235;
+      --text-muted: #5d647a;
+      --border: #e3e2f0;
+      --primary: #6b21a8;
+      --primary-hover: #581c87;
+      --primary-soft: #f3e8ff;
+      --teal: #0d9488;
+      --teal-soft: #e6f7f5;
+      --rose: #db2777;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --success-border: #22c55e;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --danger-border: #ef4444;
+      --warning: #b45309;
+      --warning-bg: #fef3c7;
+      --shadow: 0 4px 20px rgba(30, 34, 53, 0.06);
+      --radius: 16px;
+    }
+
+    body.dark {
+      --bg: #0f1120;
+      --surface: #181b2e;
+      --surface-soft: #21253d;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #2e3454;
+      --primary: #a855f7;
+      --primary-hover: #c084fc;
+      --primary-soft: rgba(168, 85, 247, 0.17);
+      --teal: #2dd4bf;
+      --teal-soft: rgba(45, 212, 191, 0.14);
+      --success: #4ade80;
+      --success-bg: rgba(34, 197, 94, 0.16);
+      --success-border: #22c55e;
+      --danger: #f87171;
+      --danger-bg: rgba(239, 68, 68, 0.16);
+      --danger-border: #ef4444;
+      --warning: #fbbf24;
+      --warning-bg: rgba(251, 191, 36, 0.14);
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+      transition: background 0.25s ease, color 0.25s ease;
+      padding-bottom: 60px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #2e1065 0%, #6b21a8 52%, #db2777 100%);
+      color: #fff;
+      padding: 28px 20px 34px;
+      box-shadow: 0 8px 30px rgba(107, 33, 168, 0.24);
+    }
+
+    .hero-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hero-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .hero p {
+      opacity: 0.92;
+      font-size: 0.95rem;
+      margin-top: 2px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.88rem;
+      border: 1px solid transparent;
+      border-radius: 11px;
+      padding: 8px 14px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-danger-soft {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border-color: transparent;
+    }
+    .btn-danger-soft:hover {
+      border-color: var(--danger-border);
+    }
+
+    .btn-success {
+      background: var(--teal);
+      color: #fff;
+    }
+    .btn-success:hover {
+      filter: brightness(0.92);
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: -18px auto 0;
+      padding: 0 16px;
+    }
+
+    .stats-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      position: sticky;
+      top: 10px;
+      z-index: 30;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .stat-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 12px;
+      text-align: center;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .stat-value {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-top: 1px;
+    }
+
+    .stat-value.ok { color: var(--success); }
+    .stat-value.bad { color: var(--danger); }
+    .stat-value.accent { color: var(--primary); }
+
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .progress-track {
+      flex: 1;
+      height: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      display: flex;
+    }
+
+    .progress-correct {
+      background: #22c55e;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-wrong {
+      background: #ef4444;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-pending {
+      background: var(--primary);
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .progress-text {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .controls-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .tabs-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tab-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: var(--surface-soft);
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .tab-btn {
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 7px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(107, 33, 168, 0.25);
+    }
+
+    .mode-switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .filters-row {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr auto;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .input, .select {
+      font-family: inherit;
+      font-size: 0.9rem;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 9px 13px;
+      outline: none;
+      width: 100%;
+      transition: border-color 0.2s ease;
+    }
+
+    .input:focus, .select:focus {
+      border-color: var(--primary);
+    }
+
+    .status-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .pills-left, .pills-right {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .pill {
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .pill.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .exam-banner {
+      background: var(--warning-bg);
+      color: var(--warning);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .questions-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .q-card.is-correct {
+      border-right: 5px solid var(--success-border);
+    }
+
+    .q-card.is-wrong {
+      border-right: 5px solid var(--danger-border);
+    }
+
+    .q-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .q-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 28px;
+      padding: 0 9px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .q-num.mcq { background: var(--primary); }
+    .q-num.tf { background: var(--teal); }
+
+    .badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .badge.type-mcq {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: transparent;
+    }
+
+    .badge.type-tf {
+      background: var(--teal-soft);
+      color: var(--teal);
+      border-color: transparent;
+    }
+
+    .q-text {
+      font-size: 1.07rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .q-actions-mini {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      transition: all 0.18s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .icon-btn.bookmarked {
+      background: var(--warning-bg);
+      color: #d97706;
+      border-color: #f59e0b;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .options-grid.tf-grid {
+      grid-template-columns: repeat(2, minmax(120px, 220px));
+    }
+
+    .opt-btn {
+      font-family: inherit;
+      text-align: right;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: all 0.18s ease;
+      line-height: 1.55;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      transform: translateY(-1px);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .opt-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .opt-btn.selected-exam {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .opt-btn.correct {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .opt-btn.correct .opt-letter {
+      background: var(--success-border);
+      color: #fff;
+      border-color: var(--success-border);
+    }
+
+    .opt-btn.wrong {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+      color: var(--danger);
+      font-weight: 700;
+    }
+
+    .opt-btn.wrong .opt-letter {
+      background: var(--danger-border);
+      color: #fff;
+      border-color: var(--danger-border);
+    }
+
+    .opt-status {
+      font-size: 1.05rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .explanation {
+      margin-top: 14px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      line-height: 1.75;
+      animation: fadeIn 0.22s ease;
+    }
+
+    .explanation.ok {
+      background: var(--success-bg);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: var(--text);
+    }
+
+    .explanation.bad {
+      background: var(--danger-bg);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: var(--text);
+    }
+
+    .exp-title {
+      font-weight: 800;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .explanation.ok .exp-title { color: var(--success); }
+    .explanation.bad .exp-title { color: var(--danger); }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .nav-bar {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .nav-pages {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .page-btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.85rem;
+      min-width: 36px;
+      height: 36px;
+      padding: 0 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .page-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .page-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 46px 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .empty-state h3 {
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .keyboard-hint {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .filters-row {
+        grid-template-columns: 1fr;
+      }
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+      .options-grid.tf-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .stats-card {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-title-wrap">
+        <div class="hero-icon">💡</div>
+        <div>
+          <h1>بنك أسئلة الفصل الثاني: مهارات التفكير</h1>
+          <p>١٨٩ سؤالاً تفاعلياً (٩٤ اختيار من متعدد + ٩٥ صح وغلط) مع التصحيح الفوري وتصويب الخطأ والتوضيح</p>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-glass" id="themeToggle" title="تبديل الوضع الليلي والنهاري">🌙 الوضع الليلي</button>
+        <button class="btn btn-glass" id="shuffleBtn" title="خلط ترتيب الأسئلة">🔀 ترتيب عشوائي</button>
+        <button class="btn btn-glass" id="resetBtn" title="مسح جميع الإجابات والبدء من جديد">🔄 بدء من جديد</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Live Stats Dashboard -->
+    <section class="stats-card">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-label">تم الحل</div>
+          <div class="stat-value accent" id="statAnswered">0 / 189</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات صحيحة ✔</div>
+          <div class="stat-value ok" id="statCorrect">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">إجابات خاطئة ✘</div>
+          <div class="stat-value bad" id="statWrong">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">نسبة الدقة</div>
+          <div class="stat-value" id="statAccuracy">0%</div>
+        </div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-track">
+          <div class="progress-correct" id="barCorrect" style="width:0%"></div>
+          <div class="progress-wrong" id="barWrong" style="width:0%"></div>
+          <div class="progress-pending" id="barPending" style="width:0%"></div>
+        </div>
+        <div class="progress-text" id="progressLabel">الإنجاز: 0%</div>
+      </div>
+    </section>
+
+    <!-- Controls Panel -->
+    <section class="controls-card">
+      <div class="tabs-row">
+        <div class="tab-group" id="typeTabs">
+          <button class="tab-btn active" data-type="all">الكل (189)</button>
+          <button class="tab-btn" data-type="mcq">اختيار من متعدد (94)</button>
+          <button class="tab-btn" data-type="tf">صح وغلط (95)</button>
+        </div>
+
+        <div class="mode-switch">
+          <div class="tab-group" id="quizModeTabs">
+            <button class="tab-btn active" data-mode="instant">⚡ تصحيح فوري</button>
+            <button class="tab-btn" data-mode="exam">📝 وضع الاختبار</button>
+          </div>
+          <div class="tab-group" id="viewModeTabs">
+            <button class="tab-btn active" data-view="list">📋 قائمة</button>
+            <button class="tab-btn" data-view="single">🎯 سؤال بسؤال</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filters-row">
+        <input type="text" id="searchInput" class="input" placeholder="🔍 ابحث في الأسئلة أو التوضيحات (مثال: Shaping، الإقناع، دوبلي، التنافر)..." />
+        <select id="topicFilter" class="select">
+          <option value="all">📚 كل موضوعات الفصل الثاني</option>
+          <option value="مفهوم المهارة">١. مفهوم المهارة والمهارات الذهنية</option>
+          <option value="مهارات التفكير الأساسية">٢. مهارات التفكير الأساسية</option>
+          <option value="فن التفكير الواضح">٣. فن التفكير الواضح (١٠ أخطاء)</option>
+          <option value="ذكاء الإقناع">٤. ذكاء الإقناع وتحدياته</option>
+        </select>
+        <select id="perPageSelect" class="select" style="width:auto; min-width: 140px;">
+          <option value="10">10 أسئلة / صفحة</option>
+          <option value="20" selected>20 سؤالاً / صفحة</option>
+          <option value="50">50 سؤالاً / صفحة</option>
+          <option value="200">عرض الكل</option>
+        </select>
+      </div>
+
+      <div class="status-pills">
+        <div class="pills-left" id="statusPills">
+          <button class="pill active" data-status="all">الكل</button>
+          <button class="pill" data-status="unanswered">لم يُحل بعد</button>
+          <button class="pill" data-status="correct">الصحيحة ✔</button>
+          <button class="pill" data-status="wrong">الخاطئة ✘</button>
+          <button class="pill" data-status="bookmarked">المحفوظة ⭐ (<span id="bookmarkCount">0</span>)</button>
+        </div>
+        <div class="pills-right">
+          <button class="btn btn-danger-soft" id="retryWrongBtn" style="display:none;">🔁 إعادة حل الأخطاء فقط</button>
+        </div>
+      </div>
+
+      <div class="exam-banner" id="examBanner" style="display:none;">
+        <span id="examBannerText">📝 أنت الآن في وضع الاختبار: اختر إجاباتك أولاً دون ظهور النتيجة، ثم اضغط على زر التصحيح.</span>
+        <button class="btn btn-success" id="submitExamBtn">✅ إنهاء وتصحيح الاختبار</button>
+      </div>
+    </section>
+
+    <!-- Questions Area -->
+    <section id="questionsContainer" class="questions-list"></section>
+
+    <!-- Pagination / Single Navigation -->
+    <section id="navBar" class="nav-bar" style="display:none;"></section>
+    <div id="keyboardHint" class="keyboard-hint" style="display:none;">
+      اختصارات لوحة المفاتيح في وضع السؤال الواحد: الأسهم يمين/يسار للتنقل بين الأسئلة، والأرقام 1-4 لاختيار الإجابة.
+    </div>
+  </main>
+
+  <script>
+    const QUESTIONS = [
+      // ==================== ٩٤ سؤال اختيار من متعدد ====================
+      {
+        id: "mcq-1", num: 1, type: "mcq", topic: "مفهوم المهارة",
+        q: "المهارة بمعناها كنشاط معقد تتطلب:",
+        options: ["مشاهدة لمرة واحدة", "تدريباً مقصوداً وممارسة منظمة", "وقتاً عشوائياً بلا تنظيم", "موهبة فطرية فقط"],
+        answer: 1,
+        explanation: "المهارة نشاط معقد يحتاج فترة من التدريب المقصود والممارسة المنظمة والخبرة المضبوطة ليؤدي إلى هدف مفيد."
+      },
+      {
+        id: "mcq-2", num: 2, type: "mcq", topic: "مفهوم المهارة",
+        q: "من أمثلة المهارة التي تؤدي لهدف مفيد:",
+        options: ["النوم العميق", "قيادة السيارة", "التنفس", "رمشة العين"],
+        answer: 1,
+        explanation: "من أمثلة المهارات التي تتطلب تدريباً منظماً وتؤدي لهدف مفيد: قيادة السيارة والكتابة على الآلة الكاتبة، بخلاف الأفعال الفطرية كالنوم والتنفس."
+      },
+      {
+        id: "mcq-3", num: 3, type: "mcq", topic: "مفهوم المهارة",
+        q: "أكثر المهن تشدداً في تقاليد التدريب مقارنة بالفنون الجميلة:",
+        options: ["الموسيقى", "الرسم", "الشعر", "الطب"],
+        answer: 3,
+        explanation: "تختلف المهن في التشدد والتسامح في التدريب؛ فمهنة الطب أكثر تشدداً بكثير من الفنون الجميلة كالرسم والموسيقى."
+      },
+      {
+        id: "mcq-4", num: 4, type: "mcq", topic: "مفهوم المهارة",
+        q: "المهارة سلسلة متتابعة من:",
+        options: ["الإجراءات", "الصدف", "الغرائز", "الانفعالات"],
+        answer: 0,
+        explanation: "المهارة سلسلة متتابعة من الإجراءات التي تُلاحظ مباشرة (نمذجة حية) أو غير مباشرة (كالتلفاز) ويسير تعلمها بخطوات معينة."
+      },
+      {
+        id: "mcq-5", num: 5, type: "mcq", topic: "مفهوم المهارة",
+        q: "مشاهدة الشخص الذي يقوم بالمهارة أمام المتعلم تسمى:",
+        options: ["ممارسة سالبة", "انطفاء", "نمذجة حية", "تذويت"],
+        answer: 2,
+        explanation: "الملاحظة المباشرة للنموذج وهو يؤدي المهارة أمام المتعلم تسمى «نمذجة حية»، أما عبر التلفاز أو الفيديو فملاحظة غير مباشرة."
+      },
+      {
+        id: "mcq-6", num: 6, type: "mcq", topic: "مفهوم المهارة",
+        q: "اختبار ما تعلمه المتدرب في الواقع يسمى:",
+        options: ["Coding", "Invivo", "Carpe diem", "Chaining"],
+        answer: 1,
+        explanation: "من متطلبات اكتساب المهارة اختبار ما تعلمه المتدرب في الواقع الفعلي (Invivo) مع الإدراك والاستيعاب."
+      },
+      {
+        id: "mcq-7", num: 7, type: "mcq", topic: "مفهوم المهارة",
+        q: "تشكيل سلوك المهارة يسمى:",
+        options: ["Recalling", "Shaping", "Inferring", "Assessing"],
+        answer: 1,
+        explanation: "بعد تحليل المهارة إلى جزئيات (وحدات تدريبية) يتم تشكيل السلوك (Shaping) وربط الوحدات لتصبح ذات معنى."
+      },
+      {
+        id: "mcq-8", num: 8, type: "mcq", topic: "مفهوم المهارة",
+        q: "النظر إلى المرآة بعد تنظيف الأسنان يمثل:",
+        options: ["التصنيف", "التغذية الراجعة", "الحديث الداخلي", "التمرين المركز"],
+        answer: 1,
+        explanation: "في مثال تنظيف الأسنان: بعد مسك الفرشاة والمعجون والتنظيف والغسل، ينظر الطفل في المرآة ليرى نتيجة أدائه، وهو ما يمثل «التغذية الراجعة»."
+      },
+      {
+        id: "mcq-9", num: 9, type: "mcq", topic: "مفهوم المهارة",
+        q: "الرمز S.R يشير إلى العلاقة بين:",
+        options: ["الأسلوب والنتيجة", "السرعة والرجع", "المثير والاستجابة", "الذات والرغبة"],
+        answer: 2,
+        explanation: "من خصائص المهارة أنها سلسلة استجابات S.R أي ارتباط بين مثير (Stimulus) واستجابة (Response)."
+      },
+      {
+        id: "mcq-10", num: 10, type: "mcq", topic: "مفهوم المهارة",
+        q: "في سلسلة الاستجابات تلعب كل وحدة دور:",
+        options: ["البديل للمدرب", "المثير للوحدة التي تليها", "المعيار للوحدة السابقة", "العائق لما بعدها"],
+        answer: 1,
+        explanation: "في سلسلة استجابات المهارة (S.R)، تعمل كل وحدة أداء كمثير للوحدة التي تليها مباشرة."
+      },
+      {
+        id: "mcq-11", num: 11, type: "mcq", topic: "مفهوم المهارة",
+        q: "التآزر بين حركة اليد والقدم في القيادة مثال على:",
+        options: ["الانحياز المعرفي", "التذكر", "التآزر الحسي الحركي", "التصنيف"],
+        answer: 2,
+        explanation: "التآزر الحسي الحركي من الخصائص الثلاث الأساسية للمهارة، ومن أوضح أمثلته التناسق بين حركة اليد والقدم والعين أثناء قيادة السيارة."
+      },
+      {
+        id: "mcq-12", num: 12, type: "mcq", topic: "مفهوم المهارة",
+        q: "التنظيم الهرمي للاستجابات يبدأ من:",
+        options: ["البسيط إلى المعقد", "العشوائي إلى المنظم", "الكل ثم لا شيء", "المعقد إلى البسيط"],
+        answer: 0,
+        explanation: "أنماط الاستجابة تتبع تنظيماً هرمياً متدرجاً يبدأ من البسيط إلى المعقد (مثل الكتابة: الحروف ← المقاطع والكلمات ← الجمل)."
+      },
+      {
+        id: "mcq-13", num: 13, type: "mcq", topic: "مفهوم المهارة",
+        q: "أي مما يلي من تغيرات الأداء مع التدريب؟",
+        options: ["زيادة التردد", "حذف الحركات الزائدة", "نقص المرونة", "زيادة التوتر العضلي"],
+        answer: 1,
+        explanation: "مع التدريب يحدث تغير كيفي في الأداء: ينقص التوتر العضلي، وتُحذف الحركات الزائدة، وتزداد المرونة والثقة بالنفس والاستبصار."
+      },
+      {
+        id: "mcq-14", num: 14, type: "mcq", topic: "مفهوم المهارة",
+        q: "من شروط اكتساب المهارة:",
+        options: ["كبر السن", "القدرات المناسبة والرغبة", "غياب المدرب", "امتلاك المال"],
+        answer: 1,
+        explanation: "أول شرطين لاكتساب المهارة هما: توفر القدرات المناسبة (فمن فقد كلتا يديه لا يستطيع قيادة السيارة)، ووجود الرغبة والميل والاستعداد."
+      },
+      {
+        id: "mcq-15", num: 15, type: "mcq", topic: "مفهوم المهارة",
+        q: "تأخير زمن الرجع يؤدي غالباً إلى:",
+        options: ["تعطيل أداء المهارة", "إلغاء الحاجة للتدريب", "زيادة الدقة دائماً", "تنمية الذكاء"],
+        answer: 0,
+        explanation: "تأخير زمن الرجع يعطل أداء المهارة غالباً (وإن كانت بعض المهارات تتطلب قدراً معيناً من التأخير لطبيعة الماكينة أو الآلة)."
+      },
+      {
+        id: "mcq-16", num: 16, type: "mcq", topic: "مفهوم المهارة",
+        q: "الطريقة الجزئية المعكوسة تبدأ بـ:",
+        options: ["الاختبار الكلي", "آخر عمل فرعي", "أصعب عمل نظري", "أول عمل فرعي"],
+        answer: 1,
+        explanation: "في الطريقة الجزئية المعكوسة يبدأ المتدرب بالتدرب على آخر عمل فرعي في المهارة ثم يرجع تدريجياً حتى يصل إلى أول عمل."
+      },
+      {
+        id: "mcq-17", num: 17, type: "mcq", topic: "مفهوم المهارة",
+        q: "الدراسة المرتبطة بالطريقة الجزئية المعكوسة قام بها:",
+        options: ["دوبلي عام 2011", "دي بونو عام 1975", "جلبرت عام 1962", "رايفا عام 1990"],
+        answer: 2,
+        explanation: "الطريقة الجزئية المعكوسة نقلها دي تشيكو عن دراسة جلبرت عام 1962."
+      },
+      {
+        id: "mcq-18", num: 18, type: "mcq", topic: "مفهوم المهارة",
+        q: "التمرين الذي يشعر المتدرب بالنجاح ويسهل الاستيعاب:",
+        options: ["التمرين الموزع", "عدم التمرين", "الممارسة الصامتة فقط", "التمرين العشوائي"],
+        answer: 0,
+        explanation: "التمرين الموزع يسهل الاستيعاب والإتقان ويزيد الثقة والشعور بالنجاح، بينما التمرين المركز يساعد المتدرب على التثبت من صحة أدائه وتحسينه."
+      },
+      {
+        id: "mcq-19", num: 19, type: "mcq", topic: "مفهوم المهارة",
+        q: "معرفة المتدرب بأخطائه ونتائج أدائه هي:",
+        options: ["التغذية الراجعة", "الإشباع الفوري", "العقل الجمعي", "الترميز"],
+        answer: 0,
+        explanation: "التغذية الراجعة الإيجابية هي معرفة المتدرب بأخطائه ونتائج أدائه، مما يقلل الأخطاء ويشجع على تحسين الأداء."
+      },
+      {
+        id: "mcq-20", num: 20, type: "mcq", topic: "مفهوم المهارة",
+        q: "الوصف اللفظي للمهارة يفضل أن يكون:",
+        options: ["طويلاً ومملاً", "بعد انتهاء التدريب بسنة", "بلا أي إشارة للأخطاء", "قصيراً نسبياً"],
+        answer: 3,
+        explanation: "الوصف اللفظي (Verbal Description) هو تعليمات لفظية لوضع خطة وتوجيه الانتباه للجوانب المهمة والأخطاء، ويفضل أن يكون قصيراً نسبياً."
+      },
+      {
+        id: "mcq-21", num: 21, type: "mcq", topic: "مفهوم المهارة",
+        q: "أفضل نتائج التوجيه تكون عند استخدامه في:",
+        options: ["المرحلة الأخيرة فقط", "أوقات الراحة", "ما بعد ترسخ الخطأ", "المراحل الأولى من التدريب"],
+        answer: 3,
+        explanation: "يحقق التوجيه والإرشاد أفضل نتائجه في المراحل الأولى من التدريب؛ لأنه يمنع الأخطاء قبل حدوثها ويستأصلها قبل ترسخها."
+      },
+      {
+        id: "mcq-22", num: 22, type: "mcq", topic: "مفهوم المهارة",
+        q: "عبارة «سأنجح في هذه المهمة» مثال على:",
+        options: ["التمثيل", "الترتيب", "الحديث الداخلي", "الممارسة السالبة"],
+        answer: 2,
+        explanation: "الحديث الداخلي (Inner Talk) مثل قول المتدرب لنفسه «سأنجح في هذه المهمة» يعزز الثقة والتركيز أثناء التدريب."
+      },
+      {
+        id: "mcq-23", num: 23, type: "mcq", topic: "مفهوم المهارة",
+        q: "رسم صورة ذهنية لخطوات المهمة قبل تنفيذها يسمى:",
+        options: ["التكلفة الغارقة", "التصنيف", "الانطفاء", "البروفة الذهنية"],
+        answer: 3,
+        explanation: "البروفة الذهنية هي رسم صورة في العقل لخطوات الأداء (مثل: سأضع غماز الشمال...)، وتفيد في المراجعة والتخطيط وتقليل الانطفاء."
+      },
+      {
+        id: "mcq-24", num: 24, type: "mcq", topic: "مفهوم المهارة",
+        q: "ممارسة المتدرب للأخطاء مع وعيه بأنها خاطئة تسمى:",
+        options: ["النمذجة", "الانسحاب الكلي", "الممارسة السالبة", "الممارسة الموزعة"],
+        answer: 2,
+        explanation: "الممارسة السالبة هي التدرب على الخطأ مع الوعي التام بأنه استجابة خاطئة، وهي تساعد على حفظ المهارة الصحيحة وتجنب الخطأ."
+      },
+      {
+        id: "mcq-25", num: 25, type: "mcq", topic: "مفهوم المهارة",
+        q: "أكثر أساليب اكتساب المهارات اقتصادية هي التي توصل المتعلم إلى:",
+        options: ["الثقة الزائدة", "الملل", "محك الإتقان", "الانسحاب من التدريب"],
+        answer: 2,
+        explanation: "تحسين عملية التعليم يعني اختيار أكثر الأساليب اقتصادية في الوقت والجهد وهي التي توصل المتعلم إلى «محك الإتقان»."
+      },
+      {
+        id: "mcq-26", num: 26, type: "mcq", topic: "مفهوم المهارة",
+        q: "من صفات خطوات التنظيم الهرمي للمهارة أنها:",
+        options: ["متسلسلة ومنظمة", "متغيرة بلا معيار", "غامضة", "عشوائية"],
+        answer: 0,
+        explanation: "يقوم التنظيم الهرمي للمهارة على تقسيمها إلى خطوات محددة، ثابتة، متسلسلة، منظمة، ومتتابعة."
+      },
+      {
+        id: "mcq-27", num: 27, type: "mcq", topic: "مفهوم المهارة",
+        q: "انسحاب المدرب في التنظيم الهرمي يكون:",
+        options: ["مفاجئاً دائماً", "كلياً من البداية", "جزئياً ثم كلياً", "غير مسموح"],
+        answer: 2,
+        explanation: "في التنظيم الهرمي يحدث الانسحاب الجزئي للمدرب تدريجياً حتى يصل للانسحاب الكلي عند وصول المتدرب للسيطرة الذاتية."
+      },
+      {
+        id: "mcq-28", num: 28, type: "mcq", topic: "مفهوم المهارة",
+        q: "Self-mastery تعني:",
+        options: ["السيطرة الذاتية", "التبعية للمدرب", "التكرار الأعمى", "التشتت"],
+        answer: 0,
+        explanation: "مصطلح Self-mastery يعني السيطرة الذاتية للمتدرب على المهارة بحيث يؤديها باستقلالية تامة بعد انسحاب المدرب."
+      },
+      {
+        id: "mcq-29", num: 29, type: "mcq", topic: "مفهوم المهارة",
+        q: "ربط الحروف في تسلسل لتصبح كلمة ذات معنى هو:",
+        options: ["Chaining", "Coding", "Detail", "Guessing"],
+        answer: 0,
+        explanation: "في مثال الكتابة: تمييز الحروف (مثيرات) ← التسلسل والربط (Chaining) ← التشكيل (Shaping) لتكوين كلمة ذات معنى."
+      },
+      {
+        id: "mcq-30", num: 30, type: "mcq", topic: "مفهوم المهارة",
+        q: "أي مما يلي ليس من أبعاد المهارة؟",
+        options: ["البعد الإدراكي", "البعد التنسيقي", "البعد الجغرافي", "البعد المعياري"],
+        answer: 2,
+        explanation: "أبعاد المهارة الخمسة هي: الإدراكي، المعرفي، الخاص بالسمات النفسية للمتدرب، التنسيقي (التآزر)، والمعياري (التقييمي)؛ ولا يوجد «بعد جغرافي»."
+      },
+      {
+        id: "mcq-31", num: 31, type: "mcq", topic: "مفهوم المهارة",
+        q: "تعريف المهارة بشكل إجرائي يندرج تحت البعد:",
+        options: ["المعياري", "الإدراكي", "النفسي", "التنسيقي"],
+        answer: 1,
+        explanation: "البعد الإدراكي يعني السيطرة على متغيرات المهارة وأهميتها وأهدافها ومنبهاتها، ويشمل تعريف المهارة بشكل إجرائي."
+      },
+      {
+        id: "mcq-32", num: 32, type: "mcq", topic: "مفهوم المهارة",
+        q: "تحديد أهداف المهارة يكون:",
+        options: ["بعد التقويم", "بالتشاور مع الطلاب", "من خارج المؤسسة فقط", "دون علم الطلاب"],
+        answer: 1,
+        explanation: "ضمن البعد الإدراكي للمهارة، يتم تحديد الأهداف بالتشاور مع الطلاب وإشراكهم في وضعها لزيادة دافعيتهم."
+      },
+      {
+        id: "mcq-33", num: 33, type: "mcq", topic: "مفهوم المهارة",
+        q: "كل عنصر في قائمة عناصر المهارة يكون بالنسبة للسابق:",
+        options: ["عائقاً", "ملغياً", "معززاً شرطياً", "بديلاً"],
+        answer: 2,
+        explanation: "في قائمة العناصر المتدرجة: يكون كل عنصر معززاً (شرطياً) لما قبله، ومثيراً تمييزياً لما بعده."
+      },
+      {
+        id: "mcq-34", num: 34, type: "mcq", topic: "مفهوم المهارة",
+        q: "الحقائق والمفاهيم والعلاقات المكونة للمهارة تنتمي إلى:",
+        options: ["البعد الجسمي فقط", "التآزر الحركي", "البعد المعياري", "بنية المهارة (البعد المعرفي)"],
+        answer: 3,
+        explanation: "البعد المعرفي (بنية المهارة Structure) يشمل الخبرات والمعارف والمفاهيم والحقائق والمعلومات والمبادئ والأدلة والمنبهات والعلاقات."
+      },
+      {
+        id: "mcq-35", num: 35, type: "mcq", topic: "مفهوم المهارة",
+        q: "من معوقات إتقان المهارة المتعلقة بالمتدرب:",
+        options: ["تدني مفهوم الذات", "الميل للإنجاز", "المبادرة", "التعاون"],
+        answer: 0,
+        explanation: "من معوقات البعد النفسي للمتدرب: تدني مفهوم الذات، نقص الدافعية، التعب والمرض، قصر الانتباه والتشتت، التهريج، ونقص التعزيز."
+      },
+      {
+        id: "mcq-36", num: 36, type: "mcq", topic: "مفهوم المهارة",
+        q: "أي السمات تساعد على التعلم؟",
+        options: ["الانطواء", "التشتت", "التأمل والمبادرة", "أحلام اليقظة"],
+        answer: 2,
+        explanation: "السمات المساعدة على التعلم هي: الميل للقيادة والتعاون والتأمل والمبادرة والإنجاز (عكس الانطواء والانعزال وأحلام اليقظة)."
+      },
+      {
+        id: "mcq-37", num: 37, type: "mcq", topic: "مفهوم المهارة",
+        q: "وضع الإصبع على الكلمة المنطوقة ومتابعتها مثال على البعد:",
+        options: ["الاقتصادي", "التاريخي", "التنسيقي", "المعياري"],
+        answer: 2,
+        explanation: "البعد التنسيقي (التآزر) يشمل التآزر الحركي مثل الاتصال البصري (Eye Contact) والاستجابة للمثيرات كوضع الإصبع تحت الكلمة المنطوقة."
+      },
+      {
+        id: "mcq-38", num: 38, type: "mcq", topic: "مفهوم المهارة",
+        q: "الحرف الذي يحدد الكتاب أنه يخرج بالشفاه:",
+        options: ["الخاء", "الضاد", "القاف", "الميم"],
+        answer: 3,
+        explanation: "بحسب مخارج الحروف في البعد التنسيقي: الحلق للقاف والخاء، والشفاه للميم، واللسان والأسنان للسين والفاء، واللسان وسقف الحلق للطاء والضاد."
+      },
+      {
+        id: "mcq-39", num: 39, type: "mcq", topic: "مفهوم المهارة",
+        q: "حك الرأس أثناء تبديل السرعة مثال على:",
+        options: ["تغذية راجعة", "تآزر غير متعلق بالمهارة", "تآزر ضروري", "معيار إتقان"],
+        answer: 1,
+        explanation: "من خطوات البعد التنسيقي استثناء التآزر غير المتعلق بالمهارة مثل التشتت والتوتر وحك الرأس أثناء تبديل السرعة، لأنها حركات زائدة تعيق الإتقان."
+      },
+      {
+        id: "mcq-40", num: 40, type: "mcq", topic: "مفهوم المهارة",
+        q: "الحكم على الأداء وتحديد مستوياته من وظيفة البعد:",
+        options: ["التنسيقي", "المعياري", "النفسي", "الإدراكي"],
+        answer: 1,
+        explanation: "البعد المعياري (التقييمي) وظيفته الحكم على الأداء وتحديد مستويات الإتقان (مميز، متوسط، متدنٍ) ويتعلق بالمدرب والمتدرب معاً."
+      },
+      {
+        id: "mcq-41", num: 41, type: "mcq", topic: "مفهوم المهارة",
+        q: "عندما يكون المعيار الالتزام بالتسلسل بغض النظر عن النتيجة فهو إنجاز:",
+        options: ["مرتبط بالمراحل", "زمني فقط", "كلي", "كمي بلا ترتيب"],
+        answer: 0,
+        explanation: "الإنجاز بالمراحل يكون معياره الالتزام بتسلسل الخطوات بغض النظر عن النتيجة النهائية."
+      },
+      {
+        id: "mcq-42", num: 42, type: "mcq", topic: "مفهوم المهارة",
+        q: "طلب كتابة جملة بخط متقن في وقت غير محدد مثال على:",
+        options: ["الممارسة السالبة", "التنبؤ", "الإنجاز الزمني", "الإنجاز الكلي"],
+        answer: 3,
+        explanation: "الإنجاز الكلي يكون معياره الكم أو الجودة الكلية بغض النظر عن الزمن (مثل كتابة جملة بخط متقن دون تحديد وقت)."
+      },
+      {
+        id: "mcq-43", num: 43, type: "mcq", topic: "مفهوم المهارة",
+        q: "المهارات الذهنية تتمثل في:",
+        options: ["حفظ النصوص فقط", "تقوية العضلات", "ضبط وتوجيه العمليات الذهنية", "تنظيف الأسنان"],
+        answer: 2,
+        explanation: "المهارات الذهنية (Intellectual Skills) هي عملية السيطرة والضبط وتوجيه العمليات الذهنية نفسها، وتُحدد بالعمليات والزمن المستغرق."
+      },
+      {
+        id: "mcq-44", num: 44, type: "mcq", topic: "مفهوم المهارة",
+        q: "التفكير الاقتصادي يتطلب:",
+        options: ["أقل عدد من العمليات والمعرفة", "أطول وقت ممكن", "أكبر عدد من العمليات", "عدم التفكير"],
+        answer: 0,
+        explanation: "التفكير الاقتصادي هو الوصول للحل بأقل عدد من العمليات وأقل كمية من المعرفة (كالموهوبين الذين يقفزون فوق الأفكار الوسيطة بأقل وقت وبراعة)."
+      },
+      {
+        id: "mcq-45", num: 45, type: "mcq", topic: "مفهوم المهارة",
+        q: "من العوامل التي لا يمكن السيطرة عليها أحياناً في المهارة الذهنية:",
+        options: ["الحديث الداخلي", "التدريب", "التخطيط", "الوراثة"],
+        answer: 3,
+        explanation: "ترتبط المهارات الذهنية بالقدرات والاستعدادات والميول والذكاء؛ فبعضها يُنمّى بالتدريب والتخطيط وبعضها وراثي (كالذكاء) يصعب التحكم به."
+      },
+      {
+        id: "mcq-46", num: 46, type: "mcq", topic: "مفهوم المهارة",
+        q: "تتراجع المهارة الذهنية بسبب:",
+        options: ["التعزيز", "الإهمال ونقص التدريب", "الممارسة", "التخطيط المبرمج"],
+        answer: 1,
+        explanation: "تتراجع المهارة الذهنية بسبب نقص التدريب والإهمال وعدم الاهتمام، وكذلك بسبب الضعف البيولوجي والنفسي والعقلي."
+      },
+      {
+        id: "mcq-47", num: 47, type: "mcq", topic: "مفهوم المهارة",
+        q: "من أهمية تعلم المهارات الذهنية:",
+        options: ["زيادة الجهد المطلوب", "إضعاف التكيف", "تقليل فرص العمل", "حل المشكلات واتخاذ قرارات صائبة"],
+        answer: 3,
+        explanation: "تعلم المهارات الذهنية يفيد في حل المشكلات واتخاذ قرارات صائبة (مهنياً وزواجياً)، واختصار الجهد، والتكيف، واستشراف المستقبل."
+      },
+      {
+        id: "mcq-48", num: 48, type: "mcq", topic: "مفهوم المهارة",
+        q: "أول خطوة في تعلم المهارة الذهنية:",
+        options: ["الاعتياد", "التقييم النهائي", "الأداء الآلي", "الحصول على الإطار النظري"],
+        answer: 3,
+        explanation: "الخطوة الأولى من خطوات تعلم المهارة الذهنية الـ ١٣ هي الإطار النظري (المبادئ والحقائق والخطوات والمخططات)."
+      },
+      {
+        id: "mcq-49", num: 49, type: "mcq", topic: "مفهوم المهارة",
+        q: "Habituation تعني:",
+        options: ["الاعتياد والأداء الآلي", "نسيان المهارة", "التخمين", "رفض التدريب"],
+        answer: 0,
+        explanation: "تذويت المهارة والاعتياد (Habituation) هي الخطوة الأخيرة، وتعني الأداء الآلي اللاشعوري بأقل مجهود وزمن قياسي."
+      },
+      {
+        id: "mcq-50", num: 50, type: "mcq", topic: "مفهوم المهارة",
+        q: "Accuracy تعني:",
+        options: ["التصنيف", "السرعة فقط", "الدقة", "الذاكرة"],
+        answer: 2,
+        explanation: "من خطوات تعلم المهارة الذهنية التكرار لتحقيق الدقة (Accuracy) والاقتصاد في الجهد والوقت."
+      },
+      {
+        id: "mcq-51", num: 51, type: "mcq", topic: "مفهوم المهارة",
+        q: "أول ما يجب تحديده عند تعليم المهارة:",
+        options: ["الجوائز", "المهارة المستهدفة", "عدد الأخطاء", "طريقة التقويم"],
+        answer: 1,
+        explanation: "يبدأ التخطيط لتعليم المهارة بتحديد المهارة المستهدفة ← تحليلها ← تحديد الهدف الأدائي ← الخطوات المتلاحقة ← الوسائل ← التنفيذ ← التقويم."
+      },
+      {
+        id: "mcq-52", num: 52, type: "mcq", topic: "مفهوم المهارة",
+        q: "مثال تحديد المهارة في الكتاب: كتابة الاسم على اللوح:",
+        options: ["مرة خلال ساعة", "مرتين بلا وقت", "خمس مرات خلال دقيقة", "عشر مرات خلال يوم"],
+        answer: 2,
+        explanation: "ورد المثال في الكتاب بصيغة: «أن يكتب المتدرب اسمه على اللوح خمس مرات بخط واضح وجميل خلال دقيقة»."
+      },
+      {
+        id: "mcq-53", num: 53, type: "mcq", topic: "مفهوم المهارة",
+        q: "من سمات معلم المهارة الذهنية:",
+        options: ["يخفي أهداف النشاط", "لا يبدي حماساً", "يتلقى التغذية الراجعة من المتدربين", "يترك الموهوبين للملل"],
+        answer: 2,
+        explanation: "من سمات معلم المهارة الذهنية الـ ١٣ أنه يقدم تغذية راجعة مناسبة وأيضاً يتلقى التغذية الراجعة من المتدربين، ويبعد الموهوبين عن الملل."
+      },
+      {
+        id: "mcq-54", num: 54, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "مهارات التفكير الأساسية تعتبر:",
+        options: ["مهارات حركية", "مغالطات منطقية", "عوائق للتفكير", "لبنات بناء التفكير"],
+        answer: 3,
+        explanation: "مهارات التفكير الأساسية عمليات إدراكية منفصلة نسبياً تُعد بمثابة «لبنات بناء التفكير»، ويمكن تعليمها وتعزيزها."
+      },
+      {
+        id: "mcq-55", num: 55, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "توجيه الانتباه نحو معلومات مختارة هو مهارة:",
+        options: ["التركيز", "التذكر", "التقييم", "التكامل"],
+        answer: 0,
+        explanation: "التركيز (Concentration) هو توجيه الانتباه لمعلومات مختارة وتجاهل ما سواها (مثل تعريف المشكلات وتوضيح مواقفها)."
+      },
+      {
+        id: "mcq-56", num: 56, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "المراقبة وطرح الأسئلة من مهارات:",
+        options: ["جمع المعلومات", "التقييم", "التكامل", "الاستنباط"],
+        answer: 0,
+        explanation: "مهارة جمع المعلومات (Data Collection) تشمل المراقبة (باستخدام حاسة أو أكثر) وطرح الأسئلة."
+      },
+      {
+        id: "mcq-57", num: 57, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "الترميز Coding يندرج تحت مهارة:",
+        options: ["التذكر", "التركيز", "التنظيم", "التحليل"],
+        answer: 0,
+        explanation: "مهارة التذكر (Recall) تشمل شقين: الترميز Coding (التخزين في الذاكرة طويلة الأمد) والاستذكار Recalling (الاسترجاع)."
+      },
+      {
+        id: "mcq-58", num: 58, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "ملاحظة التشابهات والاختلافات هي مهارة:",
+        options: ["الترميز", "الترتيب", "التلخيص", "المقارنة"],
+        answer: 3,
+        explanation: "المقارنة من مهارات التنظيم، وتعني تحديد أوجه التشابه والاختلاف بين الأشياء أو الكيانات."
+      },
+      {
+        id: "mcq-59", num: 59, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "وضع الأشياء في مجموعات حسب الصفات المشتركة:",
+        options: ["التمثيل", "التنبؤ", "الترتيب", "التصنيف"],
+        answer: 3,
+        explanation: "التصنيف من مهارات التنظيم، ويعني وضع الأشياء في مجموعات وفئات بحسب الصفات المشتركة بينها."
+      },
+      {
+        id: "mcq-60", num: 60, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "وضع الكيانات في تسلسل وفق معيار معطى:",
+        options: ["الترتيب", "التكامل", "المراقبة", "المقارنة"],
+        answer: 0,
+        explanation: "الترتيب (من مهارات التنظيم) يعني وضع الكيانات في تسلسل منظم وفق معيار محدد (كالحجم أو الوقت أو القيمة)."
+      },
+      {
+        id: "mcq-61", num: 61, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "تحديد العلاقات والأنماط من مهارات:",
+        options: ["التذكر", "التركيز", "الترميز", "التحليل"],
+        answer: 3,
+        explanation: "مهارة التحليل (Analysing) تعني توضيح المعلومات والتمييز بين المكونات والصفات وتعريف العلاقات والأنماط (Patterns)."
+      },
+      {
+        id: "mcq-62", num: 62, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "الاستدلال والتنبؤ من مهارات:",
+        options: ["الاستنباط", "جمع المعلومات", "التنظيم", "التركيز"],
+        answer: 0,
+        explanation: "مهارة الاستنباط (استخدام المعلومات السابقة لإضافة معلومات جديدة) تشمل: الاستدلال Inferring، التنبؤ Prediction، التفصيل Detail، والتمثيل."
+      },
+      {
+        id: "mcq-63", num: 63, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "تغيير شكل المعلومات لإضافة معنى جديد هو:",
+        options: ["الاستذكار", "الترتيب", "المراقبة", "التمثيل"],
+        answer: 3,
+        explanation: "التمثيل (ضمن مهارات الاستنباط) يعني تغيير شكل المعلومات (مثل تحويل النص إلى جدول أو رسم بياني) لإضافة معنى جديد."
+      },
+      {
+        id: "mcq-64", num: 64, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "التلخيص وإعادة البناء من مهارات:",
+        options: ["التقييم", "التركيز", "التذكر", "التكامل"],
+        answer: 3,
+        explanation: "مهارة التكامل (Integration) تعني ربط المعلومات وتوحيدها، وتشمل التلخيص (Summing Up) وإعادة البناء."
+      },
+      {
+        id: "mcq-65", num: 65, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "التحقق من دقة الادعاءات من مهارات:",
+        options: ["جمع المعلومات", "التنظيم", "التكامل", "التقييم"],
+        answer: 3,
+        explanation: "مهارة التقييم (Evaluation) تفحص معقولية وجودة الأفكار عبر تأسيس معيار، والتحقق من دقة الادعاءات، وتعريف الأخطاء والمغالطات المنطقية."
+      },
+      {
+        id: "mcq-66", num: 66, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "أي مما يلي مختلف حسب مثال الكتاب: تفاحة، جزرة، موزة، برتقالة؟",
+        options: ["البرتقالة", "الموزة", "الجزرة", "التفاحة"],
+        answer: 2,
+        explanation: "في مثال التصنيف بالكتاب: التفاحة والموزة والبرتقالة فواكه، أما الجزرة فهي المختلفة لأنها من الخضراوات وليست فاكهة."
+      },
+      {
+        id: "mcq-67", num: 67, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "الأميبا والبراميسيوم يصنفان على أنهما:",
+        options: ["كائنات وحيدة الخلية", "معادن", "حشرات", "أشكال طاقة"],
+        answer: 0,
+        explanation: "في جدول أمثلة التصنيف، تندرج الأميبا والبراميسيوم معاً تحت فئة «كائنات وحيدة الخلية»."
+      },
+      {
+        id: "mcq-68", num: 68, type: "mcq", topic: "مهارات التفكير الأساسية",
+        q: "الأذن للإنسان كما:",
+        options: ["القبعة للقدم", "السماعة للطبيب", "البوق للسيارة", "الزاوية للمربع"],
+        answer: 1,
+        explanation: "في جدول العلاقات بالكتاب: الأذن للإنسان كالسماعة للطبيب (كلاهما أداة للاستماع)، بينما الصوت للإنسان كالبوق للسيارة."
+      },
+      {
+        id: "mcq-69", num: 69, type: "mcq", topic: "فن التفكير الواضح",
+        q: "مؤلف الكتاب المستعان به في «فن التفكير الواضح»:",
+        options: ["دي تشيكو", "رولف دوبلي", "جون ديوي", "إدوارد دي بونو"],
+        answer: 1,
+        explanation: "استعان المؤلف في قسم «فن التفكير الواضح» بكتاب «فن التفكير الواضح» للكاتب السويسري رولف دوبلي."
+      },
+      {
+        id: "mcq-70", num: 70, type: "mcq", topic: "فن التفكير الواضح",
+        q: "الخلط بين معيار الاختيار ونتيجة النشاط هو:",
+        options: ["وهم السيطرة", "وهم جسد السباح", "التكلفة الغارقة", "حظ المبتدئين"],
+        answer: 1,
+        explanation: "وهم جسد السباح هو الخلط بين معيار الاختيار ونتيجة النشاط (السباحون المحترفون أجسامهم متناسقة لأنها معيار اختيارهم أصلاً وليس بسبب السباحة فقط)."
+      },
+      {
+        id: "mcq-71", num: 71, type: "mcq", topic: "فن التفكير الواضح",
+        q: "في مثال هارفارد قد يعود نجاح خريجيها إلى أنها:",
+        options: ["مصاريفها قليلة", "طعامها جيد فقط", "تستقطب أفضل الطلاب", "مبانيها كبيرة"],
+        answer: 2,
+        explanation: "قد تبدو جامعة هارفارد متفوقة ليس فقط بسبب مناهجها بل لأنها تستقطب أفضل الطلاب وأكثرهم تميزاً منذ البداية (وهم جسد السباح)."
+      },
+      {
+        id: "mcq-72", num: 72, type: "mcq", topic: "فن التفكير الواضح",
+        q: "المبالغة المنهجية في تقدير معرفتنا هي:",
+        options: ["التنافر المعرفي", "العقل الجمعي", "الإشباع الفوري", "تأثير الثقة الزائدة"],
+        answer: 3,
+        explanation: "تأثير الثقة الزائدة يعني المبالغة المنهجية في تقدير علمنا وقدرتنا على التنبؤ، ويقيس الفرق بين ما نعرفه حقاً وما نظن أننا نعرفه."
+      },
+      {
+        id: "mcq-73", num: 73, type: "mcq", topic: "فن التفكير الواضح",
+        q: "في تجربة الثقة الزائدة أخطأ المشاركون بدلاً من 2% في نسبة:",
+        options: ["90%", "40%", "10%", "4%"],
+        answer: 1,
+        explanation: "عندما سُئل الناس عن طول نهر المسيسيبي وغيره مع اختيار مدى لا يخطئ إلا في 2% من الحالات، أخطؤوا فعلياً في 40% من الإجابات."
+      },
+      {
+        id: "mcq-74", num: 74, type: "mcq", topic: "فن التفكير الواضح",
+        q: "من اكتشف ظاهرة الثقة الزائدة أولاً حسب النص:",
+        options: ["نسيم طالب وحده", "مارك ألبرت وهوارد رايفا", "ماير وسولسو", "رولف دوبلي وديوي"],
+        answer: 1,
+        explanation: "اكتشف ظاهرة الثقة الزائدة الباحثان مارك ألبرت وهوارد رايفا من خلال تجارب التقدير العددي."
+      },
+      {
+        id: "mcq-75", num: 75, type: "mcq", topic: "فن التفكير الواضح",
+        q: "بدء التصفيق في الصالة ثم تصفيق الجميع مثال على:",
+        options: ["العقل الجمعي", "حظ المبتدئين", "الانحياز المعرفي", "وهم السيطرة"],
+        answer: 0,
+        explanation: "العقل الجمعي يعني أن نفعل ما يفعله الآخرون دون تفكير مستقل، مثل التصفيق في الحفل أو النظر للسماء مع المحملقين."
+      },
+      {
+        id: "mcq-76", num: 76, type: "mcq", topic: "فن التفكير الواضح",
+        q: "الشر الكامن وراء الفقاعات والذعر في سوق الأسهم:",
+        options: ["التذكر", "التمرين الموزع", "البروفة الذهنية", "العقل الجمعي"],
+        answer: 3,
+        explanation: "العقل الجمعي (تقليد القطيع) هو السبب الرئيسي وراء الفقاعات المالية وموجات الذعر في أسواق الأسهم، وقد يشل ثقافات بأكملها."
+      },
+      {
+        id: "mcq-77", num: 77, type: "mcq", topic: "فن التفكير الواضح",
+        q: "إكمال مشاهدة فيلم سيئ لأنك دفعت ثمن التذكرة مثال على:",
+        options: ["مغالطة التكلفة الغارقة", "الانحياز الذاتي", "الإشباع الفوري", "وهم جسد السباح"],
+        answer: 0,
+        explanation: "مغالطة التكلفة الغارقة هي الاستمرار في أمر خاسر أو سيئ لمجرد أننا دفعنا فيه مالاً أو وقتاً بالفعل (مثل إكمال فيلم سيئ دفعت فيه 30 يورو)."
+      },
+      {
+        id: "mcq-78", num: 78, type: "mcq", topic: "فن التفكير الواضح",
+        q: "عند قرار بيع سهم ينبغي النظر إلى:",
+        options: ["مقدار حبك له", "تطوره المستقبلي والبدائل", "ما خسرته سابقاً", "سعر شرائه فقط"],
+        answer: 1,
+        explanation: "لتجنب مغالطة التكلفة الغارقة، يجب ألا يلعب سعر التكلفة السابق أي دور، بل المهم هو التطور المستقبلي للسهم والبدائل المتاحة."
+      },
+      {
+        id: "mcq-79", num: 79, type: "mcq", topic: "فن التفكير الواضح",
+        q: "تقدير الأشياء حسب سهولة استحضارها في الذهن هو:",
+        options: ["التنافر المعرفي", "التكلفة الغارقة", "الانحياز المعرفي", "وهم السيطرة"],
+        answer: 2,
+        explanation: "الانحياز المعرفي (الإتاحة) يعني أننا نحكم على العالم حسب سهولة تذكر الأمثلة واستحضارها، مما يرسم خريطة خاطئة للواقع."
+      },
+      {
+        id: "mcq-80", num: 80, type: "mcq", topic: "فن التفكير الواضح",
+        q: "حسب النص نحن نبالغ في تقدير خطر الوفاة بسبب:",
+        options: ["الأسباب الصامتة", "سرطان المعدة", "حادث طائرة", "مرض السكر"],
+        answer: 2,
+        explanation: "لأن ذهننا يفكر بصورة درامية لا كمية (انحياز الإتاحة)، نبالغ في مخاطر حوادث الطائرات والقتل، ونقلل من مخاطر السكر وسرطان المعدة."
+      },
+      {
+        id: "mcq-81", num: 81, type: "mcq", topic: "فن التفكير الواضح",
+        q: "الرجل صاحب الطاقية الذي «يطرد الزرافات» مثال على:",
+        options: ["الإشباع الفوري", "وهم السيطرة", "حظ المبتدئين", "العقل الجمعي"],
+        answer: 1,
+        explanation: "وهم السيطرة هو اعتقادنا بأننا نتحكم أو نؤثر فيما لا سيطرة لنا عليه، مثل الرجل الذي يلوّح بطاقيته ليطرد الزرافات غير الموجودة أصلاً."
+      },
+      {
+        id: "mcq-82", num: 82, type: "mcq", topic: "فن التفكير الواضح",
+        q: "في تجربة الضوضاء كان زر الذعر الأحمر:",
+        options: ["يرفع الصوت", "يوقف الصوت فعلاً", "لا يعمل", "يعطي مكافأة"],
+        answer: 2,
+        explanation: "في تجربة الضوضاء، كان زر الذعر الأحمر معطلاً لا يعمل أصلاً، ومع ذلك فإن مجرد «وهم السيطرة» جعل المشاركين يتحملون ضوضاء أعلى."
+      },
+      {
+        id: "mcq-83", num: 83, type: "mcq", topic: "فن التفكير الواضح",
+        q: "اختيار 1000 يورو اليوم بدل 1100 بعد شهر مثال على:",
+        options: ["الإشباع الفوري", "التكلفة الغارقة", "انحياز الإتاحة", "الثقة الزائدة"],
+        answer: 0,
+        explanation: "الإشباع الفوري هو تفضيل المكافأة العاجلة (1000 اليوم) على المكافأة الأكبر القريبة (1100 بعد شهر)، فكلما اقترب القرار من الحاضر ارتفع سعر الفائدة العاطفية."
+      },
+      {
+        id: "mcq-84", num: 84, type: "mcq", topic: "فن التفكير الواضح",
+        q: "شعار carpe diem معناه:",
+        options: ["اتبع الجماعة", "استمتع بيومك", "فكر في الغد", "لا تتعجل"],
+        answer: 1,
+        explanation: "الشعار اللاتيني Carpe diem يعني «استمتع بيومك» أو اغتنم اللحظة الحالية، وقد ورد ضمن الحديث عن الإشباع الفوري."
+      },
+      {
+        id: "mcq-85", num: 85, type: "mcq", topic: "فن التفكير الواضح",
+        q: "قصة الثعلب والعنب تمثل:",
+        options: ["وهم جسد السباح", "حظ المبتدئين", "العقل الجمعي", "التنافر المعرفي"],
+        answer: 3,
+        explanation: "عندما عجز الثعلب عن الوصول للعنب، أعاد تأويل الموقف بقوله «العنب لم ينضج» ليرتب مشاعره المتناقضة، وهذا هو التنافر المعرفي."
+      },
+      {
+        id: "mcq-86", num: 86, type: "mcq", topic: "فن التفكير الواضح",
+        q: "حظ المبتدئين حالة خاصة من:",
+        options: ["التصنيف", "التكلفة الغارقة", "الثقة الزائدة", "انحياز التداعي"],
+        answer: 3,
+        explanation: "حظ المبتدئين حالة خاصة من «انحياز التداعي»، حيث يربط الشخص نجاحاته الأولى العشوائية بمهارات خارقة لديه."
+      },
+      {
+        id: "mcq-87", num: 87, type: "mcq", topic: "فن التفكير الواضح",
+        q: "الشعور بأنك دائماً في الزحام دون غيرك يرتبط بـ:",
+        options: ["انحياز الاختيار الذاتي", "التنافر المعرفي", "وهم السيطرة", "الإشباع الفوري"],
+        answer: 0,
+        explanation: "انحياز الاختيار الذاتي يجعلنا ننسى أننا جزء من العينة (فأنت تقضي وقتاً أطول في الزحام فتلاحظه أكثر وتظن أنك سيئ الحظ)."
+      },
+      {
+        id: "mcq-88", num: 88, type: "mcq", topic: "ذكاء الإقناع",
+        q: "العمود الفقري لفن الإقناع:",
+        options: ["الصوت العالي", "المجادلة", "المال", "المعرفة"],
+        answer: 3,
+        explanation: "المعرفة هي العمود الفقري للإقناع (المعرفة بالمعلومات وبالأشخاص وبالظروف)، وشعور المتلقي بجهلك للموضوع أقصر طريق لفشل الإقناع."
+      },
+      {
+        id: "mcq-89", num: 89, type: "mcq", topic: "ذكاء الإقناع",
+        q: "نصف عملية الإقناع حسب مثال التدخين:",
+        options: ["التعامل مع الفريق المعارض", "تجاهل الأسئلة", "مهاجمة المدخنين", "طول الحديث"],
+        answer: 0,
+        explanation: "في مثال الإقناع بالإقلاع عن التدخين، يُعد التعامل مع الرأي المعارض والاستعداد للرد على حججه نصف عملية الإقناع."
+      },
+      {
+        id: "mcq-90", num: 90, type: "mcq", topic: "ذكاء الإقناع",
+        q: "أسلوب يعتبر من أهم وأفضل أساليب الإقناع:",
+        options: ["الصراخ", "الغموض", "التهديد", "المقارنة"],
+        answer: 3,
+        explanation: "المقارنة (مقارنة ما تقدمه بما هو موجود) تُعد من أهم وأفضل أساليب الإقناع، خاصة في الأمور المحسوسة والمادية."
+      },
+      {
+        id: "mcq-91", num: 91, type: "mcq", topic: "ذكاء الإقناع",
+        q: "من أبرز أساليب التكرار الراهن:",
+        options: ["التجاهل", "الصمت", "الاستفهام", "الانسحاب"],
+        answer: 2,
+        explanation: "التكرار الراهن هو تكرار الفكرة أثناء جولة الإقناع، ومن أبرز أساليبه «الاستفهام» مثل: لماذا يجب أن أقلع عن التدخين؟"
+      },
+      {
+        id: "mcq-92", num: 92, type: "mcq", topic: "ذكاء الإقناع",
+        q: "عند إقناع شركة تمر بضائقة مالية ركّز على:",
+        options: ["زيادة العمالة", "الجوانب الترفيهية", "الجوانب الربحية", "شكل العرض فقط"],
+        answer: 2,
+        explanation: "تقدير الظروف أساسي: عند إقناع إدارة شركة تمر بضائقة مالية نركز على الأرباح والجوانب الربحية، ومع عمالة فائضة نركز على الجوانب التشغيلية."
+      },
+      {
+        id: "mcq-93", num: 93, type: "mcq", topic: "ذكاء الإقناع",
+        q: "سلعة غالية لكنها متعددة الاستخدامات نركز على:",
+        options: ["تعدد الاستخدامات", "عيوبها فقط", "لونها", "رخص سعرها"],
+        answer: 0,
+        explanation: "في أسلوب المميزات التنافسية: إذا كانت السلعة متوسطة الجودة بسعر تنافسي نركز على السعر، وإذا كانت غالية متعددة الاستخدامات نركز على تعدد الاستخدامات."
+      },
+      {
+        id: "mcq-94", num: 94, type: "mcq", topic: "ذكاء الإقناع",
+        q: "أي مما يلي من نصائح التأثير بالآخرين؟",
+        options: ["التحكم بلغة الجسد", "الاستخفاف بالمعارض", "اختيار أي وقت", "الغموض المتعمد"],
+        answer: 0,
+        explanation: "من النصائح الثماني للتأثير بالآخرين: التحكم بلغة الجسد (الاسترخاء، صوت مسموع بلا صراخ، والابتسامة) واختيار الوقت والمكان والوضوح والتواضع."
+      },
+
+      // ==================== ٩٥ سؤال صح وغلط ====================
+      {
+        id: "tf-1", num: 1, type: "tf", topic: "مفهوم المهارة",
+        q: "يفضل أن تكون نمذجة المدرب بسيطة وغير مملة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يُشترط أن ينمذج المدرب المهارة بشكل كلي بسيط غير ممل مع التفصيل عند الحاجة."
+      },
+      {
+        id: "tf-2", num: 2, type: "tf", topic: "ذكاء الإقناع",
+        q: "المعرفة بالأشخاص والظروف غير مهمة في الإقناع.",
+        answer: 1,
+        explanation: "الصواب: المعرفة بالأشخاص والظروف مهمة جداً جنباً إلى جنب مع المعرفة بالمعلومات؛ فهي العمود الفقري للإقناع."
+      },
+      {
+        id: "tf-3", num: 3, type: "tf", topic: "ذكاء الإقناع",
+        q: "ينصح باستخدام وسائل إيضاح متنوعة مثل الصور والفيديو.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من نصائح التأثير بالآخرين استخدام كل وسائل الإيضاح المتاحة مثل الفيديو والصور والكتابة وأشخاص لهم تجارب."
+      },
+      {
+        id: "tf-4", num: 4, type: "tf", topic: "ذكاء الإقناع",
+        q: "الغموض ومحاولة الظهور أذكى يزيدان التأثير.",
+        answer: 1,
+        explanation: "الصواب: لا تكن غامضاً؛ بل كن صريحاً وواضحاً ومتواضعاً لتكسب ثقة المتلقي وتؤثر فيه."
+      },
+      {
+        id: "tf-5", num: 5, type: "tf", topic: "ذكاء الإقناع",
+        q: "الإفراط في الحماس أفضل وسيلة للإقناع.",
+        answer: 1,
+        explanation: "الصواب: سيطر على انفعالك؛ لا تكن مفرط الحماس ولا بارداً، وابتعد عن الغضب والاستخفاف."
+      },
+      {
+        id: "tf-6", num: 6, type: "tf", topic: "فن التفكير الواضح",
+        q: "الإشباع الفوري يجعلنا نصبر دائماً للمكافأة الأكبر.",
+        answer: 1,
+        explanation: "الصواب: الإشباع الفوري يجعلنا نفضل المكافأة العاجلة على المكافأة الأكبر المؤجلة."
+      },
+      {
+        id: "tf-7", num: 7, type: "tf", topic: "مفهوم المهارة",
+        q: "المهارة ترسخ بالتكرار والمران والخبرة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تترسخ المهارة بالتكرار والمران والخبرة فتُؤدى بمجهود أقل ومردود أكبر."
+      },
+      {
+        id: "tf-8", num: 8, type: "tf", topic: "مفهوم المهارة",
+        q: "البروفة الذهنية تقلل الانطفاء في الأداء اللاحق.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ رسم صورة ذهنية للخطوات يفيد في المراجعة والتخطيط وتقليل الانطفاء وزيادة اليقظة."
+      },
+      {
+        id: "tf-9", num: 9, type: "tf", topic: "ذكاء الإقناع",
+        q: "التكرار للتذكير يكون بالعودة برسائل بعد فترة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ ينقسم التكرار (الإلحاح) إلى تكرار راهن أثناء الجولة، وتكرار للتذكير بالعودة برسائل بعد فترة."
+      },
+      {
+        id: "tf-10", num: 10, type: "tf", topic: "مفهوم المهارة",
+        q: "يختلف الأداء المتقن كيفياً عن الأداء المبدئي.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ لا يقتصر تطور الأداء على السرعة فقط، بل يختلف كيفياً بحذف الحركات الزائدة ونقص التوتر وزيادة المرونة والاستبصار."
+      },
+      {
+        id: "tf-11", num: 11, type: "tf", topic: "مهارات التفكير الأساسية",
+        q: "التحليل يعني دمج المعلومات في كل واحد.",
+        answer: 1,
+        explanation: "الصواب: دمج المعلومات وتوحيدها هو «التكامل»؛ أما «التحليل» فيعني التمييز بين المكونات والصفات وتعريف العلاقات والأنماط."
+      },
+      {
+        id: "tf-12", num: 12, type: "tf", topic: "مفهوم المهارة",
+        q: "الممارسة السالبة تساعد على حفظ المهارة إذا كان المتدرب واعياً بالخطأ.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التدرب على الخطأ مع الوعي التام بأنه استجابة خاطئة يساعد المتدرب على حفظ المهارة الصحيحة وتجنب الخطأ."
+      },
+      {
+        id: "tf-13", num: 13, type: "tf", topic: "فن التفكير الواضح",
+        q: "تأثير الثقة الزائدة لا يتعلق بصحة تقدير واحد بل بالفرق بين المعرفة الحقيقية والمظنونة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يقيس تأثير الثقة الزائدة الفجوة المنهجية بين ما نعرفه فعلاً وما نظن أننا نعرفه."
+      },
+      {
+        id: "tf-14", num: 14, type: "tf", topic: "مفهوم المهارة",
+        q: "يحكم على نجاح تعلم المهارة وفق معيار أعد سلفاً.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يُحكم على نجاح تعلم المهارة بمعيار مُعد سلفاً يحدد الزمن والوقت والمكان وعدد مرات التكرار."
+      },
+      {
+        id: "tf-15", num: 15, type: "tf", topic: "مفهوم المهارة",
+        q: "التآزر غير المتعلق بالمهارة يفيد في إتقانها.",
+        answer: 1,
+        explanation: "الصواب: التآزر غير المتعلق بالمهارة (مثل التوتر وحك الرأس) يعيق الإتقان ويجب استثناؤه والتخلص منه."
+      },
+      {
+        id: "tf-16", num: 16, type: "tf", topic: "مفهوم المهارة",
+        q: "قد يختلف مفهومنا للشيء نفسه بحسب اهتمامنا وخبراتنا.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ إدراكنا ومفهومنا للشيء نفسه قد يختلف باختلاف اهتماماتنا وخبراتنا السابقة."
+      },
+      {
+        id: "tf-17", num: 17, type: "tf", topic: "مفهوم المهارة",
+        q: "يزداد التوتر العضلي كلما تقدم المتدرب.",
+        answer: 1,
+        explanation: "الصواب: ينقص التوتر العضلي المصاحب للمحاولات الأولى كلما تقدم المتدرب وتمرّس في المهارة."
+      },
+      {
+        id: "tf-18", num: 18, type: "tf", topic: "مفهوم المهارة",
+        q: "التوجيه في المراحل الأولى يرسخ الأخطاء.",
+        answer: 1,
+        explanation: "الصواب: التوجيه والإرشاد في المراحل الأولى يمنع الأخطاء ويستأصلها قبل ترسخها."
+      },
+      {
+        id: "tf-19", num: 19, type: "tf", topic: "فن التفكير الواضح",
+        q: "في التنافر المعرفي نعيد تأويل الموقف لنقلل التناقض.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ في التنافر المعرفي نرتب مشاعرنا المتناقضة بكذبات صغيرة عبر إعادة تأويل الموقف (كقول الثعلب: العنب لم ينضج)."
+      },
+      {
+        id: "tf-20", num: 20, type: "tf", topic: "ذكاء الإقناع",
+        q: "من الأفضل بدء الإقناع في أي وقت مهما كان غير مناسب.",
+        answer: 1,
+        explanation: "الصواب: يجب اختيار الوقت والمكان المناسبين (كما نصح الكتاب: ليس قبل فنجان النسكافيه الصباحي!)."
+      },
+      {
+        id: "tf-21", num: 21, type: "tf", topic: "مهارات التفكير الأساسية",
+        q: "التنبؤ والتخمين يرتبطان بحوادث مستقبلية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التنبؤ (Prediction) من مهارات الاستنباط التي توظف المعلومات السابقة لتوقع الحوادث المستقبلية."
+      },
+      {
+        id: "tf-22", num: 22, type: "tf", topic: "مفهوم المهارة",
+        q: "جميع المهارات لا تحتمل أي تأخير في الاستجابة.",
+        answer: 1,
+        explanation: "الصواب: رغم أن تأخير زمن الرجع يعطل الأداء غالباً، إلا أن بعض المهارات تتطلب قدراً من التأخير لطبيعة الآلة أو الماكينة."
+      },
+      {
+        id: "tf-23", num: 23, type: "tf", topic: "فن التفكير الواضح",
+        q: "حساب متوسط دخل الخريجين قد يكون مضللاً.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ كما ورد في مثال جامعة هارفارد ووهم جسد السباح، قد يكون حساب متوسط دخل خريجي إدارة الأعمال مضللاً."
+      },
+      {
+        id: "tf-24", num: 24, type: "tf", topic: "مفهوم المهارة",
+        q: "تزداد أهمية المهارة إذا كانت لمجرد اللهو.",
+        answer: 1,
+        explanation: "الصواب: تزداد أهمية المهارة الذهنية إذا وجدت مجالاً تطبيقياً عملياً وليس لمجرد اللهو."
+      },
+      {
+        id: "tf-25", num: 25, type: "tf", topic: "مفهوم المهارة",
+        q: "المهارة الذهنية لا تتأثر بالتدريب.",
+        answer: 1,
+        explanation: "الصواب: للتدريب والتعليم والتخطيط المبرمج دور كبير في تطور المهارة الذهنية ونموها."
+      },
+      {
+        id: "tf-26", num: 26, type: "tf", topic: "مفهوم المهارة",
+        q: "يجب أن تكون المهارة هادفة ومحددة الخطوات لا ضبابية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تزداد أهمية المهارة الذهنية عندما تكون هادفة ومحددة الخطوات وواضحة في ذهن المتدرب."
+      },
+      {
+        id: "tf-27", num: 27, type: "tf", topic: "مفهوم المهارة",
+        q: "للمهارة عدة أبعاد منها الإدراكي والمعياري.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ أبعاد المهارة الخمسة هي الإدراكي، والمعرفي، والنفسي، والتنسيقي، والمعياري."
+      },
+      {
+        id: "tf-28", num: 28, type: "tf", topic: "مفهوم المهارة",
+        q: "الدافعية لا تؤثر على نجاح التدريب.",
+        answer: 1,
+        explanation: "الصواب: الدافعية عنصر جوهري في البعد النفسي للمتدرب، ونقصها يعيق إتقان المهارة ونجاح التدريب."
+      },
+      {
+        id: "tf-29", num: 29, type: "tf", topic: "مفهوم المهارة",
+        q: "المهارة الذهنية ترتبط بقدرات الفرد وميوله وذكائه.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من خصائص المهارات الذهنية ارتباطها بقدرات الفرد واستعداداته وميوله وذكائه."
+      },
+      {
+        id: "tf-30", num: 30, type: "tf", topic: "فن التفكير الواضح",
+        q: "وهم السيطرة هو الشعور بالعجز التام.",
+        answer: 1,
+        explanation: "الصواب: وهم السيطرة هو العكس تماماً؛ أي الاعتقاد بأننا نتحكم أو نؤثر فيما لا سيطرة لنا عليه."
+      },
+      {
+        id: "tf-31", num: 31, type: "tf", topic: "ذكاء الإقناع",
+        q: "الأرقام والإحصاءات تدعم عملية الإقناع.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ امتلاك قاعدة من الأرقام والإحصاءات والتجارب من أهم النقاط الخمس قبل بدء الإقناع."
+      },
+      {
+        id: "tf-32", num: 32, type: "tf", topic: "مفهوم المهارة",
+        q: "تحليل المهارة إلى وحدات يعيق تعلمها.",
+        answer: 1,
+        explanation: "الصواب: تحليل المهارة إلى جزئيات (وحدات تدريبية) مطلوب وأساسي لإتقانها ثم ربطها وتشكيلها."
+      },
+      {
+        id: "tf-33", num: 33, type: "tf", topic: "مهارات التفكير الأساسية",
+        q: "مهارات التفكير الأساسية لا يمكن تعليمها.",
+        answer: 1,
+        explanation: "الصواب: مهارات التفكير الأساسية هي لبنات بناء التفكير ويمكن تعليمها وتدريب الطلاب عليها وتعزيزها."
+      },
+      {
+        id: "tf-34", num: 34, type: "tf", topic: "مفهوم المهارة",
+        q: "التوجيه اللفظي يبرز الأخطاء والجوانب المهمة في العمل.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الوصف والتوجيه اللفظي يضع خطة ويوجه الانتباه للجوانب المهمة والأخطاء المحتملة."
+      },
+      {
+        id: "tf-35", num: 35, type: "tf", topic: "فن التفكير الواضح",
+        q: "الدعاية تستغل ضعفنا تجاه العقل الجمعي.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تستغل الدعاية والإعلانات وضحكات البرامج الكوميدية ميل الإنسان لتقليد الآخرين (العقل الجمعي)."
+      },
+      {
+        id: "tf-36", num: 36, type: "tf", topic: "مفهوم المهارة",
+        q: "الاستعداد الجسمي وسلامة الأعضاء يؤثران في إتقان المهارة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يعتمد إتقان المهارة على الاستعداد الجسمي وسلامة الأعضاء إلى جانب الاستعداد النفسي."
+      },
+      {
+        id: "tf-37", num: 37, type: "tf", topic: "مهارات التفكير الأساسية",
+        q: "التلخيص يستخلص المعلومات بفاعلية وتقنين.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التلخيص (Summing Up) من مهارات التكامل التي تربط المعلومات وتستخلصها بفاعلية وتركيز."
+      },
+      {
+        id: "tf-38", num: 38, type: "tf", topic: "فن التفكير الواضح",
+        q: "أجسام السباحين المحترفين ناتجة فقط عن التدريب.",
+        answer: 1,
+        explanation: "الصواب: بنيتهم الجسدية المناسبة هي معيار اختيارهم أصلاً إلى جانب التدريب، والخلط بينهما هو «وهم جسد السباح»."
+      },
+      {
+        id: "tf-39", num: 39, type: "tf", topic: "مفهوم المهارة",
+        q: "التسلسل مهم لأن القيام بخطوة قبل أخرى قد يفسد الأداء.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ في البعد التنسيقي والتنظيم الهرمي لا بد من الالتزام بالتسلسل والتدرج (مثل قص الشعر: ينظر، يمشط، ثم يقص)."
+      },
+      {
+        id: "tf-40", num: 40, type: "tf", topic: "مفهوم المهارة",
+        q: "في الإنجاز الكلي يكون المعيار كمياً بغض النظر عن الزمن.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ في الإنجاز الكلي يكون المعيار هو الكم (إنجاز المهمة كاملة ككتابة جملة بخط متقن) بغض النظر عن الزمن."
+      },
+      {
+        id: "tf-41", num: 41, type: "tf", topic: "مفهوم المهارة",
+        q: "المهارات الذهنية تساعد على استشراف المستقبل.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من أهمية المهارات الذهنية الاستفادة من الماضي وتطوير الحاضر واستشراف المستقبل."
+      },
+      {
+        id: "tf-42", num: 42, type: "tf", topic: "مفهوم المهارة",
+        q: "المهارة قد تعني درجة عالية من الكفاءة والجودة في الأداء.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من معاني المهارة الدلالة على درجة عالية من الكفاءة والجودة في الأداء مثل العامل الماهر على ماكينة الخياطة."
+      },
+      {
+        id: "tf-43", num: 43, type: "tf", topic: "مفهوم المهارة",
+        q: "المهارات الرياضية تتطلب تحديد الأداءات الجسمية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ ضمن البعد التنسيقي يتم تحديد الأداءات الجسمية المطلوبة كحركة العينين والرأس والجذع والركض والقفز."
+      },
+      {
+        id: "tf-44", num: 44, type: "tf", topic: "مفهوم المهارة",
+        q: "التدريب يزيد الثقة بالنفس ويقلل التردد.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من التغيرات الإيجابية للأداء مع التدريب زيادة الثقة بالنفس وقلة التردد ونمو الرضا والإقبال على العمل."
+      },
+      {
+        id: "tf-45", num: 45, type: "tf", topic: "مفهوم المهارة",
+        q: "الهدف أن تصبح المهارة جزءاً من البناء المعرفي للمتدرب.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ في التنظيم الهرمي يتدرج المتدرب حتى تصبح المهارة جزءاً راسخاً من بنيته المعرفية."
+      },
+      {
+        id: "tf-46", num: 46, type: "tf", topic: "فن التفكير الواضح",
+        q: "الحيوانات ليست مستعدة للتنازل عن مكافأة اليوم لأجل أكبر غداً.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يذكر النص أن تفضيل الإشباع الفوري والمكافأة الحالية هو من بقايا ماضينا الحيواني."
+      },
+      {
+        id: "tf-47", num: 47, type: "tf", topic: "مفهوم المهارة",
+        q: "التغذية الراجعة الذاتية يقدمها المتدرب لنفسه.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التغذية الراجعة الذاتية هي الخطوة الخامسة في تعلم المهارة الذهنية ويراقب بها المتدرب أداءه بنفسه."
+      },
+      {
+        id: "tf-48", num: 48, type: "tf", topic: "مفهوم المهارة",
+        q: "من سمات المعلم أن يبعد الطلاب الموهوبين عن الملل.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ من سمات معلم المهارة الذهنية الـ ١٣ قدرته على إبعاد الموهوبين عن الملل وإثارة دافعيتهم."
+      },
+      {
+        id: "tf-49", num: 49, type: "tf", topic: "مفهوم المهارة",
+        q: "التآزر قد يكون بين فكرة وفكرة أخرى.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التآزر لا يقتصر على العضلات والأعضاء فقط، بل قد يكون بين أعضاء الحركة والفكرة أو بين فكرة وفكرة أخرى."
+      },
+      {
+        id: "tf-50", num: 50, type: "tf", topic: "مفهوم المهارة",
+        q: "مناقشة العناصر غير المتعلقة بالمهارة غير مطلوبة أبداً.",
+        answer: 1,
+        explanation: "الصواب: تُناقش العناصر المتعلقة وغير المتعلقة بالمهارة في البعد الإدراكي لتمييز غير المهم وطرحه جانباً."
+      },
+      {
+        id: "tf-51", num: 51, type: "tf", topic: "مفهوم المهارة",
+        q: "تبدأ المهارة من الأداء المعقد ثم البسيط.",
+        answer: 1,
+        explanation: "الصواب: تبدأ المهارة في التنظيم الهرمي من البسيط وتتدرج حتى المعقد."
+      },
+      {
+        id: "tf-52", num: 52, type: "tf", topic: "فن التفكير الواضح",
+        q: "إذا آمن مليون شخص بشيء فهو بالضرورة حقيقة.",
+        answer: 1,
+        explanation: "الصواب: العدد لا يحول الخطأ إلى حقيقة؛ فزعم مليون شخص شيئاً ما لا يجعله صحيحاً (مغالطة العقل الجمعي)."
+      },
+      {
+        id: "tf-53", num: 53, type: "tf", topic: "ذكاء الإقناع",
+        q: "العرض المتكامل يتضمن الحديث عن السلبيات المحتملة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ العرض المتكامل يدمج كل الأساليب ويتضمن الحديث الصريح عن السلبيات المحتملة ولماذا قد يتقبلها المتلقي."
+      },
+      {
+        id: "tf-54", num: 54, type: "tf", topic: "مفهوم المهارة",
+        q: "التنظيم الهرمي يتطلب خطوات محددة ومتتابعة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يقوم التنظيم الهرمي على تقسيم المهارة إلى خطوات محددة وثابتة ومتسلسلة ومنظمة ومتتابعة."
+      },
+      {
+        id: "tf-55", num: 55, type: "tf", topic: "مهارات التفكير الأساسية",
+        q: "المطرقة في مثال الكتاب أداة قطع مثل المنشار.",
+        answer: 1,
+        explanation: "الصواب: في مثال التصنيف (مطرقة، مثقب، منشار)، المطرقة هي العنصر المختلف لأنها لا تقطع."
+      },
+      {
+        id: "tf-56", num: 56, type: "tf", topic: "مفهوم المهارة",
+        q: "تذويت المهارة يعني أداءها بمجهود أكبر.",
+        answer: 1,
+        explanation: "الصواب: تذويت المهارة والاعتياد (Habituation) يعني أداءها آلياً بأقل مجهود وزمن قياسي وبأكثر مردود."
+      },
+      {
+        id: "tf-57", num: 57, type: "tf", topic: "ذكاء الإقناع",
+        q: "التوتر والارتباك يظهران على لغة الجسد.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ ولذلك ينصح الكتاب بالتحكم في لغة الجسد والاسترخاء والحفاظ على الابتسامة والصوت الهادئ المسموع."
+      },
+      {
+        id: "tf-58", num: 58, type: "tf", topic: "مفهوم المهارة",
+        q: "معرفة المتدرب بمستويات الأداء تزيد دافعيته.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ ضمن البعد المعياري، تعريف المتدرب بمستويات الإتقان (مميز، متوسط، متدنٍ) يزيد من دافعيته."
+      },
+      {
+        id: "tf-59", num: 59, type: "tf", topic: "مفهوم المهارة",
+        q: "شكل الحرف العربي لا يتغير بتغير موقعه في الكلمة.",
+        answer: 1,
+        explanation: "الصواب: شكل الحرف العربي يختلف حسب موقعه في الكلمة (أولها أو وسطها أو آخرها)، وتمييزه جزء من تعلم مهارة الكتابة."
+      },
+      {
+        id: "tf-60", num: 60, type: "tf", topic: "مهارات التفكير الأساسية",
+        q: "مهارة التركيز تشمل تعريف المشكلات بتوضيح مواقفها.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التركيز هو توجيه الانتباه لمعلومات مختارة، ومن أبرز تطبيقاته تعريف المشكلات وتوضيح مواقفها."
+      },
+      {
+        id: "tf-61", num: 61, type: "tf", topic: "مفهوم المهارة",
+        q: "العروض التوضيحية تزيد الاستبصار وتوفر الوقت والجهد.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ العروض التوضيحية تزيد الاستبصار (Insight) والفهم والصورة الكلية، وتوفر الوقت والجهد وتزيد ألفة المتعلم."
+      },
+      {
+        id: "tf-62", num: 62, type: "tf", topic: "مفهوم المهارة",
+        q: "الضعف النفسي أو العقلي قد يسبب تراجع المهارة الذهنية.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تتراجع المهارات الذهنية بسبب الضعف البيولوجي والنفسي والعقلي، وكذلك بسبب الإهمال ونقص التدريب."
+      },
+      {
+        id: "tf-63", num: 63, type: "tf", topic: "مهارات التفكير الأساسية",
+        q: "المراقبة تتم من خلال حاسة واحدة أو أكثر.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ المراقبة من مهارات جمع المعلومات وتتم باستخدام حاسة واحدة أو أكثر لجمع البيانات."
+      },
+      {
+        id: "tf-64", num: 64, type: "tf", topic: "مفهوم المهارة",
+        q: "المهارة تتضمن ارتباطاً بين مثير واستجابة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ أولى الخصائص الثلاث للمهارة أنها سلسلة استجابات S.R أي ارتباط بين مثير واستجابة."
+      },
+      {
+        id: "tf-65", num: 65, type: "tf", topic: "فن التفكير الواضح",
+        q: "اعتراف الثعلب بأن قدراته لا تكفي هو التنافر المعرفي.",
+        answer: 1,
+        explanation: "الصواب: الاعتراف بالعجز هو الخيار الصادق؛ أما التنافر المعرفي فهو خداع الذات وادعاء الثعلب أن العنب لم ينضج."
+      },
+      {
+        id: "tf-66", num: 66, type: "tf", topic: "مفهوم المهارة",
+        q: "طبيعة المهارة والوسائل المتاحة تراعى عند تحديد طريقة التقويم.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ عند تحديد طريقة التقويم يُراعى: طبيعة المهارة، والوسائل، والزمن، والظرف، وعدد المرات، والمعيار."
+      },
+      {
+        id: "tf-67", num: 67, type: "tf", topic: "مفهوم المهارة",
+        q: "تحديد الأهداف يكون بإشراك الطلاب في وضعها.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ ضمن البعد الإدراكي للمهارة يتم تحديد الأهداف بالتشاور مع الطلاب وإشراكهم في وضعها."
+      },
+      {
+        id: "tf-68", num: 68, type: "tf", topic: "مفهوم المهارة",
+        q: "البعد المعياري يتعلق بالمتدرب فقط دون المدرب.",
+        answer: 1,
+        explanation: "الصواب: البعد المعياري (التقييمي) للحكم على الأداء يتعلق بالاثنين معاً: المدرب والمتدرب."
+      },
+      {
+        id: "tf-69", num: 69, type: "tf", topic: "مفهوم المهارة",
+        q: "تلفظ المتدرب بصوت منخفض مع نفسه نوع من التعزيز الذاتي.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التلفظ (Verbalize) مثل «ها ها... تمام» أثناء الأداء يُعد نوعاً من التعزيز الذاتي للمتدرب."
+      },
+      {
+        id: "tf-70", num: 70, type: "tf", topic: "مهارات التفكير الأساسية",
+        q: "مهارة التقييم لا تهتم بالمغالطات المنطقية.",
+        answer: 1,
+        explanation: "الصواب: من صميم مهارة التقييم (Evaluation) تأسيس المعيار والتحقق من دقة الادعاءات وتعريف الأخطاء وإدراك المغالطات المنطقية."
+      },
+      {
+        id: "tf-71", num: 71, type: "tf", topic: "مفهوم المهارة",
+        q: "المنعزل والمنطوي أقل استفادة من التدريب.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الشخص المنسحب والمنعزل والمنطوي وصاحب أحلام اليقظة أقل استفادة من التدريب عكس المبادر والمتعاون."
+      },
+      {
+        id: "tf-72", num: 72, type: "tf", topic: "فن التفكير الواضح",
+        q: "المال الذي أنفقته بالفعل يجب أن يحدد قرارك القادم.",
+        answer: 1,
+        explanation: "الصواب: هذه هي مغالطة التكلفة الغارقة؛ فسعر التكلفة السابق لا ينبغي أن يلعب أي دور، بل المهم هو المستقبل والبدائل."
+      },
+      {
+        id: "tf-73", num: 73, type: "tf", topic: "مفهوم المهارة",
+        q: "البعد الإدراكي يهتم بقوة العضلات فقط.",
+        answer: 1,
+        explanation: "الصواب: البعد الإدراكي يهتم بالسيطرة على متغيرات المهارة وإدراك أهميتها وأهدافها ومنبهاتها."
+      },
+      {
+        id: "tf-74", num: 74, type: "tf", topic: "مفهوم المهارة",
+        q: "لا يمكن ملاحظة المهارة إلا بشكل مباشر.",
+        answer: 1,
+        explanation: "الصواب: يمكن ملاحظة إجراءات المهارة مباشرة (نمذجة حية) أو غير مباشرة مثل التلفاز والفيديو."
+      },
+      {
+        id: "tf-75", num: 75, type: "tf", topic: "مفهوم المهارة",
+        q: "يبقى المدرب ملازماً للمتدرب للأبد في التنظيم الهرمي.",
+        answer: 1,
+        explanation: "الصواب: ينسحب المدرب في التنظيم الهرمي جزئياً بالتدريج ثم كلياً عند وصول المتدرب للسيطرة الذاتية."
+      },
+      {
+        id: "tf-76", num: 76, type: "tf", topic: "مفهوم المهارة",
+        q: "التلقين الكتابي لا دور له في المراحل المبكرة.",
+        answer: 1,
+        explanation: "الصواب: التلقين الكتابي أو القرائي له دور مهم وخاص في المراحل المبكرة، وتقديم مادة دراسية قبل الأداء يزيد الألفة."
+      },
+      {
+        id: "tf-77", num: 77, type: "tf", topic: "مفهوم المهارة",
+        q: "معلم المهارة لا يشترط أن يكون متقناً لها.",
+        answer: 1,
+        explanation: "الصواب: من أهم سمات معلم المهارة الذهنية أن يكون ملماً بإطارها المعرفي ومتقناً لها بدرجة عالية."
+      },
+      {
+        id: "tf-78", num: 78, type: "tf", topic: "مفهوم المهارة",
+        q: "في الطريقة الجزئية المعكوسة يصل المتدرب في النهاية إلى أول عمل.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ يبدأ المتدرب بآخر عمل فرعي ثم يتراجع خطوة بخطوة حتى يصل في النهاية إلى أول عمل."
+      },
+      {
+        id: "tf-79", num: 79, type: "tf", topic: "فن التفكير الواضح",
+        q: "معرفة أخطاء التفكير تجعلنا أقدر على تجنبها.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الوعي بالأخطاء المنهجية الشائعة في التفكير يجعلنا أقدر على اكتشافها وتجنب عواقبها المالية والمهنية."
+      },
+      {
+        id: "tf-80", num: 80, type: "tf", topic: "مفهوم المهارة",
+        q: "الرغبة والاستعداد ليست من شروط اكتساب المهارة.",
+        answer: 1,
+        explanation: "الصواب: الرغبة والميل والاستعداد من الشروط الأساسية لاكتساب أي مهارة."
+      },
+      {
+        id: "tf-81", num: 81, type: "tf", topic: "مفهوم المهارة",
+        q: "المهارة تكتسب دون أي تدريب أو ممارسة.",
+        answer: 1,
+        explanation: "الصواب: المهارة نشاط معقد تتطلب فترة من التدريب المقصود والممارسة المنظمة والخبرة المضبوطة."
+      },
+      {
+        id: "tf-82", num: 82, type: "tf", topic: "مفهوم المهارة",
+        q: "تختلف المهن في درجة التشدد والتسامح في التدريب.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ فمهنة الطب مثلاً أكثر تشدداً في تقاليد التدريب مقارنة بالفنون الجميلة."
+      },
+      {
+        id: "tf-83", num: 83, type: "tf", topic: "مفهوم المهارة",
+        q: "لا يمكن أن تكون النمذجة جزئية.",
+        answer: 1,
+        explanation: "الصواب: قد تكون النمذجة كلية بسيطة، وقد تكون جزئية عند الحاجة مثل تدريب الجنود على الرماية."
+      },
+      {
+        id: "tf-84", num: 84, type: "tf", topic: "ذكاء الإقناع",
+        q: "أسلوب المقارنة أنجح في المواضيع الشعورية من المادية.",
+        answer: 1,
+        explanation: "الصواب: أسلوب المقارنة أكثر فاعلية ونجاحاً في المواضيع المحسوسة والمادية، وأصعب في المواضيع الفكرية والشعورية."
+      },
+      {
+        id: "tf-85", num: 85, type: "tf", topic: "فن التفكير الواضح",
+        q: "الخبراء محصنون ضد الثقة الزائدة.",
+        answer: 1,
+        explanation: "الصواب: الخبراء يعانون من تأثير الثقة الزائدة أكثر من غيرهم لأنهم أكثر ثقة بمعرفتهم."
+      },
+      {
+        id: "tf-86", num: 86, type: "tf", topic: "مفهوم المهارة",
+        q: "معرفة المتدرب بأخطائه تزيد من تكرارها.",
+        answer: 1,
+        explanation: "الصواب: معرفة المتدرب بأخطائه ونتائج أدائه (التغذية الراجعة) تحد من أخطائه وتقللها وتشجعه على التحسن."
+      },
+      {
+        id: "tf-87", num: 87, type: "tf", topic: "مفهوم المهارة",
+        q: "الموهوبون يحتاجون عمليات أكثر للوصول للنتيجة.",
+        answer: 1,
+        explanation: "الصواب: الموهوبون يمارسون التفكير الاقتصادي؛ فيستعملون أقل عدد من العمليات والأفكار وأنفعها ويقفزون فوق الأفكار الوسيطة."
+      },
+      {
+        id: "tf-88", num: 88, type: "tf", topic: "فن التفكير الواضح",
+        q: "في انحياز الاختيار الذاتي ننسى أننا جزء من العينة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ في انحياز الاختيار الذاتي ننسى أننا جزء من العينة فنحسب أنفسنا سيئي الحظ (مثل ملاحظتنا المستمرة للزحام)."
+      },
+      {
+        id: "tf-89", num: 89, type: "tf", topic: "مهارات التفكير الأساسية",
+        q: "المقارنة والتصنيف والترتيب من مهارات التنظيم.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ تندرج مهارات المقارنة والتصنيف والترتيب جميعها تحت مهارة التنظيم (Organizing)."
+      },
+      {
+        id: "tf-90", num: 90, type: "tf", topic: "فن التفكير الواضح",
+        q: "الأطباء قد يقعون ضحايا الانحياز المعرفي.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الأطباء والمستشارون قد يقعون ضحايا انحياز الإتاحة بتكرار التشخيصات والحلول التي اعتادوا عليها ويعرفونها."
+      },
+      {
+        id: "tf-91", num: 91, type: "tf", topic: "فن التفكير الواضح",
+        q: "مجرد وهم التحكم جعل المشاركين يتحملون ضوضاء أكثر.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ في تجربة الضوضاء، مجرد وجود زر ذعر أحمر (رغم أنه لا يعمل) أعطى المشاركين وهم السيطرة فاحتملوا ضوضاء أعلى."
+      },
+      {
+        id: "tf-92", num: 92, type: "tf", topic: "مفهوم المهارة",
+        q: "التمرين المركز يساعد المتدرب على التثبت من صحة أدائه.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ التمرين الموزع يسهل الاستيعاب والإتقان، بينما التمرين المركز يجعل المتدرب يتثبت من صحة أدائه ويحسنه."
+      },
+      {
+        id: "tf-93", num: 93, type: "tf", topic: "فن التفكير الواضح",
+        q: "النجاح الأول قد يوهم صاحبه بأن لديه قدرات خاصة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ هذا هو جوهر خطأ «حظ المبتدئين» (وهو حالة خاصة من انحياز التداعي)، فاحذر إن سارت الأمور في البداية على ما يرام."
+      },
+      {
+        id: "tf-94", num: 94, type: "tf", topic: "مهارات التفكير الأساسية",
+        q: "الاستذكار هو تخزين المعلومات فقط.",
+        answer: 1,
+        explanation: "الصواب: التخزين في الذاكرة طويلة الأمد هو «الترميز Coding»، أما «الاستذكار Recalling» فهو استرجاع المعلومات من الذاكرة طويلة الأمد."
+      },
+      {
+        id: "tf-95", num: 95, type: "tf", topic: "فن التفكير الواضح",
+        q: "استخدام خريطة خاطئة قد يدفعنا لقرارات سيئة.",
+        answer: 0,
+        explanation: "إجابة صحيحة؛ الانحياز المعرفي (الإتاحة) يرسم في أذهاننا خريطة خاطئة للواقع، مما يقودنا لتقديرات وقرارات سيئة."
+      }
+    ];
+
+    const STORAGE_KEY = "thinking_skills_ch2_quiz_v1";
+    const MCQ_LETTERS = ["أ", "ب", "ج", "د"];
+    const TF_OPTIONS = ["صح ✔", "غلط ✘"];
+
+    let state = {
+      answers: {},
+      bookmarks: {},
+      quizMode: "instant",
+      examSubmitted: false,
+      viewMode: "list",
+      typeFilter: "all",
+      topicFilter: "all",
+      statusFilter: "all",
+      search: "",
+      perPage: 20,
+      page: 1,
+      singleIndex: 0,
+      order: QUESTIONS.map(q => q.id),
+      dark: false
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const saved = JSON.parse(raw);
+        if (saved.answers) state.answers = saved.answers;
+        if (saved.bookmarks) state.bookmarks = saved.bookmarks;
+        if (typeof saved.dark === "boolean") state.dark = saved.dark;
+      } catch (e) {
+        console.warn("Could not load saved state", e);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          answers: state.answers,
+          bookmarks: state.bookmarks,
+          dark: state.dark
+        }));
+      } catch (e) {
+        console.warn("Could not save state", e);
+      }
+    }
+
+    function normalizeArabic(str) {
+      return (str || "")
+        .replace(/[أإآ]/g, "ا")
+        .replace(/ة/g, "ه")
+        .replace(/ى/g, "ي")
+        .replace(/[\u064B-\u065F]/g, "")
+        .toLowerCase()
+        .trim();
+    }
+
+    const questionMap = Object.fromEntries(QUESTIONS.map(q => [q.id, q]));
+
+    function isGraded(qId) {
+      if (state.answers[qId] === undefined) return false;
+      if (state.quizMode === "instant") return true;
+      return state.examSubmitted;
+    }
+
+    function getFilteredQuestions() {
+      const searchNorm = normalizeArabic(state.search);
+      return state.order
+        .map(id => questionMap[id])
+        .filter(q => {
+          if (state.typeFilter !== "all" && q.type !== state.typeFilter) return false;
+          if (state.topicFilter !== "all" && q.topic !== state.topicFilter) return false;
+
+          const ans = state.answers[q.id];
+          const graded = isGraded(q.id);
+          if (state.statusFilter === "unanswered" && ans !== undefined) return false;
+          if (state.statusFilter === "correct" && (!graded || ans !== q.answer)) return false;
+          if (state.statusFilter === "wrong" && (!graded || ans === q.answer)) return false;
+          if (state.statusFilter === "bookmarked" && !state.bookmarks[q.id]) return false;
+
+          if (searchNorm) {
+            const haystack = normalizeArabic(
+              q.q + " " + (q.options ? q.options.join(" ") : "") + " " + q.explanation + " " + q.topic
+            );
+            if (!haystack.includes(searchNorm)) return false;
+          }
+          return true;
+        });
+    }
+
+    function updateStats() {
+      const total = QUESTIONS.length;
+      let answered = 0;
+      let correct = 0;
+      let wrong = 0;
+      let pending = 0;
+
+      for (const q of QUESTIONS) {
+        const ans = state.answers[q.id];
+        if (ans !== undefined) {
+          answered++;
+          if (isGraded(q.id)) {
+            if (ans === q.answer) correct++;
+            else wrong++;
+          } else {
+            pending++;
+          }
+        }
+      }
+
+      const gradedCount = correct + wrong;
+      const acc = gradedCount > 0 ? Math.round((correct / gradedCount) * 100) : 0;
+      const pctDone = Math.round((answered / total) * 100);
+
+      document.getElementById("statAnswered").textContent = `${answered} / ${total}`;
+      document.getElementById("statCorrect").textContent = correct;
+      document.getElementById("statWrong").textContent = wrong;
+      document.getElementById("statAccuracy").textContent = `${acc}%`;
+      document.getElementById("progressLabel").textContent = `الإنجاز: ${pctDone}%`;
+
+      document.getElementById("barCorrect").style.width = `${(correct / total) * 100}%`;
+      document.getElementById("barWrong").style.width = `${(wrong / total) * 100}%`;
+      document.getElementById("barPending").style.width = `${(pending / total) * 100}%`;
+
+      const bmCount = Object.values(state.bookmarks).filter(Boolean).length;
+      document.getElementById("bookmarkCount").textContent = bmCount;
+
+      const retryBtn = document.getElementById("retryWrongBtn");
+      retryBtn.style.display = wrong > 0 ? "inline-flex" : "none";
+
+      const examBanner = document.getElementById("examBanner");
+      const examBannerText = document.getElementById("examBannerText");
+      const submitExamBtn = document.getElementById("submitExamBtn");
+      if (state.quizMode === "exam") {
+        examBanner.style.display = "flex";
+        if (state.examSubmitted) {
+          examBannerText.textContent = `🎓 تم تصحيح الاختبار! نتيجتك: ${correct} صح و ${wrong} غلط من أصل ${answered} سؤال تم حله (الدقة ${acc}%).`;
+          submitExamBtn.textContent = "📝 متابعة الاختبار وإخفاء النتائج";
+        } else {
+          examBannerText.textContent = `📝 وضع الاختبار نشط: قمت بحل ${answered} سؤال حتى الآن. اضغط للتصحيح وعرض التوضيحات.`;
+          submitExamBtn.textContent = "✅ إنهاء وتصحيح الاختبار";
+        }
+      } else {
+        examBanner.style.display = "none";
+      }
+    }
+
+    function renderQuestionCard(q) {
+      const ans = state.answers[q.id];
+      const graded = isGraded(q.id);
+      const isCorrect = graded && ans === q.answer;
+      const isWrong = graded && ans !== q.answer;
+      const isBookmarked = !!state.bookmarks[q.id];
+
+      const card = document.createElement("article");
+      card.className = "q-card" + (isCorrect ? " is-correct" : isWrong ? " is-wrong" : "");
+      card.dataset.qid = q.id;
+
+      const typeLabel = q.type === "mcq" ? "اختيار من متعدد" : "صح وغلط";
+      const typeClass = q.type === "mcq" ? "type-mcq" : "type-tf";
+      const options = q.type === "mcq" ? q.options : TF_OPTIONS;
+
+      let optionsHtml = "";
+      options.forEach((optText, idx) => {
+        let cls = "opt-btn";
+        let statusIcon = "";
+
+        if (graded) {
+          if (idx === q.answer) {
+            cls += " correct";
+            statusIcon = "✔";
+          } else if (idx === ans) {
+            cls += " wrong";
+            statusIcon = "✘";
+          }
+        } else if (ans === idx) {
+          cls += " selected-exam";
+          statusIcon = "●";
+        }
+
+        const letterHtml = q.type === "mcq"
+          ? `<span class="opt-letter">${MCQ_LETTERS[idx]}</span>`
+          : "";
+
+        optionsHtml += `
+          <button class="${cls}" data-qid="${q.id}" data-opt="${idx}" ${graded ? "disabled" : ""}>
+            <span class="opt-left">
+              ${letterHtml}
+              <span>${optText}</span>
+            </span>
+            <span class="opt-status">${statusIcon}</span>
+          </button>
+        `;
+      });
+
+      let expHtml = "";
+      if (graded) {
+        const correctText = q.type === "mcq"
+          ? `${MCQ_LETTERS[q.answer]}) ${q.options[q.answer]}`
+          : TF_OPTIONS[q.answer];
+        expHtml = `
+          <div class="explanation ${isCorrect ? "ok" : "bad"}">
+            <div class="exp-title">
+              ${isCorrect ? "✔ إجابة صحيحة! أحسنت" : `✘ إجابة خاطئة — الإجابة الصحيحة هي: ${correctText}`}
+            </div>
+            <div><strong>التوضيح:</strong> ${q.explanation}</div>
+          </div>
+        `;
+      }
+
+      card.innerHTML = `
+        <div class="q-header">
+          <div style="flex:1;">
+            <div class="q-meta">
+              <span class="q-num ${q.type}">#${q.num}</span>
+              <span class="badge ${typeClass}">${typeLabel}</span>
+              <span class="badge">${q.topic}</span>
+            </div>
+            <div class="q-text">${q.q}</div>
+          </div>
+          <div class="q-actions-mini">
+            ${ans !== undefined ? `<button class="icon-btn reset-one-btn" data-qid="${q.id}" title="إعادة حل هذا السؤال">↺</button>` : ""}
+            <button class="icon-btn bookmark-btn ${isBookmarked ? "bookmarked" : ""}" data-qid="${q.id}" title="${isBookmarked ? "إزالة من المحفوظة" : "حفظ السؤال للمراجعة"}">
+              ${isBookmarked ? "★" : "☆"}
+            </button>
+          </div>
+        </div>
+        <div class="options-grid ${q.type === "tf" ? "tf-grid" : ""}">
+          ${optionsHtml}
+        </div>
+        ${expHtml}
+      `;
+
+      return card;
+    }
+
+    function render() {
+      updateStats();
+      const filtered = getFilteredQuestions();
+      const container = document.getElementById("questionsContainer");
+      const navBar = document.getElementById("navBar");
+      const keyboardHint = document.getElementById("keyboardHint");
+      container.innerHTML = "";
+
+      if (filtered.length === 0) {
+        navBar.style.display = "none";
+        keyboardHint.style.display = "none";
+        container.innerHTML = `
+          <div class="empty-state">
+            <h3>لا توجد أسئلة مطابقة للفلتر الحالي</h3>
+            <p>جرّب تغيير البحث أو اختيار «الكل» من الفلاتر أعلاه.</p>
+          </div>
+        `;
+        return;
+      }
+
+      if (state.viewMode === "single") {
+        if (state.singleIndex >= filtered.length) state.singleIndex = filtered.length - 1;
+        if (state.singleIndex < 0) state.singleIndex = 0;
+
+        const q = filtered[state.singleIndex];
+        container.appendChild(renderQuestionCard(q));
+
+        navBar.style.display = "flex";
+        keyboardHint.style.display = "block";
+        navBar.innerHTML = `
+          <button class="btn btn-outline" id="prevSingleBtn" ${state.singleIndex === 0 ? "disabled" : ""}>→ السؤال السابق</button>
+          <span style="font-weight:800; color:var(--text-muted);">السؤال ${state.singleIndex + 1} من ${filtered.length}</span>
+          <button class="btn btn-primary" id="nextSingleBtn" ${state.singleIndex >= filtered.length - 1 ? "disabled" : ""}>السؤال التالي ←</button>
+        `;
+
+        document.getElementById("prevSingleBtn").onclick = () => {
+          if (state.singleIndex > 0) { state.singleIndex--; render(); }
+        };
+        document.getElementById("nextSingleBtn").onclick = () => {
+          if (state.singleIndex < filtered.length - 1) { state.singleIndex++; render(); }
+        };
+      } else {
+        keyboardHint.style.display = "none";
+        const perPage = state.perPage;
+        const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
+        if (state.page > totalPages) state.page = totalPages;
+        if (state.page < 1) state.page = 1;
+
+        const start = (state.page - 1) * perPage;
+        const slice = filtered.slice(start, start + perPage);
+
+        const frag = document.createDocumentFragment();
+        slice.forEach(q => frag.appendChild(renderQuestionCard(q)));
+        container.appendChild(frag);
+
+        if (totalPages > 1) {
+          navBar.style.display = "flex";
+          let pagesHtml = `
+            <button class="page-btn" id="prevPageBtn" ${state.page === 1 ? "disabled" : ""}>السابق</button>
+          `;
+          for (let p = 1; p <= totalPages; p++) {
+            if (p === 1 || p === totalPages || Math.abs(p - state.page) <= 2) {
+              pagesHtml += `<button class="page-btn ${p === state.page ? "active" : ""}" data-page="${p}">${p}</button>`;
+            } else if (Math.abs(p - state.page) === 3) {
+              pagesHtml += `<span style="padding:0 4px; color:var(--text-muted);">...</span>`;
+            }
+          }
+          pagesHtml += `
+            <button class="page-btn" id="nextPageBtn" ${state.page === totalPages ? "disabled" : ""}>التالي</button>
+          `;
+
+          navBar.innerHTML = `
+            <span style="font-size:0.88rem; font-weight:700; color:var(--text-muted);">
+              عرض ${start + 1} – ${Math.min(start + perPage, filtered.length)} من ${filtered.length} سؤال
+            </span>
+            <div class="nav-pages">${pagesHtml}</div>
+          `;
+
+          document.getElementById("prevPageBtn").onclick = () => {
+            if (state.page > 1) { state.page--; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+          };
+          document.getElementById("nextPageBtn").onclick = () => {
+            if (state.page < totalPages) { state.page++; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+          };
+          navBar.querySelectorAll("[data-page]").forEach(btn => {
+            btn.onclick = () => {
+              state.page = Number(btn.dataset.page);
+              render();
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            };
+          });
+        } else {
+          navBar.style.display = "none";
+        }
+      }
+    }
+
+    function applyTheme() {
+      document.body.classList.toggle("dark", state.dark);
+      document.getElementById("themeToggle").textContent = state.dark ? "☀️ الوضع النهاري" : "🌙 الوضع الليلي";
+    }
+
+    document.getElementById("questionsContainer").addEventListener("click", (e) => {
+      const optBtn = e.target.closest(".opt-btn");
+      if (optBtn && !optBtn.disabled) {
+        const qid = optBtn.dataset.qid;
+        const optIdx = Number(optBtn.dataset.opt);
+        state.answers[qid] = optIdx;
+        saveState();
+        render();
+        return;
+      }
+
+      const bmBtn = e.target.closest(".bookmark-btn");
+      if (bmBtn) {
+        const qid = bmBtn.dataset.qid;
+        state.bookmarks[qid] = !state.bookmarks[qid];
+        if (!state.bookmarks[qid]) delete state.bookmarks[qid];
+        saveState();
+        render();
+        return;
+      }
+
+      const resetOne = e.target.closest(".reset-one-btn");
+      if (resetOne) {
+        const qid = resetOne.dataset.qid;
+        delete state.answers[qid];
+        saveState();
+        render();
+      }
+    });
+
+    document.getElementById("typeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#typeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.typeFilter = btn.dataset.type;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("quizModeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#quizModeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.quizMode = btn.dataset.mode;
+      if (state.quizMode === "exam") {
+        state.examSubmitted = false;
+      }
+      render();
+    });
+
+    document.getElementById("viewModeTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll("#viewModeTabs .tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.viewMode = btn.dataset.view;
+      document.getElementById("perPageSelect").style.display = state.viewMode === "list" ? "block" : "none";
+      render();
+    });
+
+    document.getElementById("statusPills").addEventListener("click", (e) => {
+      const pill = e.target.closest(".pill");
+      if (!pill) return;
+      document.querySelectorAll("#statusPills .pill").forEach(p => p.classList.remove("active"));
+      pill.classList.add("active");
+      state.statusFilter = pill.dataset.status;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("topicFilter").addEventListener("change", (e) => {
+      state.topicFilter = e.target.value;
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("perPageSelect").addEventListener("change", (e) => {
+      state.perPage = Number(e.target.value);
+      state.page = 1;
+      render();
+    });
+
+    document.getElementById("submitExamBtn").addEventListener("click", () => {
+      state.examSubmitted = !state.examSubmitted;
+      render();
+    });
+
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      state.dark = !state.dark;
+      applyTheme();
+      saveState();
+    });
+
+    document.getElementById("shuffleBtn").addEventListener("click", () => {
+      for (let i = state.order.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [state.order[i], state.order[j]] = [state.order[j], state.order[i]];
+      }
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("retryWrongBtn").addEventListener("click", () => {
+      const wrongIds = QUESTIONS
+        .filter(q => isGraded(q.id) && state.answers[q.id] !== q.answer)
+        .map(q => q.id);
+      if (wrongIds.length === 0) return;
+
+      wrongIds.forEach(id => delete state.answers[id]);
+      saveState();
+
+      state.statusFilter = "unanswered";
+      document.querySelectorAll("#statusPills .pill").forEach(p => {
+        p.classList.toggle("active", p.dataset.status === "unanswered");
+      });
+      state.page = 1;
+      state.singleIndex = 0;
+      render();
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      if (!confirm("هل تريد مسح جميع إجاباتك والبدء من جديد؟")) return;
+      state.answers = {};
+      state.examSubmitted = false;
+      state.order = QUESTIONS.map(q => q.id);
+      state.page = 1;
+      state.singleIndex = 0;
+      saveState();
+      render();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (state.viewMode !== "single") return;
+      if (document.activeElement && ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+
+      const filtered = getFilteredQuestions();
+      if (!filtered.length) return;
+      const q = filtered[state.singleIndex];
+
+      if (e.key === "ArrowLeft") {
+        if (state.singleIndex < filtered.length - 1) { state.singleIndex++; render(); }
+      } else if (e.key === "ArrowRight") {
+        if (state.singleIndex > 0) { state.singleIndex--; render(); }
+      } else if (!isGraded(q.id)) {
+        const maxOpts = q.type === "mcq" ? 4 : 2;
+        const num = Number(e.key);
+        if (num >= 1 && num <= maxOpts) {
+          state.answers[q.id] = num - 1;
+          saveState();
+          render();
+        }
+      }
+    });
+
+    loadState();
+    applyTheme();
+    render();
+  </script>
+</body>
+</html>
