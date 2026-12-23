@@ -234,6 +234,8 @@ export interface OverallStats {
   summariesOpened: number;
   summariesCompleted: number;
   totalSummaries: number;
+  dataSetsCompleted: number;
+  totalDataSets: number;
   uniqueQuestionsSolved: number;
   totalPrimaryQuestions: number;
   correctAnswersCount: number;

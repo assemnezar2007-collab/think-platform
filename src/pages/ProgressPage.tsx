@@ -2,13 +2,15 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import {
   Award,
+  CheckCircle2,
   Clock,
+  Database,
   FileText,
   Flag,
   PlayCircle,
   Target,
 } from 'lucide-react';
-import { CHAPTERS } from '../data/courseData';
+import { CHAPTERS, PREVIOUS_DATA_SETS } from '../data/courseData';
 import { useApp } from '../context/AppContext';
 import { ProgressBar } from '../components/common/ProgressBar';
 
@@ -21,7 +23,7 @@ function formatStudyTime(totalSeconds: number): string {
 }
 
 export const ProgressPage: React.FC = () => {
-  const { stats, examAttempts, questionReports } = useApp();
+  const { stats, examAttempts, questionReports, questionProgressMap, pdfProgressMap } = useApp();
 
   const radius = 42;
   const circumference = 2 * Math.PI * radius;
@@ -197,6 +199,63 @@ export const ProgressPage: React.FC = () => {
           </div>
         </section>
       </div>
+
+      {/* Previous Batches (Data) Progress */}
+      <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-2xs dark:border-slate-800 dark:bg-slate-900">
+        <div className="flex items-center justify-between gap-2">
+          <h2 className="flex items-center gap-2 text-base font-extrabold text-slate-900 dark:text-white">
+            <Database className="h-4.5 w-4.5 text-sky-600 dark:text-sky-400" />
+            تقدم أسئلة الدفعات السابقة (الداتا)
+          </h2>
+          <span className="rounded-full bg-sky-50 px-2.5 py-0.5 text-xs font-extrabold text-sky-700 dark:bg-sky-950/60 dark:text-sky-300">
+            {stats.dataSetsCompleted} / {stats.totalDataSets} مكتملة
+          </span>
+        </div>
+
+        <div className="mt-4 grid gap-3 sm:grid-cols-3">
+          {PREVIOUS_DATA_SETS.map((ds) => {
+            const solved = ds.questions.filter((q) => questionProgressMap.get(q.id)?.solved).length;
+            const completed =
+              Boolean(pdfProgressMap.get(ds.pdf.id)?.completed) ||
+              (ds.questions.length > 0 && solved === ds.questions.length);
+            const pct =
+              ds.questions.length > 0 ? Math.round((solved / ds.questions.length) * 100) : 0;
+
+            return (
+              <Link
+                key={ds.id}
+                to="/previous-data"
+                className={`rounded-xl border p-3.5 transition-colors hover:border-indigo-300 dark:hover:border-indigo-700 ${
+                  completed
+                    ? 'border-emerald-200 bg-emerald-50/40 dark:border-emerald-900/60 dark:bg-emerald-950/20'
+                    : 'border-slate-200 bg-slate-50/60 dark:border-slate-800 dark:bg-slate-800/40'
+                }`}
+              >
+                <div className="flex items-center justify-between gap-2 text-xs font-extrabold">
+                  <span className="truncate text-slate-800 dark:text-slate-100">{ds.title}</span>
+                  {completed && (
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" />
+                  )}
+                </div>
+                <ProgressBar
+                  value={completed ? 100 : pct}
+                  size="sm"
+                  color={completed ? 'emerald' : 'indigo'}
+                  className="mt-2.5"
+                />
+                <div className="mt-1.5 flex items-center justify-between text-[11px] font-semibold text-slate-500">
+                  <span>
+                    محلول: {solved}/{ds.questions.length}
+                  </span>
+                  <span className={completed ? 'text-emerald-600 dark:text-emerald-400' : ''}>
+                    {completed ? 'تمت المذاكرة ✔' : `${pct}%`}
+                  </span>
+                </div>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
 
       {/* Exam Attempts History */}
       <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-2xs dark:border-slate-800 dark:bg-slate-900">

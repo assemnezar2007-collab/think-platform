@@ -1,6 +1,6 @@
 import { db } from './db';
 import { loadSettings, resetSettings, saveSettings } from './settings';
-import { CHAPTERS, OFFICIAL_VIDEOS, QUESTION_BY_ID } from '../data/courseData';
+import { CHAPTERS, OFFICIAL_VIDEOS, PREVIOUS_DATA_SETS, QUESTION_BY_ID } from '../data/courseData';
 import type {
   ActivityLogRecord,
   BackupPayload,
@@ -9,6 +9,7 @@ import type {
   ExamAttemptRecord,
   OverallStats,
   PdfProgressRecord,
+  PreviousDataItem,
   QuestionProgressRecord,
   StudyTimeRecord,
   UnifiedQuestion,
@@ -281,6 +282,100 @@ export async function setVideoCompleted(
   }
 }
 
+export async function setPreviousDataSetCompleted(
+  item: PreviousDataItem,
+  completed: boolean
+): Promise<{ changedCount: number; alreadyAllManuallySolved: boolean }> {
+  try {
+    const now = Date.now();
+    let changedCount = 0;
+    let manuallySolvedCount = 0;
+
+    await db.transaction('rw', [db.questionProgress, db.pdfProgress], async () => {
+      const existingRecords = await db.questionProgress.bulkGet(item.questions.map((q) => q.id));
+      const toPut: QuestionProgressRecord[] = [];
+
+      item.questions.forEach((q, idx) => {
+        const existing = existingRecords[idx];
+        const isManuallySolved = Boolean(
+          existing?.solved && (existing.lastSelectedOptionId || existing.lastEssayEvaluation)
+        );
+        if (isManuallySolved) manuallySolvedCount++;
+
+        if (completed) {
+          if (!existing?.solved) {
+            toPut.push({
+              questionId: q.id,
+              canonicalKey: q.canonicalKey,
+              sourceId: q.sourceId,
+              section: q.section,
+              chapterId: q.chapterId,
+              type: q.type,
+              solved: true,
+              lastIsCorrect: true,
+              attemptsCount: Math.max(1, existing?.attemptsCount ?? 0),
+              correctCount: Math.max(1, existing?.correctCount ?? 0),
+              wrongCount: existing?.wrongCount ?? 0,
+              inMistakesList: existing?.inMistakesList ?? false,
+              isFavorite: existing?.isFavorite ?? false,
+              isSavedForReview: existing?.isSavedForReview ?? false,
+              updatedAt: now,
+            });
+            changedCount++;
+          }
+        } else {
+          // Only revert questions auto-marked by "تعليم كمكتمل", never erase real manual answers
+          if (existing?.solved && !existing.lastSelectedOptionId && !existing.lastEssayEvaluation) {
+            toPut.push({
+              ...existing,
+              solved: false,
+              lastIsCorrect: undefined,
+              attemptsCount: 0,
+              correctCount: 0,
+              wrongCount: 0,
+              updatedAt: now,
+            });
+            changedCount++;
+          }
+        }
+      });
+
+      if (toPut.length > 0) {
+        await db.questionProgress.bulkPut(toPut);
+      }
+
+      const existingPdf = await db.pdfProgress.get(item.pdf.id);
+      await db.pdfProgress.put({
+        pdfId: item.pdf.id,
+        opened: existingPdf?.opened ?? completed,
+        completed,
+        lastPage: existingPdf?.lastPage ?? 1,
+        totalPages: item.pdf.pages || existingPdf?.totalPages || 1,
+        openedAt: existingPdf?.openedAt ?? (completed ? now : undefined),
+        completedAt: completed ? (existingPdf?.completedAt ?? now) : undefined,
+        updatedAt: now,
+      });
+    });
+
+    if (completed) {
+      await logActivity({
+        type: 'study',
+        title: `تمت المذاكرة: ${item.title}`,
+        route: '/previous-data',
+        meta: `${item.questions.length} سؤال`,
+      });
+    }
+
+    return {
+      changedCount,
+      alreadyAllManuallySolved:
+        !completed && item.questions.length > 0 && manuallySolvedCount === item.questions.length,
+    };
+  } catch (err) {
+    handleStorageError(err);
+  }
+}
+
 export async function recordPdfProgress(
   pdfId: string,
   totalPages: number,
@@ -476,6 +571,11 @@ export function computeOverallStats(
   const summariesOpened = chapterSummaryIds.filter((id) => pMap.get(id)?.opened).length;
   const summariesCompleted = chapterSummaryIds.filter((id) => pMap.get(id)?.completed).length;
 
+  const dataSetsCompleted = PREVIOUS_DATA_SETS.filter((ds) => {
+    if (pMap.get(ds.pdf.id)?.completed) return true;
+    return ds.questions.length > 0 && ds.questions.every((q) => qMap.get(q.id)?.solved);
+  }).length;
+
   // Unique solved questions across platform (deduped by canonicalKey so same question solved in 2 banks isn't double-counted!)
   const uniqueSolvedByCanonical = new Map<string, QuestionProgressRecord>();
   for (const rec of questionProgress) {
@@ -521,6 +621,8 @@ export function computeOverallStats(
     summariesOpened,
     summariesCompleted,
     totalSummaries: CHAPTERS.length,
+    dataSetsCompleted,
+    totalDataSets: PREVIOUS_DATA_SETS.length,
     uniqueQuestionsSolved,
     totalPrimaryQuestions,
     correctAnswersCount,

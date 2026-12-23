@@ -62,7 +62,7 @@ export const DashboardPage: React.FC = () => {
     {
       to: '/previous-data',
       title: 'أسئلة الدفعات السابقة (الداتا)',
-      meta: `${PREVIOUS_DATA_SETS.reduce((s, d) => s + d.questions.length, 0)} سؤال`,
+      meta: `${stats.dataSetsCompleted}/${stats.totalDataSets} مكتملة • ${PREVIOUS_DATA_SETS.reduce((s, d) => s + d.questions.length, 0)} سؤال`,
       icon: Database,
       tone: 'bg-sky-50 text-sky-600 dark:bg-sky-950/60 dark:text-sky-400',
     },
