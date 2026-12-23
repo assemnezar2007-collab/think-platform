@@ -55,7 +55,7 @@ for (const [idStr, expectedTotal] of Object.entries(expectedChapterSourceTotals)
 if (exams.midterm2026.length !== 20) errors.push(`Midterm expected 20, got ${exams.midterm2026.length}`);
 if (exams.final2026.length !== 45) errors.push(`Final expected 45, got ${exams.final2026.length}`);
 if (dataSets.data1All.length !== 110) errors.push(`Data1 expected 110, got ${dataSets.data1All.length}`);
-if (dataSets.data2All.length !== 60) errors.push(`Data2 expected 60, got ${dataSets.data2All.length}`);
+if (dataSets.data2All.length !== 40) errors.push(`Data2 expected 40, got ${dataSets.data2All.length}`);
 if (dataSets.data3All.length !== 96) errors.push(`Data3 expected 96, got ${dataSets.data3All.length}`);
 if (bank.length !== 374) errors.push(`Comprehensive bank expected 374, got ${bank.length}`);
 

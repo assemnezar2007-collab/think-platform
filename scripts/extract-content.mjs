@@ -260,14 +260,17 @@ for (const q of data1All) {
 
 const data2Rel = 'أسئلة الدفعات السابقة (الداتا)\\أسئلة الدفعات السابقة (داتا) 2.html';
 const data2Raw = extractQuestionsFromHtml(data2Rel);
-const data2All = data2Raw.map((r) =>
-  toUnifiedQuestion(r, {
-    sourceId: 'data-2',
-    sourceLabel: 'أسئلة الدفعات السابقة (داتا 2 — مراجعة شاملة)',
-    sourceFile: data2Rel.replace(/\\/g, '/'),
-    section: 'previous-data',
-  })
-);
+// Exclude the 20 essay questions from Data 2 per user request (exam is objective only; original source files remain untouched)
+const data2All = data2Raw
+  .filter((r) => r.type !== 'essay')
+  .map((r) =>
+    toUnifiedQuestion(r, {
+      sourceId: 'data-2',
+      sourceLabel: 'أسئلة الدفعات السابقة (داتا 2 — مراجعة شاملة)',
+      sourceFile: data2Rel.replace(/\\/g, '/'),
+      section: 'previous-data',
+    })
+  );
 
 const data3Rel = 'أسئلة الدفعات السابقة (الداتا)\\أسئلة الدفعات السابقة داتا 3.html';
 const data3Raw = extractQuestionsFromHtml(data3Rel);
