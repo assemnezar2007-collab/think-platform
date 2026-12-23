@@ -67,6 +67,15 @@ function extractQuestionsFromHtml(relPath) {
   return ctx.__out.QUESTIONS;
 }
 
+// Explicit user-approved answer overrides (keeps original source HTML files untouched)
+const QUESTION_OVERRIDES = {
+  'exam-final-2026__fin-tf-10': {
+    correctOptionId: 'tf-false',
+    explanation:
+      'إجابة خاطئة؛ المرونة (Flexibility) هي القدرة على تغيير طريقة التفكير بتغير الموقف، أما توليد الأفكار الجديدة غير المألوفة فيرتبط بالأصالة (Originality).',
+  },
+};
+
 function toUnifiedQuestion(raw, meta) {
   const type = raw.type === 'tf' || raw.type === 'essay' || raw.type === 'mcq' ? raw.type : 'mcq';
   const id = `${meta.sourceId}__${raw.id || `${type}-${raw.num}`}`;
@@ -99,6 +108,8 @@ function toUnifiedQuestion(raw, meta) {
     correctOptionId = raw.answer === 0 ? 'tf-true' : 'tf-false';
   }
 
+  const override = QUESTION_OVERRIDES[id];
+
   return {
     id,
     originalId: String(raw.id || `${type}-${raw.num}`),
@@ -106,8 +117,8 @@ function toUnifiedQuestion(raw, meta) {
     type,
     question: String(raw.q || '').trim(),
     options,
-    correctOptionId: type === 'essay' ? undefined : correctOptionId,
-    explanation: raw.explanation ? String(raw.explanation).trim() : undefined,
+    correctOptionId: type === 'essay' ? undefined : (override?.correctOptionId ?? correctOptionId),
+    explanation: override?.explanation ?? (raw.explanation ? String(raw.explanation).trim() : undefined),
     modelAnswer: raw.modelAnswer ? String(raw.modelAnswer).trim() : undefined,
     sourceId: meta.sourceId,
     sourceLabel: meta.sourceLabel,
