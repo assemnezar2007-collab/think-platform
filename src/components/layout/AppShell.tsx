@@ -24,6 +24,7 @@ import { getChapterById, TEXTBOOK_PDF } from '../../data/courseData';
 import { PdfViewerModal } from '../pdf/PdfViewerModal';
 import { GlobalSearchModal } from '../common/GlobalSearchModal';
 import { ToastContainer } from '../common/ToastContainer';
+import { StudyTimerWidget } from './StudyTimerWidget';
 
 interface NavItem {
   to: string;
@@ -283,6 +284,8 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
             </div>
 
             <div className="flex items-center gap-2">
+              <StudyTimerWidget />
+
               {settings.lastRoute && location.pathname !== settings.lastRoute && (
                 <button
                   type="button"
